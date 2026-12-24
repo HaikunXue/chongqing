@@ -1,0 +1,591 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://api.open-meteo.com; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+<title>重庆六日漫游｜行程、周边与两人食单</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193737;background:#f6f5ef;font:15px/1.52 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;--red:#b44326;--teal:#106459;--line:#d8ded5;--muted:#536c68}main{max-width:1410px;margin:auto;padding:0 4% 44px}header,.row,nav,.between,.controls,.brand,.line{display:flex;align-items:center;gap:12px}.between,header{justify-content:space-between}header{padding:20px 0;border-bottom:1px solid var(--line)}.brand,.kicker,.tag,small{font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:750}.brand svg{width:36px;height:36px}.kicker{color:var(--red)}.tag{letter-spacing:.06em;color:var(--teal);border-radius:20px;background:#e0ece3;padding:6px 12px}a{color:var(--teal);text-underline-offset:4px}header a{text-decoration:none;font-weight:600;font-size:13px}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.04em;line-height:1.09;font-weight:500}h1{font-size:clamp(44px,5vw,74px)}h1 span{font:500 .57em "Songti SC","Noto Serif CJK SC",serif;color:var(--red);letter-spacing:0}h2{font-size:clamp(30px,3vw,44px)}h3{font-size:18px;letter-spacing:-.02em}p{color:var(--muted)}.intro{padding:24px 0 20px;align-items:end}.intro p{margin-top:7px}.intro .base{text-align:right;font-size:13px}.base b{color:#234540}.arrival{margin-bottom:18px;border-left:3px solid #d78750;padding:5px 12px;font-size:13px}
+button,select{cursor:pointer;color:inherit;font:inherit;border:none;background:none}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e27347;outline-offset:2px}button:hover{filter:brightness(.94)}nav{gap:6px;margin:0 0 12px;display:grid;grid-template-columns:repeat(6,1fr)}nav button,.choice button,.mode button{border:1px solid var(--line);border-radius:10px;background:#fffefa;padding:10px 13px;text-align:left;white-space:nowrap;font-weight:650;font-size:14px}nav small{display:block;font-size:10px;letter-spacing:.08em;opacity:.8;margin-bottom:3px}button.on{background:#164941;color:white;border-color:#164941}
+.layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(342px,1fr);gap:12px}.stage,.paper,details{border-radius:17px;overflow:hidden}.stage{background:#102d37;color:#f7faf2;display:flex;flex-direction:column;position:relative}.scene{flex:1;position:relative;min-height:420px}.scene canvas{width:100%;height:100%;position:absolute;touch-action:none;cursor:grab}.scene canvas:active{cursor:grabbing}
+.maphead,.toolbar,.hint{position:absolute;z-index:1}.maphead{left:18px;top:17px;pointer-events:none;text-shadow:0 1px 3px #102d37}.maphead small{color:#a1d6ca;display:block}.maphead b{font-size:15px}.toolbar{right:14px;top:14px;display:flex;gap:5px}.toolbar button,.controls button,.toggle{display:grid;place-items:center;background:#102e39e6;border:1px solid #ffffff47;min-width:34px;height:35px;border-radius:9px;font-size:18px}.toolbar button:nth-last-child(-n+2){font-size:12px;padding:0 10px}.hint{bottom:10px;left:16px;right:16px;display:flex;flex-wrap:wrap;justify-content:space-between;color:#c4deda;font-size:11px;gap:4px;pointer-events:none;text-shadow:0 1px 3px #092430}.tracker{background:#0d2730;padding:14px 20px 16px;border-top:1px solid #ffffff19}.tracker small{color:#91bfb9;letter-spacing:.08em;font-size:10px}#where{font-size:16px}#clock{font-variant-numeric:tabular-nums;color:#ffbb76}.controls{gap:8px;margin-top:6px}.controls #play{background:#ffaf67;border:0;color:#102d37;width:38px;height:38px;border-radius:50%;font-size:14px}.plot{flex:1;min-width:0;position:relative;height:50px}.plot svg{width:100%;height:35px}input[type=range]{position:absolute;bottom:0;left:0;width:100%;margin:0;height:26px;accent-color:#ffaf67;cursor:pointer}.foot{font-size:11px;color:#a6c8c6}.paper,details{background:#fffefa;border:1px solid var(--line);padding:21px}.paper h2{font-size:31px;margin:6px 0 9px}.paper>p{font-size:13px}.stops{margin:13px 0}.stop{display:grid;grid-template-columns:46px 20px 1fr;gap:6px;text-align:left;position:relative;align-items:center;width:100%;padding:7px 5px;font-size:13px;line-height:1.4;border-radius:8px}.stop time{font-size:12px;font-variant-numeric:tabular-nums;color:#526966}.stop i{width:10px;height:10px;background:#fffefa;border:2px solid #438078;border-radius:50%;justify-self:center;z-index:1}.stop:not(:last-child):after{content:"";position:absolute;width:1px;left:66.5px;background:#aec8be;top:50%;height:100%}.stop.active{background:#ffecdb;color:#8f371d}.stop.active i{background:#c9562c;border-color:#c9562c;box-shadow:0 0 0 4px #ffdab9}.stop:hover{background:#f6f3ec}.stop span{display:flex;justify-content:space-between;align-items:center;gap:6px}.stop em{font-style:normal;color:#5c726f;font-size:11px;text-align:right}.note{border-top:1px solid var(--line);padding-top:12px;font-size:13px}.note strong{color:var(--red);font-size:13px}.note p{margin-top:4px}.note p+p{margin-top:8px}.section{margin:40px 0 16px}.section p{margin-top:10px;font-size:14px;max-width:850px}.section h2{margin-top:6px}.choice,.mode{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.choice button,.mode button{font-size:13px;padding:8px 12px}.regional{background:#e4eee6;border:1px solid #cdded4;border-radius:17px;display:grid;align-items:center;overflow:hidden}.regional svg{width:100%;display:block}.regional [role=button]{cursor:pointer}.mode button{flex:1;text-align:center}.route{margin:16px 0}.leg{display:flex;gap:14px;justify-content:space-between;border-bottom:1px solid #e2e8de;padding:8px 0;font-size:13px}.leg b{white-space:nowrap}.apply{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.apply button{border-radius:7px;background:#e5efe8;font-size:12px;padding:9px 10px;font-weight:650;color:var(--teal)}.apply button:first-child{background:#164941;color:white}.mini{font-size:12px;margin:10px 0;color:#57716a}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.grid .paper p{margin-top:6px}details{margin-top:12px;padding:15px 20px}summary{cursor:pointer;font-weight:650}.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin-top:18px}.gallery img{width:100%;height:118px;object-fit:cover;border-radius:8px}.gallery button{padding:0;font-size:12px}.sources{columns:2;margin:14px 0}.sources a{display:block;margin:6px 0;font-size:13px;break-inside:avoid}pre{font:14px/1.7 system-ui;white-space:pre-wrap;overflow-wrap:anywhere}dialog{border:0;padding:0;border-radius:12px;width:94vw;max-width:960px;max-height:90vh;background:#0d2730;color:white}dialog::backdrop{background:#041f29d9}dialog .between{padding:10px 15px;position:sticky;top:0;background:#0d2730;font-weight:600}dialog img{display:block;max-width:100%;height:auto;margin:auto}dialog button{font-size:20px}footer{padding-top:22px;color:var(--muted);font-size:12px}.printonly{display:none}
+@media(max-width:980px){.layout{grid-template-columns:1fr 330px}.paper{padding:15px}main{padding:0 2.5% 32px}.scene{min-height:380px}nav button{padding:8px;font-size:13px}}
+@media(max-width:820px){.layout,.grid{grid-template-columns:1fr}.intro{display:block;padding:16px 0}.intro .base{text-align:left;margin-top:10px}.intro p{font-size:13px}.brand{font-size:10px;letter-spacing:.08em;gap:6px}.brand svg{width:29px}.tag{font-size:10px;padding:5px 9px}header{padding:12px 0}header a{font-size:12px}.scene{min-height:clamp(340px,75vw,460px)}nav{grid-template-columns:repeat(3,1fr)}.section{margin-top:26px}.tracker{padding:12px}.choice button{flex:auto;text-align:center}.sources{columns:1}.maphead{left:12px;top:12px}.maphead b{font-size:13px}.toolbar{right:10px;top:10px}.hint{font-size:10px;left:10px;right:10px}.stop{padding:10px 5px}.stop span{font-size:14px}.arrival{font-size:12px}.paper>p,.note{font-size:14px}.controls{gap:5px}.toolbar button{height:33px;min-width:31px}.foot{font-size:10px}}
+@media(max-width:440px){.brand span{display:none}nav small{font-size:9px}nav button{font-size:12px}.maphead small{font-size:9px}.maphead b{font-size:12px}#where{font-size:14px}.tracker small{font-size:9px}.hint span:last-child{display:none}.toolbar{gap:2px}.toolbar button:nth-last-child(-n+2){padding:0 5px;font-size:11px}.maphead{max-width:124px}.section h2{font-size:32px}.intro p{font-size:12px}}
+@media print{.stage,nav,.layout,.choice,.section,.grid,details,header,.mini{display:none}.printonly{display:block}.printonly section{break-inside:avoid;margin:20px 0;font-size:12px}body{background:white}}
+body{font:16px/1.62 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}main{padding-bottom:80px}h1,h2,.paper h2{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-weight:700;letter-spacing:.025em}h1 span{margin-left:14px;font-weight:600}h2,.paper h2{font-size:clamp(24px,2.3vw,34px);line-height:1.35}.intro,.section{margin-bottom:8px}.intro .base,.arrival,.intro p,.section p,.paper>p,.note,.stop,.stop span,.leg,.apply button,.choice button,.mode button,.controls button,.stop time,.brand,header a,#info,nav button,.toolbar button:nth-last-child(-n+2){font-size:15px}#info{color:var(--teal);padding:0;font-weight:600}.stop em,.maphead small,.hint,.foot,nav small,.kicker{font-size:13px;letter-spacing:0}.stop{grid-template-columns:49px 18px 1fr;padding:6px 5px}.stop:not(:last-child):after{left:68.5px}.maphead small:empty,.hint span:last-child{display:none}.mode button{flex:auto}.itin{margin-top:15px;font-weight:bold}.choice button,.apply button{padding:8px 15px}.note p+p{color:#785338}.note strong{font-size:16px}.foodbox{display:grid;grid-template-columns:1.85fr 1fr;gap:12px;margin-top:18px;scroll-margin-top:14px}.foodbox .scene{min-height:385px}.foodbox #selection{background:#0d2730;padding:13px 18px;color:#ffcf99;display:flex;align-items:center;justify-content:space-between;gap:10px}.foodbox #selection button{color:white;white-space:nowrap;border:1px solid #779890;border-radius:7px;padding:4px 9px;font-size:14px}.foodbox #pick{display:flex;flex-direction:column;justify-content:center;gap:13px}.foodbox #pick h2{margin:0;font-size:25px}.foodbox #pick .tag{font-size:14px;letter-spacing:0;display:inline-block}.foodbox #pick .kicker{font-size:15px}.foodbox #pick .note{font-size:16px;color:var(--teal)}.foodbox [id=eatscene]{background:#11313a}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}th{text-align:left;background:#e2ebe2;font-size:14px}th,td{padding:14px 13px;vertical-align:top;border-bottom:1px solid #dae4dd}th:first-child{width:26%}th:nth-child(2){width:17%}th:nth-child(3){width:22%}th:nth-child(4){width:12%}td:nth-child(4){color:#99401b;font-weight:600}td button{text-align:left;font-weight:700;padding:0;color:var(--teal)}td p{font-size:14px;margin-top:6px}td i{display:inline-grid;place-items:center;font:600 13px system-ui;border-radius:50%;width:25px;height:25px;background:#dfede7;color:#125b51;margin-right:7px}.menubox{background:#fffefa;border:1px solid var(--line);border-radius:15px;overflow:hidden}#shops tr{cursor:pointer;scroll-margin-top:30px}#shops tr:hover,#shops .chosen{background:#fff0dd}.chosen i{background:#b44326;color:white}#filters{margin:20px 0 12px}#filters button,#towns button{font-size:15px}#other{padding:18px;margin-top:20px}#other summary{font-size:17px}#resources{background:#f6f5ef;color:#173833;padding:0 14px 18px}#resources .between{background:#f6f5ef;padding:12px}#resources a{font-size:15px;display:inline-block;margin:4px 12px 4px 0}#resources .sources a{display:block}#foodrefs div{padding:11px 0;border-bottom:1px solid var(--line)}.maphead b{font-size:16px}.toolbar button:nth-last-child(-n+2){font-size:14px}.maphead{max-width:130px}.note p:empty{display:none}
+@media(max-width:860px){.foodbox{grid-template-columns:1fr;gap:8px}.foodbox .scene{min-height:320px}.foodbox #pick{gap:6px}.foodbox #pick h2{font-size:20px}table,tbody,td{display:block;width:100%}thead{display:none}tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:13px;gap:5px;border-bottom:1px solid #d8ded5}td{border:none;padding:0;grid-column:1/-1}td:first-child{grid-column:1/2}td:nth-child(4){grid-column:2;grid-row:1;text-align:right;font-size:14px}td:nth-child(2){font-weight:650}td:nth-child(3){color:#536c68}td:nth-child(5):before{content:'两人点单　';color:#a04228;font-weight:600}.foodbox #selection{font-size:14px;padding:9px 12px}#other{padding:12px 6px}#other summary{font-size:15px}#filters button,#towns button{padding:7px 10px;font-size:14px}.intro .base{font-size:14px}nav small{font-size:12px}nav button{font-size:14px}.scene{min-height:355px}.row{gap:10px}.maphead{top:11px;left:10px}.maphead small{display:none}.maphead b{font-size:14px}.hint{font-size:12px}.brand{letter-spacing:0}.arrival{font-size:14px}.toolbar button{padding:3px}.foot{font-size:12px}.stop span{font-size:14px}.leg{font-size:14px}.foodbox .maphead{max-width:155px}.tag{white-space:nowrap}}
+@media(max-width:380px){header a,#info,.brand{font-size:13px}.brand svg{width:24px}.row{gap:8px}.toolbar button{min-width:27px}.maphead{max-width:98px}.choice button{padding:7px}.intro h1{font-size:36px}.stop em{font-size:12px}nav button{font-size:13px}}
+@media print{.foodbox,.choice,dialog,details{display:none}.printonly{display:block}tr{break-inside:avoid}}
+@media(min-width:861px){.foodbox{grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr)}.foodbox .scene{min-height:420px}.paper h2{font-size:27px}.stop span{font-size:14px}.stop em{font-size:13px}.stage .maphead small{display:none}}
+@media(max-width:580px){#pick .kicker,#pick .tag{font-size:13px}.toolbar button:nth-last-child(-n+2){font-size:13px}.mode button{font-size:14px;padding:8px}.note p{font-size:15px}.maphead b{font-size:14px}.maphead{top:15px}}
+.sky,.cal,.place,#daydate{display:flex;align-items:center;gap:6px}.sky{display:inline-flex;gap:3px;vertical-align:middle;font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}.sky svg{width:19px;height:19px;flex-shrink:0;color:#456879}.on .sky svg{color:#def3f7}.sky .sun{color:#db8514}.on .sky .sun{color:#ffcf70}.sky .rain{color:#1682c0}.on .sky .rain{color:#89dafa}
+.cal,.place{justify-content:space-between;line-height:1.45}.cal{font-size:14px;margin-bottom:4px}.place{font-size:16px}.place small{margin:0;font-weight:400;font-size:13px}.cal .sky{font-size:13px}#daydate{flex-wrap:wrap;font-size:14px;gap:4px 10px;margin-bottom:6px}#daydate .sky{color:#375e5a}#arrivalSky{white-space:nowrap}
+@media(max-width:1100px){nav button{padding:9px}.cal,.cal .sky,.place small{font-size:12px}.place{font-size:14px}.cal .sky svg{width:16px;height:16px}.cal{gap:3px}}
+@media(max-width:410px){nav{gap:4px}nav button{padding:7px 5px}.place{font-size:13px}.cal .sky{gap:1px}.cal .sky svg{width:15px;height:15px}}
+@media(max-width:355px){.cal{flex-direction:column;align-items:start;gap:0}.place small{display:none}}
+.wxSource{font-size:13px;color:var(--muted);display:inline-flex;gap:5px;align-items:center;white-space:nowrap}.wxSource a{color:inherit;text-decoration:underline;text-underline-offset:3px}.sky .snow{color:#1767a8}.on .sky .snow{color:#a8e5ff}#daydate{line-height:1.5}.sky{font-variant-numeric:tabular-nums}
+</style></head>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#b44326"/><path d="M5 23L15 10L22 20L27 14L35 23M6 27Q13 24 20 27T34 27M6 31Q13 28 20 31T34 31" stroke="#fff6e1" stroke-width="2"/></svg>山城漫游</div><div class="row"><a href="#days">行程</a><a href="#excursions">周边</a><a href="#food">吃什么</a><button id="info">资料</button></div></header>
+<div class="between intro"><div><h1>重庆<span>六日漫游</span></h1><p>2026年12月25日 周五抵达　<span id="arrivalSky"></span></p></div>
+<div class="base"><b>重庆嘉玺江景酒店（解放碑洪崖洞店）</b><br>渝中区长滨路136号，近白象街</div></div>
+<nav id="days" aria-label="选择行程"></nav>
+<noscript>请用支持脚本的浏览器打开文件，查看每日行程和地图。</noscript><div class="layout" id="tour"><div class="stage">
+<div class="scene"><canvas id="map" aria-label="每日路线立体示意图"></canvas><div class="maphead"><small id="sceneType"></small><b id="district"></b></div>
+<div class="toolbar"><button id="minus" aria-label="缩小">−</button><button id="plus" aria-label="放大">+</button><button id="reset" title="恢复初始视角" aria-label="重置">↺</button><button id="flat">俯视</button><button id="side">高差</button></div>
+<div class="hint"><span id="hint">拖动旋转，轻点站点</span><span id="scale">高差示意</span></div></div>
+<div class="tracker"><div class="between"><b id="where"></b><b id="clock"></b></div><div class="controls"><button id="play" aria-label="播放行程">▶</button><button id="prev" aria-label="上一站">‹</button><div class="plot"><svg id="profile" viewBox="0 0 500 36" preserveAspectRatio="none"></svg><input type="range" id="seek" min="0" step=".001" value="0" aria-label="拖动查看行程"></div><button id="next" aria-label="下一站">›</button></div>
+<div class="between foot"><span id="level"></span><span id="counter"></span></div></div></div>
+<article class="paper"><div id="daydate" class="kicker"></div><h2 id="title"></h2><p id="summary"></p><div class="stops" id="stops"></div><div class="note"><strong id="focus"></strong><p id="detail"></p><p id="tip"></p></div></article></div>
+<section id="excursions" class="section"><h2>周边一日游</h2><p>第四天开车去涪陵，第五天坐高铁去武隆。想少跑一天远路，可以把第四天换成市内慢游。</p></section><div class="choice" id="choices"></div><div class="layout"><div class="regional" id="region"></div><article class="paper" id="comparison"></article></div><section id="food" class="section"><h2>两个人吃重庆</h2><p>点店名看位置，点图钉看招牌菜。想吃得清淡，点单时直接说“不要油辣子，花椒少放，蘸水单独打”。</p></section>
+<div class="foodbox" id="foodbox"><div class="stage" id="eatstage"><div class="scene" id="eatscene"><canvas id="eats" aria-label="市区餐馆立体示意图"></canvas>
+<div class="maphead"><b id="foodzone">渝中半岛</b></div>
+<div class="toolbar"><button id="fout" aria-label="缩小">−</button><button id="fin" aria-label="放大">+</button><button id="fre" aria-label="重置">↺</button><button id="whole">全城</button></div></div>
+<div id="selection" aria-live="polite"></div></div>
+<div id="pick" class="paper"></div></div>
+<div id="filters" class="choice"></div>
+<div class="menubox"><table id="menu"><thead><tr><th>店名和地址</th><th>招牌菜</th><th>值得一尝的理由</th><th>人均</th><th>两人怎么点</th></tr></thead><tbody id="shops"></tbody></table></div>
+<details id="other"><summary>周边食单　涪陵、武隆、北碚、合川、大足</summary><div class="choice" id="towns"></div><div class="menubox"><table><thead><tr><th>店名和地址</th><th>招牌菜</th><th>当地特色</th><th>人均</th><th>两人怎么点</th></tr></thead><tbody id="extras"></tbody></table></div></details>
+<div class="printonly" id="print"></div></main>
+<dialog id="resources"><div class="between"><h3>旅行资料</h3><button onclick="$('resources').close()" aria-label="关闭">×</button></div>
+<details><summary>天气预报</summary><p>天气来自 <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a>，依照 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank" rel="noreferrer">CC BY 4.0</a> 使用。气温取整，天气代码转为中文和图标。市内以渝中为准，周边按景区位置预报。</p></details>
+<details><summary>出行与购票</summary><div id="sources" class="sources"></div></details>
+<details><summary>餐馆与食客评价</summary><div id="foodrefs"></div></details>
+</dialog>
+<script>
+// 编辑区一 · 市区行程。每站依次填写时段、地名、交通、说明和地图标识。
+// 修改文字时请保留最后一项地图标识。第四天默认去涪陵，第五天默认去武隆。
+const plan=[
+  ["渝中半岛", "从朝天门走到洪崖洞", "第1天", "先看两江交汇，午后穿行老街。傍晚从沧白路进洪崖洞，沿着吊脚楼下到嘉滨路。", "夜游选洪崖洞码头的两江游船，别买成白天去弹子石的轮渡票。", [
+    ["上午", "嘉玺酒店", "打车", "上车报“朝天门来福士”，省去从长滨路往上爬的这段坡。", "h"],
+    ["上午", "来福士 · 朝天门", "下车步行", "在朝天门广场看长江和嘉陵江交汇。能见度一般时，逛逛室外平台就好。", "raf"],
+    ["中午", "八一好吃街", "午饭", "想吃小吃就去吴抄手，两个人分一份锅贴。想配米饭就去九九豆花馆。", "bay"],
+    ["午后", "解放碑", "步行", "在纪念碑附近逛一圈，找家店歇歇脚再出发。", "jf"],
+    ["下午", "魁星楼", "步行", "从临江门一侧上广场，走过天桥就是对面大楼的22层。沿公共街巷逛逛老楼，别进医院和居民楼。", "kx"],
+    ["下午", "戴家巷", "喝茶", "沿崖顶老街慢慢走，喝杯茶、垫垫肚子。先别下崖壁步道，等会儿还要上桥。", "dj"],
+    ["下午", "千厮门大桥", "桥上散步", "从洪崖洞这头走上人行道，看一看江北嘴。走十来分钟就折返，遇到限流直接去洪崖洞。", "bridge"],
+    ["傍晚", "洪崖洞 · 11楼", "步行", "从沧白路平街进入11楼。看好标识，坐电梯或走楼梯下到1楼。", "top"],
+    ["傍晚", "洪崖洞 · 1楼", "下楼", "出门就是嘉滨路。先确认船票上的码头和登船时间，再去拍吊脚楼和千厮门大桥。", "low"],
+    ["晚上", "两江夜游", "游船约45分钟", "提前到码头排队，按当天班次登船。排队太久就留在岸边看夜景。", "pier"],
+    ["晚上", "洪崖洞码头", "下船", "到岸后顺着人流走到允许停车的上车点。", "dock"],
+    ["晚上", "嘉玺酒店", "打车回酒店", "从嘉滨路一侧打车回嘉玺酒店。", "h"],
+  ]],
+  ["磁器口", "坐着单轨穿过李子坝", "第2天", "趁早逛磁器口，返程坐2号线去三峡博物馆，顺路体验皇冠大扶梯。", "车内能看到列车进站。想拍穿楼全景，得下车到观景平台，留出半小时。", [
+    ["早上", "嘉玺酒店", "打车转地铁", "先打车到较场口站，再坐1号线到磁器口。两人同行也可直接打车。", "h"],
+    ["上午", "磁器口古镇", "逛古镇", "逛完小巷，去正街76号吃大王油茶，再到77号买陈昌银麻花。中午离开。", "ci"],
+    ["中午", "大坪站", "地铁换乘", "从磁器口坐1号线到大坪，换乘开往较场口的2号线。过佛图关站就准备好相机。", "dp"],
+    ["中午", "李子坝", "单轨穿楼", "在车上看轻轨驶进大楼，再沿嘉陵江坐到曾家岩。", "li"],
+    ["午后", "曾家岩站", "出站步行", "往人民大礼堂方向走，穿过广场就是博物馆。", "zeng"],
+    ["午后", "三峡博物馆", "参观", "带上身份证件。重点看三峡和重庆城市史相关展厅，留两小时左右。", "museum"],
+    ["下午", "皇冠大扶梯上口", "打车", "目的地选“两路口皇冠大扶梯上口”。累了就从博物馆直接回酒店。", "crown"],
+    ["下午", "菜园坝下口", "下行扶梯", "坐扶梯下到菜园坝，上下落差约53米。", "base"],
+    ["傍晚", "嘉玺酒店", "打车回酒店", "回酒店稍作休息。想吃热乎的，去储奇门食味轩喝碗羊肉汤。", "h"],
+  ]],
+  ["南岸看日落", "从龙门浩到南山一棵树", "第3天", "上午晚点出门，在江边吃午饭。日落前两小时从南滨路动身，留出上山和候车时间。", "上山前看看对岸楼群。雾大看不清，就留在南滨路散步，提前吃晚饭。", [
+    ["上午", "嘉玺酒店", "打车", "打车到小什字站，少走一段上坡路。", "h"],
+    ["上午", "小什字站", "地铁", "坐6号线往茶园方向，一站到上新街。想体验长江索道，可先查新华路北站是否运营、排队多久。", "xs"],
+    ["中午", "上新街站", "出站步行", "先去杨久久米线吃碗清炖牛肉米线，再沿指示牌去龙门浩。", "sx"],
+    ["中午", "龙门浩老街", "逛老街", "沿石阶和平台慢慢逛，能坐电梯就少爬坡。时间宽裕再去下浩里。", "long"],
+    ["下午", "南滨路", "江边休息", "喝茶看江景。查去“一棵树观景台”的实时公交，或提前打车，给山路和等车留一个多小时。", "nb"],
+    ["傍晚", "南山一棵树", "公交或打车", "日落前一小时进园，等两岸亮灯后再下山。提前看好返程车。", "ns"],
+    ["晚上", "楠火锅 · 四小区总店", "晚饭", "先问楠火锅能否点鸳鸯锅、要等多久。只有红锅或排队太长，就去渝信川菜吃清淡菜。", "nan"],
+    ["晚上", "嘉玺酒店", "打车回酒店", "回酒店休息，顺手备好明天出门要带的东西。", "h"],
+  ]],
+  ["市内慢游", "鹅岭二厂和红岩村站", "第4天", "想少跑一天远路，就在老厂房里看看展、喝喝茶。", "红岩村站有多段长扶梯。只想休息也可以午饭后直接回酒店。", [
+    ["上午", "嘉玺酒店", "打车", "打车上鹅岭，沿途看看山城屋顶。", "h"],
+    ["上午", "鹅岭二厂", "午饭", "在旧厂房里逛工作室，找家咖啡馆坐一会儿。", "eling"],
+    ["下午", "红岩村站", "打车前往", "从经纬大道一侧的9号线红岩村站4号口进站，体验连续扶梯。返程可按站内指引找直梯。", "hy"],
+    ["下午", "嘉玺酒店", "打车回酒店", "在附近吃晚饭，准备好明天的水和早餐。", "h"],
+  ]],
+  null,
+  ["返程半日", "白象街和凯旋路电梯", "第6天", "最后半天留在渝中半岛，逛老街，坐一趟连接上下半城的公共电梯。", "如果上午就要赶车，可以只在白象街附近吃早饭。", [
+    ["早上", "嘉玺酒店", "寄存行李", "先寄存行李，再轻装逛老街。", "h"],
+    ["上午", "白象街", "步行", "沿街看老建筑，再去凯旋路电梯下站。", "bx"],
+    ["上午", "凯旋路 · 下站", "步行或打车", "找“凯旋路电梯”下站，排队太长就改去附近吃东西。", "kl"],
+    ["上午", "凯旋路 · 上站", "乘直梯", "坐电梯到上半城，逛一小段再坐回来。更想去十八梯的话，二选一即可。", "ku"],
+    ["中午", "嘉玺酒店", "午饭取行李", "在白象街附近吃饭，回酒店取行李。按自己的车次或航班安排返程。", "h"],
+  ]],
+];
+
+// 编辑区二 · 餐馆。依次为地区、店名、地址、招牌菜、特点、人均、点单建议、口味、市区坐标、参考链接。
+const restaurants=[
+  ["解放碑", "九九豆花馆（解放碑步行街店）", "道门口9号附5号，近小什字站7口", "豆花饭、烧白、海带排骨汤", "小碗菜种类多，烧白配饭，嫩豆花解腻。", "26", "两碗饭配一份豆花、一份烧白，再分一碗汤。辣蘸水单放。", "蘸料另放", [0.73, 0.26, 0.42],
+    ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/345682.html", "https://you.ctrip.com/food/158/345682.html", "https://www.dianping.com/shop/H7ZFrWut1ifZ9fuF/photos?pg=2"]],
+  ["解放碑", "吴抄手（中华路店）", "中华路74号", "金钩抄手、鸡汁锅贴", "金钩就是虾米，用清汤衬出馅里的鲜味。", "15–30", "先问有无清汤金钩抄手。各点小碗，再分一份锅贴。", "可点清汤", [0.16, 0.15, 0.58],
+    ["https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/5713cd1e4b8649a18594963eebeaf3d3", "https://m.dianping.com/shop/1654950456?msource=applemaps", "https://www.dianping.com/shop/531283/photos/album/p5"]],
+  ["解放碑", "花市豌杂面（民生路店）", "民生路85号", "豌杂面、清汤抄手", "软糯的豌豆拌着肉酱，刚好裹住面条。", "17", "不要油辣子，少放花椒。若杂酱本身带辣，换清汤抄手。", "先问底料", [-0.57, 0.09, 0.61],
+    ["https://gs.ctrip.com/html5/you/foods/chongqing158/344272.html", "https://you.ctrip.com/food/chongqing158/344272-dianping15804224.html", "https://www.dianping.com/shop/2315611/photos?pg=19"]],
+  ["解放碑", "王鸭子（民城记解放碑好吃街店）", "八一路181号，宜德美食城一层", "卤鸭、卤鹅、卤豆干", "八一路上的老卤味摊，可以少买几样尝鲜。", "15–25", "两人切一小份原味卤鸭，不拌辣油。称重前先报预算。", "选原味", [0.01, -0.08, 0.55],
+    ["https://you.ctrip.com/food/chongqing158/15488112-dianping.html", "https://www.sohu.com/a/76812874_355586"]],
+  ["解放碑", "余记山城小汤圆", "中华巷2号，认准“余记”", "黑芝麻小汤圆", "个头小，皮薄，芝麻馅一咬就流出来。", "7–10", "饭后分一碗。芝麻馅用猪油调制，入口小心烫。", "甜口", [0.08, 0.03, 0.58],
+    ["https://www.cityhui.com/shop/22085.html", "https://cq.cri.cn/20180119/910461c2-bd9c-4a30-bd7a-6c8a6f4869fb.html"]],
+  ["解放碑", "山城老堂口·1636重庆老菜（解放碑洪崖洞店）", "八一路88号，五一天地首层", "豆汤老妈蹄花、传统糖醋排骨", "不点辣子鸡也能吃到一桌重庆老菜。", "75", "蹄花和排骨二选一，配时蔬。看夜景前可以先来这里吃晚饭。", "蘸料另放", [0.35, 0.38, 0.55],
+    ["https://gs.ctrip.com/webapp/gourmet/food/fooddetail/158/24630766.html", "https://m.dianping.com/shop/113858908?msource=applemaps"]],
+  ["较场口", "熨斗糕老烧饼（和平路店）", "和平路133号旁的梯坎", "桂花熨斗糕、甜烧饼", "小摊现烤，外脆内软，出炉时最好吃。", "5–10", "各买一个换着尝。去较场口坐地铁时顺路再买。", "甜口", [-1.2, -0.25, 0.61],
+    ["https://tw.trip.com/restaurant/china/chongqing/detail/restaurant-122667849/"]],
+  ["较场口", "食味轩羊肉馆", "储奇门文化街33号附2号", "羊肉笼笼、羊肉汤、淋汁豆腐", "下半城的蒸羊肉小馆，米粉裹肉蒸，微辣回甜。", "49", "第二天回酒店后去。粉蒸羊肉可能提前拌辣，怕辣就点汤和豆腐，淋汁另放。", "先问底料", [-0.64, -0.77, 0.18],
+    ["https://gs.ctrip.com/html5/you/foods/Chongqing158/16070332.html", "https://www.cqnews.net/1/detail/1320803763245703168/web/content_1320803763245703168.html"]],
+  ["磁器口", "大王油茶（磁器口店）", "磁器口正街76号，茂庄古镇鸡杂二楼", "重庆油茶、红糖凉糕", "热米糊配酥脆馓子，刚拌开时口感最好。", "23", "油茶不加辣子和花椒，调料单放，再分一份凉糕。", "蘸料另放", [-10.33, 3.01, 0.34],
+    ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/15308116.html"]],
+  ["磁器口", "陈昌银麻花（磁器口7号店）", "磁器口正街77号", "原味小麻花、甜味麻花", "磁器口的酥脆小麻花，适合当旅途零嘴。", "10–20", "合买一小袋。买怪味豆也先尝，甜口后面可能带辣。", "选原味", [-10.26, 3.06, 0.32],
+    ["https://www.amap.com/place/B0FFG419S7", "https://jda.cq.gov.cn/web/article/web/content_1462768985577107456.html"]],
+  ["南岸", "杨久久米线", "上新街二巷5号附1号，近龙门浩", "清炖牛肉米线、酸菜米线", "粗米线配牛肉和腌菜，汤底的发酵酸香很有辨识度。", "17", "出上新街站先吃再逛。点清炖牛肉，不加红油，怕酸就少放腌菜。", "可点清汤", [1.97, -1.09, 0.25],
+    ["https://www.dianping.com/shop/532188/photos/album", "https://www.sohu.com/a/198261078_384316", "https://hk.trip.com/restaurant/china/chongqing/detail/restaurant-386703/"]],
+  ["南岸", "渝信川菜（南滨店）", "南滨路67号，近海棠烟雨广场", "开水白菜、鸡汁拌面", "想吃清鲜的川菜，可以试试这家的高汤菜。", "83–87", "分量偏大，先问白菜的价格。离龙门浩有段距离，适合下山后打车来。", "清淡菜", [0.11, -2.05, 0.24],
+    ["https://gs.ctrip.com/html5/you/foods/fooddetail/2015203/5415519.html", "https://www.dianping.com/shop/561023/photos/album"]],
+  ["南岸", "楠火锅（四小区总店）", "南城大道236花园五村3号3单元1至4号", "毛肚、鸭血、耙鸡脚", "小碗菜适合两人多尝几样，红锅偏辣，饭点可能久等。", "90", "先问有没有鸳鸯锅。用清汤涮鲜菜和肉，避开腌辣菜。只有红锅就换渝信。", "先问锅底", [-1.54, -3.0, 0.38],
+    ["https://gs.ctrip.com/html5/you/foods/fooddetail/2/22620527.html", "https://tw.trip.com/restaurant/china/chongqing/detail/restaurant-57298109/"]],
+  ["涪陵", "老三篇食府", "白涛街道兴政路40号附5号", "家常炒菜（招牌未核实）", "白涛街上的家常馆，适合去816工程途中吃午饭。", "30–50", "问能否做榨菜肉丝和清炒时蔬，少盐不加辣。两人一荤一素即可。", "先问做法", null,
+    ["https://www.sohu.com/a/833811155_121123867"]],
+  ["涪陵", "三亩地豆花饭", "涪陵城区宏声大道20号附2号", "热油豆花饭", "热油浇在佐料上激出香气，豆花细嫩。", "15–30", "走涪陵城区才顺路。浇热油前先说不加辣椒，豆花和蘸碟分开。", "蘸料另放", null,
+    ["https://www.sohu.com/a/984154726_121106884", "https://www.sohu.com/a/508726982_121123867"]],
+  ["涪陵", "胡记老字号油醪糟汤圆", "涪陵城区黎明南路18号附15号", "油醪糟汤圆", "坚果、芝麻和醪糟炒出甜香，口感比普通醪糟更厚。", "10–20", "途经城区可分一碗。醪糟含酒，开车的人换别的。", "甜口", null,
+    ["https://hk.trip.com/restaurant/china/chongqing/detail/restaurant-127735448/", "https://dfz.cq.gov.cn/zqlswh/rwby_417819/202404/t20240410_13119557.html"]],
+  ["武隆", "客满楼民间菜餐厅（三叶土鸡）", "仙女山街道碧云路46号", "高山萝卜炖羊肉、蕨粑腊味", "武隆高山萝卜配羊肉，天冷时热汤尤其合适。", "73", "先问羊肉有没有小份。若只能点大锅，换蕨粑炒腊肉，不放干辣椒。", "先问做法", null,
+    ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/15158461.html"]],
+  ["武隆", "余家庄私房菜（银杏大道店）", "仙女山街道银杏大道，大卫营酒店附近", "蕨粑腊肉、炒鲜竹笋、碗碗羊肉", "蕨粑有嚼劲，配腊肉下饭，碗装羊肉适合两人加菜。", "68", "点蕨粑腊肉配当季素菜，少盐免辣。赶车时先问出餐时间。", "先问做法", null,
+    ["https://gs.ctrip.com/html5/you/foods/fooddetail/120015/11604434.html", "https://you.ctrip.com/food/158/11604434.html"]],
+  ["武隆", "铭记·山珍一品汤（仙女镇店）", "仙女山街道逸云路1号，距游客中心约1公里", "土鸡野菌汤、米豆腐", "清鲜的菌汤配米豆腐，走完峡谷后暖暖身。", "60–90", "先问最小锅和锅底费，蘸水单放。回程时间宽裕再去。", "可点清汤", null,
+    ["https://you.ctrip.com/food/158/24377195.html", "https://us.trip.com/restaurant/china/chongqing/detail/restaurant-60506889/"]],
+  ["北碚", "兼善包", "北碚老城老舍旧居门口", "兼善小笼包", "传统兼善大包做成了小笼包，馅里有酱香。", "8–18", "两人合点一笼，趁热吃，留点胃口吃抄手。", "咸鲜", null,
+    ["https://www.sina.cn/news/detail/5319159273489846.html", "https://finance.sina.cn/2025-12-30/detail-inhenxxx7661650.d.html"]],
+  ["北碚", "团山堡李抄手（北碚老城地铁站店）", "静宁路重百三店正门对面", "抄手", "离北碚站近，回程前吃碗热食很方便。", "12–22", "先问清汤口味，不放红油和花椒。", "可点清汤", null,
+    ["https://www.trip.com/restaurant/china/chongqing/detail/restaurant-78565887/"]],
+  ["合川", "陈蹄花", "合阳街道锦城路明珠苑1号", "合川肉片", "肉片裹上蛋液和豆粉煎香，咸鲜中带点甜酸。", "35–60", "一盘肉片配一份素菜，趁外皮还脆就吃。", "咸鲜", null,
+    ["https://cq.bendibao.com/tour/202564/153710.shtm", "https://shareapp.cqliving.com/8/web/article/1462745677446598656/web/content_1462745677446598656.htm"]],
+  ["合川", "合川桃片总厂一门市", "苏家街20号附3号", "合川桃片", "糯米粉配核桃，切成薄片，是当地的传统糕点。", "8–20", "先买小包香甜口味，怕麻就跳过椒盐味。", "甜口", null,
+    ["https://www.amap.com/place/B00170HTOM", "https://www.hcdyc.cn/dyc/hcwl/lghc/ttcp/hctpdhfVA/index.html"]],
+  ["大足", "石魂冬菜蛋炒饭", "宝顶老街", "冬菜蛋炒饭、冬菜包子", "用大足本地腌制的冬菜提鲜，适合看完石刻简单吃。", "12–25", "炒饭少盐不加辣，包子分着尝。", "咸鲜", null,
+    ["https://www.dazu.gov.cn/zwxx_175/qxdt/202604/t20260403_15590956_zbb.html"]],
+  ["大足", "刘乌棒乌鱼汤锅", "大足城区龙岗街道办事处对面", "乌鱼汤锅", "在城区吃鱼的备选，适合想喝热汤的两个人。", "40–70", "先问清汤小锅、鱼的重量和总价。只逛宝顶山就不必绕进城。", "先问锅底", null,
+    ["https://www.dazu.gov.cn/qzfjz/lgjdbsc/ljgyy/hwj/202309/t20230926_12382849.html"]],
+];
+const foods=restaurants.map(x=>x.slice(0,x[8]?9:8)),urls=restaurants.map(x=>x[9]);
+
+// 编辑区三 · 周边行程。每项最后两行是铁路和自驾方案。
+const trips=[
+  ["武隆", "武隆", "天生三桥", "把时间都留给天生三桥。算上换乘、下坑和走出峡谷，留出四到五小时。", "上山前先问返程班车。出口观光车曾因施工停运，按多走约800米留时间。", [671, 330],
+    ["145–215", "重庆东站", "武隆南站", "35–55", "30–45", "35–50", "45–65", "仙女山游客中心换乘", [433, 281], [659, 378], "重庆东 → 巴南 → 南川北 → 水江西 → 武隆南"],
+    ["150–200", "G65 包茂高速", "武隆城区", "仙女山游客中心", "沿包茂高速到武隆，再开往仙女山游客中心。停车后换乘景区中转车。", "M377 215 Q380 310 490 355 T654 365 L671 330"]],
+  ["大足", "大足", "宝顶山石刻", "上午看宝顶山石刻，重点看千手观音和卧佛，午饭后再慢慢逛一圈。", "大足南站离宝顶山还有一段路，返程车最好提前约好。", [85, 150],
+    ["135–195", "重庆西站", "大足南站", "35–55", "30–45", "30–40", "40–55", "打车去宝顶山游客中心", [312, 241], [95, 278], "重庆西 → 大足南 · 成渝高铁"],
+    ["100–140", "G5013 渝蓉高速", "大足城区", "宝顶山游客中心", "沿渝蓉高速往西，到大足后按标识开往宝顶山游客中心。", "M377 215 Q290 174 192 194 T85 150"]],
+  ["涪陵", "涪陵", "816工程", "去白涛看816工程。中午在镇上吃饭，下午跟讲解走地下洞体，预留两到三小时。", "自驾提前办好取车手续。坐动车可在“愉客行”查涪陵北站往返816工程的旅游直通车。", [652, 227],
+    ["150–225", "重庆北站", "涪陵北站", "25–45", "30–45", "35–50", "60–85", "旅游直通车或打车", [395, 164], [581, 172], "重庆北 → 长寿北 → 涪陵北"],
+    ["120–165", "G50S 沪渝南线", "涪陵", "白涛 · 816工程", "走沪渝南线到涪陵，再沿乌江去白涛，目的地选“816工程景区”。", "M377 215 Q455 254 565 207 T652 227"]],
+  ["合川", "合川", "钓鱼城", "从半边街游客中心上山，走一小段古城墙，看三江汇流。", "石板路不平，到游客中心先问能否乘车上山。雨天可以改去北碚。", [252, 61],
+    ["95–165", "重庆北站", "合川站", "25–45", "30–45", "25–45", "15–30", "打车或乘旅游公交", [395, 164], [208, 94], "重庆北 → 合川 · 动车"],
+    ["75–110", "G75 兰海高速", "合川", "半边街游客中心", "走兰海高速经北碚到合川，车停半边街游客中心。", "M377 215 Q299 171 292 116 T252 61"]],
+  ["北碚", "北碚", "北碚老城", "坐6号线到北碚老城，吃点小吃，到嘉陵江边走走，再找家茶馆坐一下午。", "回程仍坐6号线到小什字，再打车回酒店。", [309, 122],
+    ["70–110", "小什字站", "北碚站", "10–20", "5–10", "50–65", "5–15", "步行到老城", [365, 200], [299, 135], "小什字 → 红旗河沟 → 北碚 · 6号线"],
+    ["50–80", "G75 兰海高速", "北碚", "北碚老城", "沿兰海高速往北碚方向开。进老城后停好车，步行逛街。", "M377 215 Q328 188 309 122"]],
+];
+// 编辑区四 · 出行地天气预报。页面保留最近一次成功获取的预报。
+// 天气计算开始
+const points={渝中:[29.56,106.57],涪陵:[29.555,107.577],武隆:[29.434,107.801],合川:[30.005,106.315],大足:[29.754,105.794],北碚:[29.825,106.438]};
+const areas=Object.keys(points), lastDay='2026-12-31';
+const conditions={0:'晴',1:'晴间少云',2:'多云',3:'阴',45:'雾',48:'雾凇',51:'毛毛雨',53:'细雨',55:'较强毛毛雨',56:'冻毛毛雨',57:'冻毛毛雨',61:'小雨',63:'中雨',65:'大雨',66:'冻雨',67:'冻雨',71:'小雪',73:'中雪',75:'大雪',77:'米雪',80:'阵雨',81:'阵雨',82:'强阵雨',85:'阵雪',86:'强阵雪',95:'雷雨',96:'雷雨伴冰雹',99:'雷雨伴冰雹'};
+const dates=Array.from({length:7},(_,i)=>'2026-12-'+(25+i));
+const inChina=ms=>new Date(ms+8*3600000).toISOString().slice(0,10);
+const forecastURL='https://api.open-meteo.com/v1/forecast?latitude='+areas.map(k=>points[k][0]).join(',')+'&longitude='+areas.map(k=>points[k][1]).join(',')+'&daily=weather_code,temperature_2m_min,temperature_2m_max&timezone=Asia%2FShanghai&forecast_days=8';
+const relevant=loc=>loc==='渝中'?dates:dates.slice(4,6);
+function validWeather(v,d,now){
+ return Array.isArray(v)&&v.length===4&&Number.isFinite(v[0])&&Number.isFinite(v[1])&&v[0]>=-50&&v[1]<=60&&v[0]<=v[1]&&Number.isInteger(v[2])&&Object.hasOwn(conditions,v[2])&&Number.isSafeInteger(v[3])&&v[3]>0&&v[3]<=now+60000&&inChina(v[3])<=d;
+}
+function mergeWeather(dest,src,now){
+ for(const loc of areas)for(const d of relevant(loc)){
+  const k=loc+d,v=src?.[k];
+  if(validWeather(v,d,now)&&(!dest[k]||v[3]>dest[k][3]))dest[k]=v;
+ }
+}
+function unpackWeather(list,now){
+ const rows={},today=inChina(now);
+ if(!Array.isArray(list)||list.length!==areas.length)return rows;
+ areas.forEach((loc,i)=>{
+  const row=list[i],daily=row?.daily,xy=points[loc];
+  if(!Array.isArray(daily?.time)||row.utc_offset_seconds!==28800||daily.time[0]!==today||
+   !Number.isFinite(row.latitude)||!Number.isFinite(row.longitude)||Math.abs(row.latitude-xy[0])>.25||Math.abs(row.longitude-xy[1])>.25)return;
+  for(const d of relevant(loc)){
+   const j=daily.time.indexOf(d);
+   if(j<0||d<today)continue;
+   const v=[daily.temperature_2m_min?.[j],daily.temperature_2m_max?.[j],daily.weather_code?.[j],now];
+   if(validWeather(v,d,now))rows[loc+d]=[Math.round(v[0]),Math.round(v[1]),v[2],now];
+  }
+ });
+ return rows;
+}
+// 天气计算结束
+const embeddedWeather={"渝中2026-12-25":[7,11,3,1798066897000],"渝中2026-12-26":[6,10,3,1798066897000],"渝中2026-12-27":[4,13,45,1798066897000],"渝中2026-12-28":[4,13,45,1798066897000],"渝中2026-12-29":[5,14,3,1798066897000],"渝中2026-12-30":[6,11,45,1798066897000],"渝中2026-12-31":[8,10,51,1798066897000],"涪陵2026-12-29":[4,12,3,1798066897000],"涪陵2026-12-30":[4,10,3,1798066897000],"武隆2026-12-29":[3,11,3,1798066897000],"武隆2026-12-30":[3,8,51,1798066897000],"合川2026-12-29":[2,15,3,1798066897000],"合川2026-12-30":[4,12,3,1798066897000],"大足2026-12-29":[3,14,3,1798066897000],"大足2026-12-30":[5,11,3,1798066897000],"北碚2026-12-29":[4,15,3,1798066897000],"北碚2026-12-30":[6,13,3,1798066897000]};
+const reportKey='cq-weather-202612-v1';
+const forecast={};
+mergeWeather(forecast,embeddedWeather,Date.now());
+function loadWeather(){
+ try{mergeWeather(forecast,JSON.parse(localStorage.getItem(reportKey)),Date.now())}catch{}
+}
+loadWeather();
+function forecastIcon(code){
+ if(code===0)return 'sun';
+ if(code<=2)return 'mix';
+ if(code===3)return 'cloud';
+ if(code===45||code===48)return 'fog';
+ if((code>=71&&code<=77)||code===85||code===86)return 'snow';
+ return code>=95?'storm':'rain';
+}
+function displayDate(ms){
+ const d=inChina(ms);
+ return Number(d.slice(5,7))+'月'+Number(d.slice(8))+'日';
+}
+function showWeather(){
+ const item=D();
+ $('arrivalSky').innerHTML=sky(-1);
+ $('days').innerHTML=plan.map((p,i)=>'<button aria-pressed="'+(day===i)+'" class="'+(day===i?'on':'')+'" onclick="selectDay('+i+')"><span class="cal"><span>12/'+(26+i)+'</span>'+sky(i)+'</span><span class="place">'+p[0]+'<small>周'+weeks[i]+'</small></span></button>').join('');
+ $('daydate').innerHTML='<span>12月'+(26+day)+'日 周'+weeks[day]+' · '+item[2]+'</span>'+sky(day,true);
+ $('print').innerHTML=plan.map((p,i)=>'<section><h3>12月'+(26+i)+'日 周'+weeks[i]+' · '+p[1]+'　'+sky(i,true)+'</h3>'+p[5].map(s=>'<div><b>'+s[0]+' '+s[1]+' · '+s[2]+'</b> '+s[3]+'</div>').join('')+'<p>'+p[4]+'</p></section>').join('')
+ const loc=assigned[day]?item[0]:'渝中',stamp=forecast[loc+dates[day+1]][3];
+ $('daydate').insertAdjacentHTML('beforeend','<span class="wxSource"><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer" aria-label="天气数据来自 Open-Meteo">Open-Meteo</a> · '+displayDate(stamp)+'更新</span>');
+}
+let fetching=false, retryAt=0;
+async function checkWeather(){
+ const now=Date.now(),today=inChina(now);
+ if(fetching||now<retryAt||today>lastDay||today<'2026-12-24')return;
+ loadWeather();
+ const pending=areas.some(loc=>relevant(loc).some(d=>d>=today&&inChina(forecast[loc+d][3])<today));
+ if(!pending)return;
+ fetching=true;
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),9000);
+ try{
+  const res=await fetch(forecastURL,{signal:ctrl.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
+  if(!res.ok)throw Error('天气暂时不可用');
+  const data=unpackWeather(await res.json(),now);
+  if(Object.keys(data).length){
+   mergeWeather(forecast,data,now);
+   try{localStorage.setItem(reportKey,JSON.stringify(forecast))}catch{}
+   showWeather();
+  }
+ }catch{}finally{clearTimeout(timer);fetching=false;retryAt=Date.now()+30*60000}
+}
+function watchWeather(){
+ if(inChina(Date.now())>lastDay)return;
+ const update=()=>{if(!document.hidden)checkWeather()};
+ update();
+ window.addEventListener('online',()=>{retryAt=0;update()});
+ window.addEventListener('pageshow',update);
+ window.addEventListener('storage',e=>{if(e.key===reportKey){loadWeather();showWeather()}});
+ document.addEventListener('visibilitychange',update);
+ const poll=setInterval(()=>{if(inChina(Date.now())>lastDay)clearInterval(poll);else update()},15*60000);
+}
+const weeks='六日一二三四';
+function sky(i,full=false){
+ const loc=assigned[i]?plan[i][0]:'渝中';
+ const [low,high,code,updated]=forecast[loc+dates[i+1]],type=forecastIcon(code),desc=conditions[code];
+ const sun='<g class="sun" stroke="currentColor"><circle cx="12" cy="12" r="4.8" fill="currentColor"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>';
+ const cloud='<path fill="currentColor" d="M6 17a4.5 4.5 0 0 1-.3-9 6.5 6.5 0 0 1 12.6 1 4 4 0 1 1 .1 8Z"/>';
+ const shape={sun,fog:cloud+'<path stroke="currentColor" d="M3 19h18M6 22h12"/>',snow:cloud+'<path class="snow" stroke="currentColor" d="M7 19v3m-1.5-1.5h3M16 19v3m-1.5-1.5h3"/>',storm:cloud+'<path fill="#eca200" d="M12 12h5l-4 5h3l-8 7 2-6H8Z"/>',mix:'<g transform="translate(1 -1) scale(.8)">'+sun+'</g><g transform="translate(4 6) scale(.8)">'+cloud+'</g>',cloud:'<g transform="translate(0 2)">'+cloud+'</g>',rain:cloud+'<path class="rain" stroke="currentColor" d="M8 19l-1 2m6-2-1 3m6-3-1 2"/>',haze:'<g transform="translate(2 0) scale(.8)">'+sun+'</g><path stroke="currentColor" d="M3 17h18M6 21h12"/>'}[type];
+ const label=loc+' · '+desc+' · '+low+'至'+high+'摄氏度';
+ return '<span class="sky" role="img" aria-label="'+label+'" title="'+label+'（'+displayDate(updated)+'更新）"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" fill="none">'+shape+'</svg>'+(full?desc+'　':'')+low+'–'+high+'°C</span>';
+}
+// 以下为地图及页面逻辑。
+const $=id=>document.getElementById(id),hotel="嘉玺酒店",home="回酒店时，定位到渝中区长滨路136号，靠近白象街。";
+const city4=plan[3], assigned=[null,null,null,[2,1],[0,0],null];
+$('arrivalSky').innerHTML=sky(-1);
+let trip=0,mode=0,day=0,pos=0,run=false,stamp,raf,active=-1;
+function outing(d,i,m){
+ let [cn,en,spot,desc,tip,,r,c]=trips[i],wk=d===3?'第4天':'第5天',a=i===0,b=i===4;
+ const times=m?['早上','上午','下午',i===4?'下午':a?'晚上':'傍晚']:
+ [a?'清晨':'早上',b?'上午':'早上','上午','上午','下午','下午',b?'下午':'傍晚',a?'晚上':'傍晚'];
+ let rows=m?[[hotel,'自驾出发',c[4],'origin'],[spot,'抵达',desc,'dest'],[c[3],'返程',tip,'dest'],[hotel,'回到酒店',home,'origin']]:
+ [[hotel,'出发','到'+r[1]+'预留'+r[3]+'分钟。'+(a?'带好早餐，提前约车。':'先查好返程时间。'),'origin'],
+ [r[1],b?'进站':'到站候车',a?'按车票上的发车时间，预留约40分钟进站候车。':'进站候车约'+r[4]+'分钟。'+r[10],'st'],
+ [r[2],b?'地铁':'乘车抵达',r[7]+'，预留'+r[6]+'分钟。先看好回程班次。','end'],
+ [spot,b?'步行':'换乘抵达',desc,'dest'],
+ [a?'仙女山游客中心':spot,'返程',tip,'dest'],
+ [r[2],b?'步行':'到站候车',a?'从游客中心下山，给返程进站留足时间。':'核对返程时间和乘车方向。','end'],
+ [r[1],b?'地铁':'乘车抵达','回酒店约需'+r[3]+'分钟。','st'],
+ [hotel,'回到酒店',home,'origin']];
+ return [cn,cn+' · '+spot,wk+' · '+(m?'自驾':b?'地铁':'铁路换乘'),desc,a&&!m?'在铁路12306查好往返车次，尽量选早班车去、傍晚回。'+tip:tip,rows.map((x,j)=>[times[j],...x])];
+}
+plan[3]=outing(3,2,1);plan[4]=outing(4,0,0);
+const R=(n)=>Math.round(n),mix=(a,b,t)=>a+(b-a)*t,lerp=(a,b,t)=>a.map((v,i)=>mix(v,b[i],t)),clamp=(x,l,h)=>Math.max(l,Math.min(h,x)),D=()=>plan[day],S=()=>D()[5],key=s=>s[4];
+function choose(i,m){trip=i;mode=m;region()}
+function setTrip(d,i,m){
+ if(i!==null&&assigned[d===3?4:3]?.[0]===i){if(d===3){assigned[4]=[i===0?2:0,i===0?1:0];plan[4]=outing(4,...assigned[4])}else{assigned[3]=null;plan[3]=city4}}
+ assigned[d]=i===null?null:[i,m];plan[d]=i===null?city4:outing(d,i,m);selectDay(d);$('days').scrollIntoView({block:'start'})
+}
+const origin=[377,215];
+function rail(i){let t=trips[i],r=t[6];return [origin,r[8],r[9],t[5]]}
+function region(){
+ const t=trips[trip],r=t[6],c=t[7],b=trip===4,L=rail(trip),j=trip;
+ $('choices').innerHTML=trips.map((t,i)=>'<button class="'+(i===j?'on':'')+'" onclick="choose('+i+','+(i===1||i===2?1:0)+')">'+t[0]+' · '+t[2]+'</button>').join('');
+ const txt=(p,name,dy=0,dx=0,col='#345b58',sz=17)=>'<text text-anchor="middle" x="'+(p[0]+dx)+'" y="'+(p[1]+dy)+'" fill="'+col+'" font-size="'+sz+'" font-weight="650" stroke="#e4eee6" stroke-width="5" paint-order="stroke">'+name+'</text>';
+ let s='<svg viewBox="0 0 760 440" aria-label="重庆周边交通示意图"><defs><pattern id="g" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V0H34" fill="none" stroke="#a5bcb1" opacity=".35"/></pattern></defs><rect width="760" height="440" fill="url(#g)"/>';
+ for(let k=0;k<16;k++)s+='<path d="M'+(240+k*18)+' 440 q-120 -135 -60 -191 t-85 -250" stroke="#749f8b" opacity=".12" fill="none"/>';
+ s+='<path d="M0 336 Q122 329 178 359 T304 270 Q340 205 377 215 C457 256 401 117 520 170 S630 222 672 140 T770 94 M177 -10 C182 60 258 34 250 69 S330 89 315 132 S300 200 377 215 M611 190 Q665 243 638 300 T741 453" stroke="#a6cccd" stroke-width="9" fill="none"/>';
+ trips.forEach((a,i)=>s+='<path d="'+a[7][5]+'" stroke="#749b92" stroke-width="2" fill="none" stroke-dasharray="4 5"/>');
+ s+='<path d="'+c[5]+'" fill="none" stroke="#bf562d" stroke-width="'+(mode?5:2.4)+'" opacity="'+(mode?1:.57)+'"/><polyline points="'+L.join(' ')+'" stroke="#096564" stroke-width="'+(mode?2:5)+'" opacity="'+(mode?.55:1)+'" fill="none" stroke-dasharray="10 5"/>';
+ if(!mode){for(let n=1;n<=2;n++){let p=L[n];s+='<rect x="'+(p[0]-5)+'" y="'+(p[1]-5)+'" width="10" height="10" fill="#0a6963"/>'+txt(p,r[n],n===1?(j===1?30:j===4?19:-17):(j===2?-16:30),n===1?(j===4?76:j===1?-34:27):j===4?-48:j===3?-36:0,'#096161',16)}}
+ trips.forEach((a,i)=>{let p=a[5];s+='<g role="button" tabindex="0" onclick="choose('+i+',mode)" onkeydown="if(event.key===\'Enter\')choose('+i+',mode)"><circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+(i===j?10:6)+'" fill="'+(i===j?'#ba4c29':'#497971')+'" stroke="#fff" stroke-width="3"/>'+txt(p,a[0]+' '+(i===4?'':a[2].replace('宝顶山','')),[-19,-18,31,-19,-14][i],[0,0,0,0,18][i],i===j?'#af4426':'#476a62',i===j?21:17)+'</g>'});
+ s+='<circle cx="377" cy="215" r="8" fill="#183c38" stroke="white" stroke-width="3"/>'+txt(origin,'重庆',31,0,'#153d39',21)+txt([713,38],'北 ↑')+'<path d="M26 405H74" stroke="#bf562d" stroke-width="4"/>'+txt([119,411],'自驾')+'<path d="M173 405H221" stroke="#096564" stroke-dasharray="9 4" stroke-width="4"/>'+txt([285,411],b?'地铁':'铁路换乘')+'</svg>';
+ $('region').innerHTML=s;
+ const mins=v=>v+'分钟',du=v=>{let [a,b]=v.split('–').map(Number),f=n=>n<60?n+'分钟':Math.floor(n/60)+'小时'+(n%60?(n%60)+'分':'');return f(a)+'至'+f(b)};
+ let legs=mode?[['嘉玺酒店 → '+c[2],c[1]],[c[2]+' → '+c[3],'当地道路']]:[['酒店 → '+r[1],mins(r[3])],['进站候车',mins(r[4])],[r[1]+' → '+r[2],mins(r[5])],[r[7],mins(r[6])]];
+ $('comparison').innerHTML='<div class="kicker">'+t[0]+' · '+t[2]+'　公路约'+['150–175','100–125','115–140','65–85','35–50'][trip]+'公里</div><h3>从酒店出发，单程约'+du((mode?c:r)[0])+'</h3><div class="mode"><button class="'+(!mode?'on':'')+'" onclick="choose(trip,0)">'+(b?'地铁':'动车换乘')+' · '+mins(r[0])+'</button><button class="'+(mode?'on':'')+'" onclick="choose(trip,1)">自驾 · '+mins(c[0])+'</button></div><p>'+(mode?c[4]:r[10])+'</p><div class="route">'+legs.map(l=>'<div class="leg"><span>'+l[0]+'</span><b>'+l[1]+'</b></div>').join('')+'</div><p>'+t[4]+'</p><div class="apply">'+[3,4].map(d=>'<button onclick="setTrip('+d+',trip,mode)">'+(assigned[d]?.[0]===trip&&assigned[d][1]===mode?'查看':'安排在')+'第'+(d+1)+'天</button>').join('')+(assigned[3]?'<button onclick="setTrip(3,null,0)">第4天改为市内慢游</button>':'')+'</div><p class="itin">第4天 · '+plan[3][0]+'　第5天 · '+plan[4][0]+'</p>';
+}
+const C=$('map'),PI=Math.PI;let g=C.getContext('2d');
+const P={bridge:[.44,1.54,.52],dock:[.56,1.08,.04],dp:[-6,-.64,.58],zeng:[-2.69,1.03,.31],xs:[.72,.44,.44],sx:[1.94,-1.01,.24],ns:[2.94,-1.69,1.78],hy:[-6.93,-.08,.46],bx:[.23,-.55,.19],ku:[-.57,-.52,.58],kl:[-.57,-.59,.12],h:[.04,-.8,.08],raf:[1.58,1.08,.28],bay:[-.02,-.04,.57],jf:[-.18,.27,.62],kx:[-.75,.62,.64],dj:[-.39,.83,.59],top:[.27,.89,.52],low:[.28,1.01,.09],pier:[.56,1.08,.04],museum:[-2.87,.63,.72],eling:[-4.8,-.49,1.01],li:[-5.06,.14,.25],crown:[-3.21,-.54,.68],base:[-3.1,-.95,.24],north:[.77,.18,.52],south:[1.57,-1.15,.52],long:[1.77,-.91,.32],nb:[1.63,-.69,.1],nan:[-1.54,-3,.38],ci:[-10.3,3.04,.27],lunch:[-10.48,3.26,.28],zh:[-11.62,3.62,.95],shi:[-1.07,-.29,.6],shil:[-.99,-.96,.13],air:[1.89,2.23,.08]};
+const labels={bridge:'千厮门大桥',dock:'返航',dp:'大坪',zeng:'曾家岩',xs:'小什字',sx:'上新街',ns:'南山一棵树',hy:'红岩村',bx:'白象街',ku:'上站',kl:'凯旋路',h:'嘉玺酒店',raf:'来福士',bay:'八一好吃街',jf:'解放碑',kx:'魁星楼',dj:'戴家巷',top:'洪崖洞 11楼',low:'洪崖洞 1楼',pier:'夜游码头',museum:'三峡博物馆',eling:'鹅岭二厂',li:'李子坝',crown:'两路口',base:'菜园坝',north:'索道北站',south:'索道南站',long:'龙门浩',nb:'南滨路',nan:'楠火锅',ci:'磁器口',lunch:'午餐',zh:'渣滓洞',shi:'十八梯上口',shil:'十八梯下口',air:'↗ 江北机场'};
+const paths={bridge:[[.53,.89,.54]],dp:[[-9.72,1.98,.34],[-7.81,.46,.58]],zeng:[[-4.35,.37,.27],[-3.62,.71,.33]],xs:[[.53,-.22,.33]],sx:[[1.35,-.16,-.12]],hy:[[-5.6,-.4,.68]],kl:[[-.16,-.65,.14]],raf:[[.62,-.53,.1],[1.11,.09,.2]],bay:[[1,.83,.4],[.64,.48,.54],[.38,-.03,.59]],kx:[[-.52,.32,.63]],dj:[[-.61,.75,.6]],top:[[.56,.86,.52]],pier:[[.4,1.04,.07]],museum:[],eling:[[-3.59,.01,.67],[-4.2,-.3,.82]],li:[[-5.27,-.29,.72]],crown:[[-3.12,.09,.58]],north:[[.48,-.36,.23]],south:[[1.17,-.48,.47]],ns:[[2.23,-.83,.45],[2.87,-1.12,1.02],[2.56,-1.41,1.29]],nan:[[2.55,-2.19,1.05],[1.29,-2.64,.46],[-.39,-1.98,.25]],ci:[[-1.2,-.31,.51],[-3.22,-.55,.58],[-5.58,-.72,.68],[-7.81,.46,.58],[-9.72,1.98,.34]],zh:[[-11.03,3.12,.51]],shi:[[-.49,-.65,.27]],air:[[.86,-.01,.22],[1.71,.85,.31]]};
+const backPaths={ku:[P.kl],hy:[[-5.07,-.74,.76],[-3.28,-.53,.57],[-2.53,-1.18,.22]],dock:[[1.35,1.49,0],[2.02,1.64,0],[2.17,1.3,0],[1.56,.46,0],[2.22,1.28,0],[2.09,1.73,0],[1.51,1.58,0],[.52,1.38,0],[-.47,1.34,0],[.56,1.08,.06],[1.69,1.21,.14],[1.3,.28,.15],[.75,-.4,.09]],base:[[-2.04,-1.24,.15],[-1.07,-1.06,.1]],nan:[[-1.69,-2.13,.26],[-1.84,-1.18,.32],[-1,-1.01,.11]],zh:[[-10.66,2.78,.29],[-9.15,1.16,.35],[-6.6,.01,.48],[-5.02,.18,.27],[-3.89,.58,.27],[-2.38,1.04,.22],[-1.08,1.06,.31],[-.46,.42,.61]],shil:[[-.48,-.94,.09]]};
+const banks=[[-16,2.4,5],[-12,1.8,4.4],[-10.6,.84,3.85],[-9.3,-.05,2.36],[-8,-.82,1.72],[-6.5,-1.41,.71],[-5.5,-1.54,.22],[-4.6,-1.49,.39],[-3.55,-1.25,.72],[-2.85,-1.24,1.08],[-1.86,-1.21,1.22],[-1.01,-1.09,1.06],[0,-.89,.98],[.64,-.53,1.09],[1.1,.02,1.18],[1.58,.69,1.34],[1.95,1.46,1.46],[4,5,3.7],[8,9,7.6]];
+function bank(x,i){let n=1;while(n<banks.length-1&&x>banks[n][0])n++;let a=banks[n-1],b=banks[n];return mix(a[i],b[i],(x-a[0])/(b[0]-a[0]))}
+function terrain(x,v,k){
+ let a=bank(x,1),b=bank(x,2),f=clamp((x-1.95),0,1);
+ if(k===0)return [x,mix(a,b,v),Math.sin(v*PI)**.66*(.64+.45*Math.exp(-((x+4.8)**2))) *clamp((1.95-x)*1.44,0,1)];
+ let y=k===1?b+.62+v*4.8:a-.88-f*.55-v*4.8;
+ return [x,y,(1-Math.exp(-v*6))*(.43+.09*Math.sin(x*2+v*4)+(k===2?.71*Math.exp(-((x-3)**2)*.64):.14))];
+}
+let side=false,angle,tilt,scale,cx,cy,W,H,zoom,canvasCache,hits=[],zones=[],linepaths=[],panx,pany;
+function proj(p){let x=p[0]-cx,y=p[1]-cy,u=x*Math.cos(angle)-y*Math.sin(angle),v=x*Math.sin(angle)+y*Math.cos(angle);return [W/2+panx+u*scale,H*.55+pany-(v*Math.sin(tilt)+p[2]*Math.cos(tilt))*scale]}
+function path(q,fill,stroke,width=1,dash=[]){if(!q.length)return;g.beginPath();q.forEach(([x,y],j)=>j?g.lineTo(x,y):g.moveTo(x,y));if(fill){g.closePath();g.fillStyle=fill;g.fill()}if(stroke){g.strokeStyle=stroke;g.lineWidth=width;g.setLineDash(dash);g.stroke();g.setLineDash([])}}
+function wire(q,color,w,d){path(q.map(proj),null,color,w,d)}
+function dot(p,r,col){g.beginPath();g.arc(...p,r,0,2*PI);g.fillStyle=col;g.fill()}
+function word(s,p,c,size=12,bold=500){g.font=bold+' '+size+'px system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillStyle=c;g.fillText(s,...p)}
+function box(p,w,l,h,special=false){
+ let [x,y,z]=p,a=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([i,j])=>[x+i*w/2,y+j*l/2,z]),b=a.map(([x,y])=>[x,y,z+h]),col=special?'#adeadb90':'#9fdbd449';
+ for(let i of [0,1,2,3]){let j=(i+1)%4;path([a[i],a[j],b[j],b[i]].map(proj),i%2?'#5ba2a41b':'#86c8bb16',col,.48)}
+ path(b.map(proj),special?'#b7efe383':'#a0d7c446',col,.6);
+ if(h>.44)for(let v=.12;v<h;v+=.12)wire(a.slice(0,3).map(([x,y])=>[x,y,z+v]),col,.45);
+}
+function bridge(a,b){
+ wire([a,b],'#133643',5);wire([a,b],'#ccdbc6aa',2.6);
+ for(let t of [.29,.71]){let p=lerp(a,b,t),q=[p[0],p[1],p[2]+.43];wire([[p[0],p[1],0],q],'#c6e5d4ce',2.5);
+ for(let j=-4;j<=4;j++)wire([q,lerp(a,b,t+j*.053)],'#cbe6db99',.62)}
+}
+function renderCity(){
+ let seed=332;let random=()=>((seed=seed*16807%2147483647)/2147483647);
+ let grad=g.createRadialGradient(W*.51,H*.51,0,W*.5,H*.5,W*.78);grad.addColorStop(0,'#205066');grad.addColorStop(1,'#081f2d');g.fillStyle=grad;g.fillRect(0,0,W,H);
+ for(let i=0;i<420;i++){let x=random()*W,y=random()*H;path([[x,y],[x+random()*12,y-1]],null,'#9ee2e323',.6)}
+ let buildings=[];
+ for(let k of [1,2,0]){
+ let a=k===0?1.95:7,start=day===3||day===1?-15:-8,n=day===3?80:76,m=k===0?18:22,pt=(i,j)=>terrain(mix(start,a,i/n),j/m,k);
+ let poly=[];for(let i=0;i<=n;i++)poly.push(pt(i,0));for(let i=n;i>=0;i--)poly.push(pt(i,m));
+ path(poly.map(proj),k?'#163a3fef':'#245455f5','#87d7bf99',1.3);
+ for(let j=0;j<=m;j++){
+ let line=[];for(let i=0;i<=n;i++)line.push(pt(i,j));wire(line,j===0||j===m?'#91cfb9aa':'#90d7bf42',j===0?1.1:.65);
+ if(!k&&j%3===0)wire(line.map(([x,y,z])=>[x,y,z+.013]),'#bbe3c95c',.7)}
+ for(let i=0;i<=n;i++){
+ let line=[];for(let j=0;j<=m;j++)line.push(pt(i,j));wire(line,'#a3e5db30',.6);
+ for(let j=1;j<m;j+=k?1:2){
+ if(random()<(k?.55:.36))continue;
+ let p=pt(i+.4,j),h=(.06+random()**2*(k?.43:.67)),w=.053+random()*.092;
+ if(p[0]>1.1&&!k||k===2&&p[0]>2.38||k&&j>13||p[0]<-8.5&&random()<.6)continue;
+ let u=proj(p);if(u[0]<-35||u[0]>W+35||u[1]<-10||u[1]>H+scale)continue;
+ buildings.push([p,w,w*.86,h]);}}
+ }
+ buildings.sort((a,b)=>proj(a[0])[1]-proj(b[0])[1]);buildings.forEach(x=>box(...x));
+ for(let x of [1.18,1.34,1.5,1.66])box([x,1.02,.26],.115,.125,.78,true);
+ box([1.42,1.02,1.01],.72,.18,.102,true);box([1.54,1.19,.22],.15,.12,1.11,true);
+ for(let i=0;i<7;i++)box([.26,1.015-i*.018,.035+i*.057],.5-i*.016,.12,.05,true);
+ bridge([.56,.86,.52],[.32,1.96,.5]);bridge([1.07,.58,.41],[2.31,-.16,.43]);bridge([-1.91,-.85,.41],[-1.64,-2.45,.4]);bridge([-2.12,.89,.48],[-2.6,2.37,.43]);bridge([-5.2,-.12,.43],[-5.8,1.17,.43]);
+ wire([P.north,P.south],'#e2ddc899',1.1,[4,3]);box([1.2,-.52,.46],.076,.07,.062,true);
+ for(let [s,p] of [['嘉 陵 江',[-1.53,1.56,0]],['长 江',[-.69,-1.4,0]],['江 北',[.07,3.02,.34]],['南 岸',[.2,-2.43,.27]],['渝 中',[-1.66,.02,.58]]]){
+ let q=proj(p);word(s,q,'#bee5ddc9',day===3?11:13,600)}
+ let co=[35,H-55],dir=[-Math.sin(angle),-Math.cos(angle)],q=[co[0]+dir[0]*16,co[1]+dir[1]*16];
+ path([q,[co[0]+dir[1]*4,co[1]-dir[0]*4],[co[0]-dir[1]*4,co[1]+dir[0]*4]],'#b6e7d9');word('北',[q[0]+dir[0]*9,q[1]+dir[1]*9],'#e4f9ee',10,700);
+}
+function resetMap(){
+ side=false;$('side').textContent='高差';$('sceneType').textContent=assigned[day]?'周边路线':'立体示意图';$('hint').textContent=assigned[day]?'拖动查看往返路线':'拖动旋转，轻点站点';angle=day===1?-.12:day===3?.14:day===0?.14:-.15;tilt=day===0?.91:.78;zoom=1;panx=pany=0;
+ [cx,cy]=[[.6,.48],[-5.17,.93],[.72,-1.25],[-3.4,.05],[0,0],[.14,.41]][day];$('flat').textContent='俯视';canvasCache=null;draw()
+}
+function makePaths(){
+ let a=assigned[day];if(a){
+ let [i,m]=a,t=trips[i],l=rail(i),out=m?[[origin,t[5]]]:[[origin,l[1]],[l[1],l[2]],[l[2],t[5]]];
+ if(m){let el=document.createElementNS('http://www.w3.org/2000/svg','path');el.setAttribute('d',t[7][5]);out[0]=Array.from({length:35},(_,k)=>{let p=el.getPointAtLength(el.getTotalLength()*k/34);return [p.x,p.y]})}
+ return [...out,[t[5],t[5]],...out.slice().reverse().map(l=>l.slice().reverse())]}
+ paths.dock=backPaths.dock.slice(0,9);return S().slice(1).map((s,i)=>{let prev=key(S()[i]),next=key(s);return [P[prev],...((next==='h'?(prev==='dock'?backPaths.dock.slice(10):backPaths[prev]):paths[next])||[]),P[next]]})
+}
+function seg(line,t){let ds=[0];for(let i=1;i<line.length;i++)ds.push(ds[i-1]+Math.hypot(...line[i].map((x,j)=>x-line[i-1][j])));
+ let d=t*ds[ds.length-1],k=1;while(k<ds.length-1&&ds[k]<d)k++;
+ return [...line.slice(0,k),lerp(line[k-1],line[k],(d-ds[k-1])/(ds[k]-ds[k-1]||1))]}
+function flag(p,s,i,now){
+ let [x,y]=p,fs=W<480?11:12;g.font='600 '+fs+'px system-ui,sans-serif';let w=g.measureText(s).width+14,h=fs+11;
+ if(x<0||x>W||y<0||y>H)return;
+ let q=null;
+ for(let d of [26,52,80,106]){for(let [u,v] of [[0,-1],[0,1],[1,-.52],[-1,-.52],[1,.62],[-1,.62],[1,0],[-1,0]]){
+ let X=clamp(x+u*(w*.47+d*.52),w/2+4,W-w/2-4),Y=y+v*d;
+ if(Y<26||Y>H-36||zones.some(([a,b,c,e])=>Math.abs(X-a)<(w+c)/2+3&&Math.abs(Y-b)<(h+e)/2+2))continue;
+ q=[X,Y];break}if(q)break}
+ if(!q)return;
+ let [X,Y]=q;zones.push([X,Y,w,h]);hits.push([X,Y,w,h,i]);
+ path([p,q],null,now?'#ffd5a3':'#a3ccc6a1',1);
+ g.fillStyle=now?'#ffc07d':'#0d2a34ec';g.beginPath();if(g.roundRect)g.roundRect(X-w/2,Y-h/2,w,h,5);else g.rect(X-w/2,Y-h/2,w,h);g.fill();g.strokeStyle=now?'#ffc07d':'#90bdb78c';g.lineWidth=.7;g.stroke();word(s,q,now?'#152e33':'#eff7ee',fs,600)
+}
+function sectionView(){
+ const rows=S(),n=rows.length-1,tall=day===2?1.95:.93;
+ const x=i=>28+(W-56)*i/n, y=z=>H*.79-z/tall*(H*.51);
+ const verts=rows.map((s,i)=>[x(i),y(P[key(s)][2])]);
+ g.fillStyle='#102e38';g.fillRect(0,0,W,H);hits=[];zones=[];
+ for(let i=0;i<7;i++){let yy=y(i*tall/6);path([[0,yy],[W,yy]],null,'#77b6ae33',1,[4,5])}
+ path([[0,y(0)],...verts,[W,y(0)],[W,H],[0,H]],'#174449');
+ for(let i=0;i<n;i++){
+  let a=verts[i],b=verts[i+1],z=clamp(pos-i,0,1),k=key(rows[i]),p=lerp(a,b,z);
+  if(['top','crown','kl'].includes(k)){
+   let bottom=Math.max(a[1],b[1]),top=Math.min(a[1],b[1]);
+   for(let j=0;j<=10;j++){let yy=mix(bottom,top,j/10);path([[a[0],yy],[b[0],yy]],null,'#9ed6cb88',1)}
+   path([[a[0],bottom],[a[0],top],[b[0],top],[b[0],bottom]],'#9accc92a','#b9d7ca55')
+  }
+  path([a,b],null,'#a3dbc9',2,[4,3]);if(z>0)path([a,p],null,'#ffaf64',3)
+ }
+ path([[0,y(0)],[W,y(0)]],null,'#75c6cfaa',1.6);
+ word('江面',[W/2,y(0)+17],'#97d9d7',10);
+ let now=R(pos),at=Math.min(n-1,Math.floor(pos)),cursor=lerp(verts[at],verts[at+1],pos-at);
+ verts.forEach((p,i)=>{hits.push([...p,26,32,i]);dot(p,6,'#0d2a34');dot(p,4,i<=pos?'#ffb265':'#d3ece6');word(String(i+1),[p[0],p[1]-15],'#effaf0',11,600)});
+ let keys=[['kx','top','low'],['ci','li','crown','base'],['xs','ns','nan'],['eling','hy'],[],['kl','ku']][day];
+ let occupied=[];for(let i of [now,...rows.map((s,j)=>j)]){
+ if(i!==now&&!keys.includes(key(rows[i])))continue;
+ let p=verts[i],val=labels[key(rows[i])],w=val.length*12+12;
+ let xx=clamp(p[0],w/2+4,W-w/2-4),yy=p[1]-37;
+ if(occupied.some(([u,v,s])=>Math.abs(u-xx)<(s+w)/2&&Math.abs(v-yy)<23))continue;
+ occupied.push([xx,yy,w]);word(val,[xx,yy],i===now?'#ffbe7d':'#a5d8ce',12,600)
+ }
+ dot(cursor,12,'#ffaf6855');dot(cursor,7,'#fff');dot(cursor,5,'#f87631')
+}
+function draw(){
+ if(!linepaths.length)return;
+ const a=assigned[day],DPR=Math.min(2,devicePixelRatio||1);W=C.clientWidth;H=C.clientHeight;if(W===0||H===0)return;
+ if(C.width!==R(W*DPR)||C.height!==R(H*DPR)){C.width=R(W*DPR);C.height=R(H*DPR);canvasCache=null}
+ g.setTransform(DPR,0,0,DPR,0,0);g.lineJoin='round';g.lineCap='round';
+ if(side)return sectionView();let span=[[4.4,3.8],[13.3,6.3],[6.25,4.65],[9.1,4.5],[1,1],[4.75,3.8]][day];
+ scale=zoom*Math.min(W/span[0],H/(span[1]*(tilt>1.3?1.4:1)));
+ let space=p=>a?[W*.08+(p[0]-55)*W/740,H*.15+p[1]*H*.00186]:proj(p);
+ if(!canvasCache){
+ if(!a)renderCity();else{
+ g.fillStyle='#123440';g.fillRect(0,0,W,H);
+ for(let n=0;n<24;n++){let l=[];for(let x=-1;x<W+5;x+=5)l.push([x,H*.56+Math.sin(x/W*5+n*.12)*H*.19+H*(n-12)*.059]);path(l,null,'#75b1a82c',.9)}
+ trips.forEach((t,i)=>{let p=space(t[5]);if(i!==a[0]){dot(p,3,'#a9cbc5');word(t[0],[p[0],p[1]-16],'#9abbba',12)}})}
+ canvasCache=document.createElement('canvas');canvasCache.width=C.width;canvasCache.height=C.height;canvasCache.getContext('2d').drawImage(C,0,0)
+ }else g.drawImage(canvasCache,0,0,W,H);
+ let rows=S(),n=rows.length-1,idx=Math.min(Math.floor(pos),n-1),now=R(pos),cursor=space(seg(linepaths[idx],pos-idx).pop());
+ hits=[];zones=[[85,28,170,60],[W-112,27,230,60]];
+ for(let l of linepaths){let p=l.map(space);path(p,null,'#072835ba',6);path(p,null,'#ffbe7b',2.4,[5,4])}
+ linepaths.slice(0,idx+1).forEach((l,i)=>{let p=(i===idx?seg(l,pos-idx):l).map(space);path(p,null,'#fa8539',4);path(p,null,'#ffce89',1.5)});
+ let pts=[linepaths[0][0],...linepaths.map(l=>l[l.length-1])].map(space);
+ pts.forEach((p,i)=>{zones.push([...p,12,12]);hits.push([...p,17,17,i]);dot(p,6.7,'#142f38');dot(p,4.5,i<=pos?'#ffb56c':'#f1ece1');dot(p,2,'#23434a')});
+ let seen=[];for(let i of [now,0,...rows.map((_,j)=>j)]){let k=key(rows[i]);let tag=k==='dock'?'pier':k;if(seen.includes(tag))continue;seen.push(tag);flag(pts[i],a?(k==='origin'?hotel:k==='dest'?trips[a[0]][2]:rows[i][1]):labels[k],i,i===now)}
+ dot(cursor,14,'#ff963452');dot(cursor,8,'#fff5d7');dot(cursor,5.2,'#fa6528');
+}
+function show(v){
+ const rows=S(),n=rows.length-1;pos=clamp(v,0,n);let i=R(pos),s=rows[i];$('seek').value=pos;
+ if(i!==active){active=i;[...$('stops').children].forEach((b,j)=>b.classList.toggle('active',i===j));
+ $('focus').textContent=s[0]+' · '+s[1];$('detail').textContent=s[3];$('where').textContent=s[1];$('clock').textContent=s[0];$('counter').textContent='第'+(i+1)+'站，共'+(n+1)+'站';
+ $('seek').setAttribute('aria-valuetext',s[1]+' '+s[0]);$('level').textContent=assigned[day]?'往返行程':({top:'上层 · 沧白路',low:'下层 · 嘉滨路',kx:'广场直通22楼',crown:'皇冠大扶梯上口',base:'下降约53米',ns:'海拔500余米',sx:'6号线过江',ku:'上升约50米',air:'往江北机场 ↗'}[key(s)]||'沿途高低变化')}
+ draw()
+}
+function selectDay(d){
+ pause();day=d;pos=0;active=-1;let item=D(),a=assigned[d];
+ 
+ ['title','summary','tip'].forEach((id,i)=>$(id).textContent=item[[1,3,4][i]]);
+ showWeather();
+ $('stops').innerHTML=S().map((s,i)=>'<button class="stop" onclick="go('+i+')"><time>'+s[0]+'</time><i></i><span><b>'+s[1]+'</b><em>'+s[2]+'</em></span></button>').join('');
+ $('seek').max=S().length-1;
+ $('district').textContent=a?('重庆 ↔ '+trips[a[0]][0]):['渝中半岛','磁器口','南岸','鹅岭','','白象街'][day];
+ $('sceneType').textContent=a?'周边路线':'立体示意图';document.querySelector('.toolbar').style.display=a?'none':'flex';
+ $('hint').textContent=a?'拖动查看往返路线':'拖动旋转，轻点站点';
+ $('scale').textContent=a?'路线示意':'高差示意';
+ let pts=S().map((s,i)=>[500*i/(S().length-1),a?19:32-P[key(s)][2]*(day===2?16:28)]);
+ $('profile').innerHTML='<polygon fill="#7dd5b627" points="0,36 '+pts.join(' ')+' 500,36"/><polyline fill="none" stroke="#90c8b9" stroke-width="1.6" points="'+pts.join(' ')+'"/>'+pts.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="#ffc384"/>').join('');
+ if(a){[trip,mode]=a;townList(trips[trip][0])}
+ linepaths=makePaths();region();resetMap();show(0);
+ 
+}
+function pause(){run=false;cancelAnimationFrame(raf);$('play').textContent='▶';$('play').setAttribute('aria-label','播放行程')}
+function go(v){pause();show(v)}
+function frame(t){if(!run)return;show(pos+Math.min(100,t-stamp)/2700);stamp=t;if(pos>=S().length-1)pause();else raf=requestAnimationFrame(frame)}
+$('play').onclick=()=>{if(run)return pause();if(pos>=S().length-1)show(0);stamp=performance.now();run=true;$('play').textContent='Ⅱ';$('play').setAttribute('aria-label','暂停播放');raf=requestAnimationFrame(frame)};
+$('seek').oninput=e=>go(+e.target.value);$('prev').onclick=()=>go(Math.ceil(pos)-1);$('next').onclick=()=>go(Math.floor(pos)+1);
+function changeZoom(f){if(side)resetMap();zoom=clamp(zoom*f,.48,3.4);canvasCache=null;draw()}
+$('plus').onclick=()=>changeZoom(1.23);$('minus').onclick=()=>changeZoom(1/1.23);$('reset').onclick=resetMap;
+$('side').onclick=()=>{if(side)return resetMap();side=true;$('flat').textContent='俯视';$('side').textContent='立体';$('hint').textContent='按行程顺序显示高差';$('sceneType').textContent='高差示意';draw()};
+$('flat').onclick=()=>{if(side)resetMap();if(tilt>1.35)return resetMap();angle=0;tilt=PI/2;zoom=1;panx=pany=0;$('flat').textContent='立体';canvasCache=null;draw()};
+let drag;
+C.onpointerdown=e=>{drag=[e.clientX,e.clientY,angle,tilt,panx,pany];C.setPointerCapture(e.pointerId)};
+C.onpointermove=e=>{if(!drag||assigned[day]||side)return;let dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(e.shiftKey||tilt>1.35||zoom>1.1){panx=drag[4]+dx;pany=drag[5]+dy}else{angle=drag[2]+dx*.009;tilt=clamp(drag[3]+dy*.005,.18,1.32)}canvasCache=null;draw()};
+C.onpointerup=e=>{if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<6){let b=C.getBoundingClientRect(),p=hits.slice().reverse().find(([x,y,w,h])=>Math.abs(e.clientX-b.left-x)<=w/2&&Math.abs(e.clientY-b.top-y)<=h/2);if(p)go(p[4])}drag=null};
+C.onpointercancel=()=>drag=null;
+C.addEventListener('wheel',e=>{if(assigned[day]||!e.ctrlKey)return;e.preventDefault();changeZoom(e.deltaY>0?.9:1.1)},{passive:false});
+new ResizeObserver(()=>{canvasCache=null;draw()}).observe(C);
+const links=[["酒店地址", "https://wap.ctrip.com/html5/hotel/hoteldetail/81065369.html"], ["铁路12306", "https://www.12306.cn/"], ["洪崖洞出入口", "https://cbgc.scol.com.cn/news/7487628"], ["魁星楼步行路线", "https://k.sina.cn/article_7879922979_1d5ae152301901r63q.html"], ["洪崖洞扶梯工程", "https://cqrb.cn/jingji/chanyedongxiang/2026-03-24/2613304_pc.html"], ["皇冠大扶梯", "https://cq.bendibao.com/tour/2023829/134668.shtm"], ["洪崖洞夜游船票", "https://www.liangjiangyou.com/order/47.html"], ["两江小渡", "https://www.thepaper.cn/newsDetail_forward_34600706"], ["三峡博物馆开放时间", "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202607/t20260722_15842998.html"], ["博物馆入馆方式", "https://www.cq.gov.cn/ywdt/jrcq/202510/t20251002_15061201.html"], ["红岩博物馆公告", "https://www.hongyanmuseum.cn/web/column/col5002267.html"], ["长江索道运营信息", "https://www.cqsuodao.com/yunyingtongzhi/20251.html"], ["楠火锅", "https://gs.ctrip.com/html5/you/foods/fooddetail/2/22620527.html"], ["陈昌银麻花", "https://www.cityhui.com/shop/20446.html"], ["武隆高铁接驳", "https://www.cq.gov.cn/ywdt/jrcq/202510/t20251005_15061339_wap.html"], ["重庆东站线路", "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jt/jtzx/202506/t20250626_14750169.html"], ["天生三桥出口", "https://www.wlkst.com/wlxw/20261008/27995.html"], ["大足南站", "https://www.dazu.gov.cn/qzfbm/qwhlyw/lvfw/xing/202411/t20241112_13789190.html"], ["涪陵旅游直通车", "https://www.cqnews.net/web/content_1509640648620654592.html"], ["钓鱼城交通", "https://www.hcdyc.cn/dyc/jqfwn/jtzn/jqjtzn/index.html"], ["北碚地铁", "https://zfcxjw.cq.gov.cn/zjzj/tszj/gdjt/202211/t20221128_11340139.html"], ["南山一棵树", "https://www.cqna.gov.cn/zjna/ns/hlns/nsjd/202601/t20260129_15363050.html"], ["南岸日落时间", "https://www.ks121.com/chongqing/nanan/7day.html"], ["红岩村站", "https://wap.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jt/jtzx/202511/t20251111_15154531.html"], ["红岩村站扶梯", "https://www.gzstv.com/a/f2eb16e802de4c129f28122442460cf3"], ["千厮门大桥人行道", "https://cqrb.cn/contry/dy44/2024-07-22/1975089_pc.html"], ["凯旋路电梯", "https://www.cqsuodao.com/kaixuanludianti.html"], ["武隆自驾路线", "https://cqwl.gov.cn/bmjz_sites/bm/wlw/zwxx_98939/jqjd/jdjd_1/202007/t20200702_7634529.html"], ["白涛自驾路线", "https://politics.people.com.cn/n/2015/0626/c1001-27209866.html"], ["北碚自驾路线", "https://www.gtylx.com/news/n/64865"], ["李子坝单轨", "https://www.china-emu.cn/UrbanRails/Line/500020/"]];
+$('info').onclick=()=>{$('resources').showModal()};
+function link(n,u){return '<a target="_blank" rel="noopener noreferrer" href="'+u.replace(/"/g,'%22')+'">'+n+' ↗</a>'}
+$('sources').innerHTML=links.map(([n,u])=>link(n,u)).join('');
+function domain(u){return Object.entries({'dianping':'大众点评','ctrip':'携程','trip.com':'携程国际版','sohu':'搜狐','sina':'新浪','amap':'高德地图','cqnews':'华龙网','mofcom':'商务部','cityhui':'城市惠','cri.cn':'国际在线','dfz.cq':'重庆市地方志办公室','jda.cq':'重庆市档案馆','dazu':'大足区政府','hcdyc':'钓鱼城景区','cqliving':'重庆广电','bendibao':'重庆本地宝'}).find(([d])=>u.includes(d))?.[1]||'查看来源'}
+$('foodrefs').innerHTML=foods.map((p,i)=>'<div><b>'+p[1]+'</b><br>'+urls[i].map((u,j)=>link(domain(u)+(j&&domain(u)===domain(urls[i][0])?'（补充）':''),u)).join('')+'</div>').join('');
+const cityN=foods.filter(p=>p.length===9).length;
+let selected=0,fzone='市区全部',town='涪陵',fpoints=[],fc=$('eats'),fg=fc.getContext('2d'),camera={},fa=null;
+function money(i){let v=foods[i][5];return (v.includes('–')&&![4,11].includes(i)?'预估 ':'')+v+'元'}
+function foodRow(p,i,city){
+ return '<tr '+(city?'id="row'+i+'" class="'+(i===selected?'chosen':'')+'" onclick="pickFood('+i+',true)"':'')+'><td>'+(city?'<button aria-label="在图上查看'+p[1]+'"><i>'+(i+1)+'</i>'+p[1]+'</button>':'<b>'+p[1]+'</b>')+'<p>'+p[2]+'</p></td><td>'+p[3]+'</td><td>'+p[4]+'</td><td>'+money(i)+'</td><td>'+p[6]+'</td></tr>'
+}
+function cityList(){
+ $('filters').innerHTML=['市区全部','解放碑','较场口','磁器口','南岸'].map(z=>'<button class="'+(z===fzone?'on':'')+'" onclick="filterFood(this.textContent)">'+z+'</button>').join('');
+ $('shops').innerHTML=foods.map((p,i)=>i<cityN&&(fzone==='市区全部'||p[0]===fzone)?foodRow(p,i,true):'').join('');
+}
+function townList(z){
+ town=z;$('towns').innerHTML=['涪陵','武隆','北碚','合川','大足'].map(x=>'<button class="'+(x===z?'on':'')+'" onclick="townList(this.textContent)">'+x+'</button>').join('');
+ $('extras').innerHTML=foods.map((p,i)=>p[0]===z?foodRow(p,i,false):'').join('')
+}
+function filterFood(z){fzone=z;pickFood(z==='市区全部'?0:foods.findIndex(p=>p[0]===z),true)}
+function pickFood(i,scroll){
+ selected=i;let p=foods[i];
+ if(fzone!=='市区全部'&&fzone!==p[0])fzone='市区全部';
+ cityList();
+ $('selection').innerHTML='<b>'+(i+1)+'　'+p[1].split('（')[0]+'</b><button onclick="$(\'row'+i+'\').scrollIntoView({block:\'center\'})">回到表格</button>';
+ $('pick').innerHTML='<div class="between"><span class="kicker">'+p[0]+' · 人均'+money(i)+'</span><span class="tag">'+p[7]+'</span></div><h2>'+p[1]+'</h2><p>'+p[2]+'</p><div><b>'+p[3]+'</b><p>'+p[4]+'</p></div><div class="note">'+p[6]+'</div>';
+ frameFood(false);
+ if(scroll)$('foodbox').scrollIntoView({block:'start'})
+}
+function frameFood(all){
+ let region=foods[selected][0],m=all?[-4.17,.06,15,7.9]:region==='磁器口'?[-10.32,3.05,2.7,2.9]:region==='南岸'?[.22,-1.57,5.55,4.1]:[-.2,-.04,3.5,2.95];
+ camera={x:m[0],y:m[1],sw:m[2],sh:m[3],r:all?.17:.09,t:.84,z:1,dx:0,dy:0};
+ $('foodzone').textContent=all?'市区全景':region==='磁器口'?'磁器口正街':region==='南岸'?'南岸':'渝中半岛';
+ paintFood()
+}
+function paintFood(){
+ const mem=[g,W,H,cx,cy,scale,angle,tilt,panx,pany,day];
+ try{
+ g=fg;W=fc.clientWidth;H=fc.clientHeight;if(!W||!H)return;
+ let d=Math.min(devicePixelRatio||1,2);
+ if(fc.width!==R(W*d)||fc.height!==R(H*d)){fc.width=R(W*d);fc.height=R(H*d)}
+ g.setTransform(d,0,0,d,0,0);
+ cx=camera.x;cy=camera.y;scale=Math.min(W/camera.sw,H/camera.sh)*camera.z;angle=camera.r;tilt=camera.t;panx=camera.dx;pany=camera.dy;
+ day=cx<-3?1:0;renderCity();fpoints=[];
+ let p=proj(P.h);
+ if(p[0]>30&&p[0]<W-30&&p[1]>60&&p[1]<H-28){
+ dot(p,6,'#def6ed');dot(p,3,'#0a6159');g.fillStyle='#072b32';g.fillRect(p[0]-32,p[1]+7,64,21);word('嘉玺酒店',[p[0],p[1]+17],'#d5f7e9',12,600);fpoints.push([p[0],p[1]+9,-1])
+ }
+ const order=[selected,...Array.from({length:cityN},(_,i)=>i).filter(i=>i!==selected)];
+ for(let i of order){
+ let row=foods[i];if(fzone!=='市区全部'&&row[0]!==fzone)continue;
+ let [x,y]=proj(row[8]);if(x<0||x>W||y<30||y>H-3)continue;
+ let pt=null;
+ for(let r=0;r<=136&&!pt;r+=8)for(let j=0;j<24;j++){
+ let a=2*PI*j/24,u=x+r*Math.sin(a),v=y-24-r*Math.cos(a);
+ if(u<18||u>W-18||v<66||v>H-20||fpoints.some(q=>Math.hypot(q[0]-u,q[1]-v)<36))continue;
+ pt=[u,v,i,x,y];break
+ }
+ if(pt)fpoints.push(pt)
+ }
+ for(let [u,v,i,x,y] of fpoints.slice().reverse()){if(i<0)continue;let col=i===selected?'#ffad60':'#cce9df';path([[u,v],[x,y]],null,'#092b31',4);path([[u,v],[x,y]],null,col,1.7);dot([x,y],3,col)}
+ for(let [u,v,i] of fpoints.slice().reverse()){if(i<0)continue;let sel=i===selected;
+ if(sel){dot([u,v],23,'#ff86297a');dot([u,v],18,'#fff6d8')}
+ dot([u,v],sel?16:14,'#0c343a');dot([u,v],sel?15:12,sel?'#ff9b4b':'#ddf1e7');word(String(i+1),[u,v+.2],'#142f32',sel?15:13,700)}
+ }finally{[g,W,H,cx,cy,scale,angle,tilt,panx,pany,day]=mem}
+}
+$('fin').onclick=()=>{camera.z=Math.min(4,camera.z*1.2);paintFood()};
+$('fout').onclick=()=>{camera.z=Math.max(.3,camera.z/1.2);paintFood()};
+$('fre').onclick=()=>frameFood(false);$('whole').onclick=()=>{fzone='市区全部';cityList();frameFood(true)};
+fc.onpointerdown=e=>{fa=[e.clientX,e.clientY,camera.r,camera.t,camera.dx,camera.dy];fc.setPointerCapture(e.pointerId)};
+fc.onpointermove=e=>{if(!fa)return;let x=e.clientX-fa[0],y=e.clientY-fa[1];if(camera.z>1||e.shiftKey){camera.dx=fa[4]+x;camera.dy=fa[5]+y}else{camera.r=fa[2]+x*.008;camera.t=clamp(fa[3]+y*.006,.24,1.48)}paintFood()};
+fc.onpointerup=e=>{if(fa&&Math.hypot(e.clientX-fa[0],e.clientY-fa[1])<7){let q=fc.getBoundingClientRect(),p=fpoints.find(([x,y,i])=>i>=0&&Math.hypot(e.clientX-q.left-x,e.clientY-q.top-y)<18);if(p)pickFood(p[2],false)}fa=null};fc.onpointercancel=()=>fa=null;
+pickFood(0,false);townList('涪陵');new ResizeObserver(paintFood).observe(fc);
+selectDay(0);
+watchWeather();
+</script></body></html>
