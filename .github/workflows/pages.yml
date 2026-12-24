@@ -1,0 +1,60 @@
+name: 重庆六日漫游
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 22 23-30 12 *'
+
+permissions:
+  contents: read
+concurrency:
+  group: chongqing-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      publish: ${{ steps.calendar.outputs.publish }}
+    steps:
+      - id: calendar
+        name: 核对北京时间
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" != schedule || "$(TZ=Asia/Shanghai date +%Y)" == 2026 ]]; then
+            echo 'publish=yes' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v6
+        if: steps.calendar.outputs.publish == 'yes'
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v6
+        if: steps.calendar.outputs.publish == 'yes'
+        with:
+          path: forecast-cache.json
+          key: cq-dec26-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: cq-dec26-v1-
+      - name: 更新天气并生成页面
+        if: steps.calendar.outputs.publish == 'yes'
+        run: |
+          sed -n '/^\/\/ 天气计算开始$/,/^\/\/ 天气计算结束$/p' index.html > weather.cjs
+          cat build.cjs >> weather.cjs
+          node weather.cjs
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.calendar.outputs.publish == 'yes'
+        with:
+          path: public
+  deploy:
+    if: needs.build.outputs.publish == 'yes'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
