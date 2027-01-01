@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://api.open-meteo.com; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://api.open-meteo.com; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; base-uri 'none'">
 <title>重庆漫游手记｜两个人的山城之旅</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#193737;background:#f6f5ef;font:15px/1.52 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;--red:#b44326;--teal:#106459;--line:#d8ded5;--muted:#536c68}main{max-width:1410px;margin:auto;padding:0 4% 44px}header,.row,nav,.between,.controls,.brand,.line{display:flex;align-items:center;gap:12px}.between,header{justify-content:space-between}header{padding:20px 0;border-bottom:1px solid var(--line)}.brand,.kicker,.tag,small{font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:750}.brand svg{width:36px;height:36px}.kicker{color:var(--red)}.tag{letter-spacing:.06em;color:var(--teal);border-radius:20px;background:#e0ece3;padding:6px 12px}a{color:var(--teal);text-underline-offset:4px}header a{text-decoration:none;font-weight:600;font-size:13px}
@@ -12,7 +12,7 @@ button,select{cursor:pointer;color:inherit;font:inherit;border:none;background:n
 @media(max-width:440px){.brand span{display:none}nav small{font-size:9px}nav button{font-size:12px}.maphead small{font-size:9px}.maphead b{font-size:12px}#where{font-size:14px}.tracker small{font-size:9px}.hint span:last-child{display:none}.toolbar{gap:2px}.toolbar button:nth-last-child(-n+2){padding:0 5px;font-size:11px}.maphead{max-width:124px}.section h2{font-size:32px}.intro p{font-size:12px}}
 @media print{.stage,nav,.layout,.choice,.section,.grid,details,header,.mini{display:none}.printonly{display:block}.printonly section{break-inside:avoid;margin:20px 0;font-size:12px}body{background:white}}
 body{font:16px/1.62 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}main{padding-bottom:80px}h1,h2,.paper h2{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-weight:700;letter-spacing:.025em}h1 span{margin-left:14px;font-weight:600}h2,.paper h2{font-size:clamp(24px,2.3vw,34px);line-height:1.35}.intro,.section{margin-bottom:8px}.intro .base,.arrival,.intro p,.section p,.paper>p,.note,.stop,.stop span,.leg,.apply button,.choice button,.mode button,.controls button,.stop time,.brand,header a,#info,nav button,.toolbar button:nth-last-child(-n+2){font-size:15px}#info{color:var(--teal);padding:0;font-weight:600}.stop em,.maphead small,.hint,.foot,nav small,.kicker{font-size:13px;letter-spacing:0}.stop{grid-template-columns:49px 18px 1fr;padding:6px 5px}.stop:not(:last-child):after{left:68.5px}.maphead small:empty,.hint span:last-child{display:none}.mode button{flex:auto}.itin{margin-top:15px;font-weight:bold}.choice button,.apply button{padding:8px 15px}.note p+p{color:#785338}.note strong{font-size:16px}.foodbox{display:grid;grid-template-columns:1.85fr 1fr;gap:12px;margin-top:18px;scroll-margin-top:14px}.foodbox .scene{min-height:385px}.foodbox #selection{background:#0d2730;padding:13px 18px;color:#ffcf99;display:flex;align-items:center;justify-content:space-between;gap:10px}.foodbox #selection button{color:white;white-space:nowrap;border:1px solid #779890;border-radius:7px;padding:4px 9px;font-size:14px}.foodbox #pick{display:flex;flex-direction:column;justify-content:center;gap:13px}.foodbox #pick h2{margin:0;font-size:25px}.foodbox #pick .tag{font-size:14px;letter-spacing:0;display:inline-block}.foodbox #pick .kicker{font-size:15px}.foodbox #pick .note{font-size:16px;color:var(--teal)}.foodbox [id=eatscene]{background:#11313a}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}th{text-align:left;background:#e2ebe2;font-size:14px}th,td{padding:14px 13px;vertical-align:top;border-bottom:1px solid #dae4dd}th:first-child{width:26%}th:nth-child(2){width:17%}th:nth-child(3){width:22%}th:nth-child(4){width:12%}td:nth-child(4){color:#99401b;font-weight:600}td button{text-align:left;font-weight:700;padding:0;color:var(--teal)}td p{font-size:14px;margin-top:6px}td i{display:inline-grid;place-items:center;font:600 13px system-ui;border-radius:50%;width:25px;height:25px;background:#dfede7;color:#125b51;margin-right:7px}.menubox{background:#fffefa;border:1px solid var(--line);border-radius:15px;overflow:hidden}#shops tr{cursor:pointer;scroll-margin-top:30px}#shops tr:hover,#shops .chosen{background:#fff0dd}.chosen i{background:#b44326;color:white}#filters{margin:20px 0 12px}#filters button,#towns button{font-size:15px}#other{padding:18px;margin-top:20px}#other summary{font-size:17px}#resources{background:#f6f5ef;color:#173833;padding:0 14px 18px}#resources .between{background:#f6f5ef;padding:12px}#resources a{font-size:15px;display:inline-block;margin:4px 12px 4px 0}#resources .sources a{display:block}#foodrefs div{padding:11px 0;border-bottom:1px solid var(--line)}.maphead b{font-size:16px}.toolbar button:nth-last-child(-n+2){font-size:14px}.maphead{max-width:130px}.note p:empty{display:none}
-@media(max-width:860px){.foodbox{grid-template-columns:1fr;gap:8px}.foodbox .scene{min-height:320px}.foodbox #pick{gap:6px}.foodbox #pick h2{font-size:20px}table,tbody,td{display:block;width:100%}thead{display:none}tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:13px;gap:5px;border-bottom:1px solid #d8ded5}td{border:none;padding:0;grid-column:1/-1}td:first-child{grid-column:1/2}td:nth-child(4){grid-column:2;grid-row:1;text-align:right;font-size:14px}td:nth-child(2){font-weight:650}td:nth-child(3){color:#536c68}td:nth-child(5):before{content:'两人点单　';color:#a04228;font-weight:600}.foodbox #selection{font-size:14px;padding:9px 12px}#other{padding:12px 6px}#other summary{font-size:15px}#filters button,#towns button{padding:7px 10px;font-size:14px}.intro .base{font-size:14px}nav small{font-size:12px}nav button{font-size:14px}.scene{min-height:355px}.row{gap:10px}.maphead{top:11px;left:10px}.maphead small{display:none}.maphead b{font-size:14px}.hint{font-size:12px}.brand{letter-spacing:0}.arrival{font-size:14px}.toolbar button{padding:3px}.foot{font-size:12px}.stop span{font-size:14px}.leg{font-size:14px}.foodbox .maphead{max-width:155px}.tag{white-space:nowrap}}
+@media(max-width:860px){.foodbox{grid-template-columns:1fr;gap:8px}.foodbox .scene{min-height:320px}.foodbox #pick{gap:6px}.foodbox #pick h2{font-size:20px}table,tbody,td{display:block;width:100%}thead{display:none}tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:13px;gap:5px;border-bottom:1px solid #d8ded5}td{border:none;padding:0;grid-column:1/-1}td:first-child{grid-column:1/2}td:nth-child(4){grid-column:2;grid-row:1;text-align:right;font-size:14px}td:nth-child(2){font-weight:650}td:nth-child(3){color:#536c68}td:nth-child(5):before{content:'随手记　';color:#a04228;font-weight:600}.foodbox #selection{font-size:14px;padding:9px 12px}#other{padding:12px 6px}#other summary{font-size:15px}#filters button,#towns button{padding:7px 10px;font-size:14px}.intro .base{font-size:14px}nav small{font-size:12px}nav button{font-size:14px}.scene{min-height:355px}.row{gap:10px}.maphead{top:11px;left:10px}.maphead small{display:none}.maphead b{font-size:14px}.hint{font-size:12px}.brand{letter-spacing:0}.arrival{font-size:14px}.toolbar button{padding:3px}.foot{font-size:12px}.stop span{font-size:14px}.leg{font-size:14px}.foodbox .maphead{max-width:155px}.tag{white-space:nowrap}}
 @media(max-width:380px){header a,#info,.brand{font-size:13px}.brand svg{width:24px}.row{gap:8px}.toolbar button{min-width:27px}.maphead{max-width:98px}.choice button{padding:7px}.intro h1{font-size:36px}.stop em{font-size:12px}nav button{font-size:13px}}
 @media print{.foodbox,.choice,dialog,details{display:none}.printonly{display:block}tr{break-inside:avoid}}
 @media(min-width:861px){.foodbox{grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr)}.foodbox .scene{min-height:420px}.paper h2{font-size:27px}.stop span{font-size:14px}.stop em{font-size:13px}.stage .maphead small{display:none}}
@@ -31,11 +31,25 @@ body{font:16px/1.62 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-seri
 @media(max-width:860px){#shortNote{display:block;color:#e5f1ed;text-align:left;font-size:14px;line-height:1.6;margin:7px 0 0}#stops{max-height:300px}.pages{grid-template-columns:1fr;gap:15px}.entry .body{padding:18px 20px}.entry .art{max-height:160px;object-fit:cover}.entry p{font-size:16px}#days .cal{flex-direction:row;align-items:center}}
 @media(max-width:500px){#days .place small{display:none}#days button{padding:7px 5px}#days .cal{gap:3px;flex-wrap:wrap}#days .cal .sky{font-size:11px;gap:1px}#days .cal .sky svg{width:14px;height:14px}#days .place{font-size:14px}#days .place:before{content:'';width:6px;height:6px;border-radius:50%;background:#a6c1bd}#days button:nth-child(-n+3) .place:before{background:#ee8c54}#days .place{justify-content:flex-start}#days button:first-child .place small{display:block}}
 @media print{#journal,.pages,#days{display:none}}
-@media(max-width:500px){#days .place:before{display:none}#days .place{justify-content:space-between}#days .place small{display:block;font-size:11px}header .row{gap:8px}header .row a,header .row button{font-size:12px}header #info{padding:5px}}@media(max-width:365px){header .brand{font-size:0;margin-right:0}#days .place small{font-size:10px}}</style></head>
+@media(max-width:500px){#days .place:before{display:none}#days .place{justify-content:space-between}#days .place small{display:block;font-size:11px}header .row{gap:8px}header .row a,header .row button{font-size:12px}header #info{padding:5px}}@media(max-width:365px){header .brand{font-size:0;margin-right:0}#days .place small{font-size:10px}}
+.later{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:15px}.roadtrip p{margin-top:12px;line-height:1.8;font-size:15px}.roadtrip h3{margin-top:10px;font-size:23px}
+.archive{margin-top:14px}.entry p{line-height:1.8}.entry{scroll-margin-top:15px}.entry .album{display:grid;grid-template-columns:2fr 1fr;gap:3px;aspect-ratio:2.1}
+.entry .album.count1{grid-template-columns:1fr}
+.entry .album button{min-height:0;min-width:0;overflow:hidden;border:0;margin:0;position:relative;width:100%;height:100%;cursor:zoom-in}.entry .album button:first-child{grid-row:1/span 2}
+.entry .count2 button:last-child{grid-row:1/span 2}.entry .album img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photoOptions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0}.photoOptions label,.photoOptions select,.photoOptions button{background:#e0eddf;padding:10px;color:#12483d;border-radius:10px;cursor:pointer;font-size:15px;border:0}
+.photoOptions input{position:absolute;width:1px;height:1px;opacity:0}.photoOptions label:focus-within{outline:2px solid #258978}
+#light{width:auto;max-width:95vw;max-height:95svh;background:#102c35;padding:8px;color:white}
+#light button{position:absolute;right:12px;top:12px;font-size:24px;color:white;background:#08232ee0;border-radius:100%;width:42px;height:42px}
+#large{display:block;max-width:89vw;max-height:79svh;object-fit:contain}#legend{color:white;margin:10px;text-align:center}
+#daydate{font-size:15px}.entry .body{padding:18px 20px}.entry h3{font-size:22px}.stop b{overflow-wrap:anywhere}.stop em{flex-shrink:0;max-width:43%}
+@media(max-width:860px){.later{grid-template-columns:1fr}.roadtrip .regional{min-height:0}#tour .note{display:none}#tour .paper{display:flex;flex-direction:column}#tour #stops{margin-bottom:0}.entry .art{max-height:none}}
+@media(max-width:500px){#days button:first-child .place{gap:8px}#days .place{font-size:13px}#days .place small{display:block}#where{font-size:15px}.entry h3{font-size:21px}.stop{grid-template-columns:30px 14px 1fr}.stage .scene{min-height:320px}}
+</style></head>
 <body><main>
-<header><div class="brand"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#b44326"/><path d="M5 23L15 10L22 20L27 14L35 23M6 27Q13 24 20 27T34 27M6 31Q13 28 20 31T34 31" stroke="#fff6e1" stroke-width="2"/></svg>山城漫游</div><div class="row"><a href="#days">行程</a><a href="#journal">手记</a><a href="#excursions">周边</a><a href="#food">吃什么</a><button id="info">资料</button></div></header>
-<div class="between intro"><div><h1>重庆<span>漫游手记</span></h1><p>2026年12月25日 — 31日<span id="arrivalSky" hidden></span></p></div>
-<div class="base"><b>重庆嘉玺江景酒店（解放碑洪崖洞店）</b><br>渝中区长滨路136号，近白象街</div></div>
+<header><div class="brand"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#b44326"/><path d="M5 23L15 10L22 20L27 14L35 23M6 27Q13 24 20 27T34 27M6 31Q13 28 20 31T34 31" stroke="#fff6e1" stroke-width="2"/></svg>山城漫游</div><div class="row"><a href="#days">行程</a><a href="#journal">手记</a><a href="#excursions">自驾</a><a href="#food">吃什么</a><button id="info">资料</button></div></header>
+<div class="between intro"><div><h1>重庆<span>漫游手记</span></h1><p>2026 年 12 月 25 日 — 31 日　·　两个人，七天六夜</p></div>
+<div class="base"><b>从嘉陵江的船上，到仙女山的雪地里</b><br>住过长滨路、仙女山和观音桥，最后一天才吃上火锅。</div></div>
 <nav id="days" aria-label="选择行程"></nav>
 <noscript>请用支持脚本的浏览器打开文件，查看每日行程和地图。</noscript><div class="layout" id="tour"><div class="stage">
 <div class="scene"><canvas id="map" aria-label="每日路线立体示意图"></canvas><div class="maphead"><small id="sceneType"></small><b id="district"></b></div>
@@ -45,34 +59,51 @@ body{font:16px/1.62 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-seri
 <div class="between foot"><span id="level"></span><span id="counter"></span></div><p id="shortNote"></p></div></div>
 <article class="paper"><div id="daydate" class="kicker"></div><h2 id="title"></h2><p id="summary"></p><div class="stops" id="stops"></div><div class="note"><strong id="focus"></strong><p id="detail"></p><p id="tip"></p></div></article></div>
 <section class="section" id="journal"><h2>沿途手记</h2></section><div class="pages"><article class="entry"><svg class="art" viewBox="0 0 480 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="background:#193545"><g stroke="#ffcd8d" fill="none" stroke-width="1.7" stroke-linejoin="round"><circle cx="334" cy="30" r="12" fill="#f5d6a3"/><path d="M0 95h38V69h38v-32h26v42h26V56h31v40h35v-31h15v-10h32v25h35V60h24v38h45V74h27V49h27v52h46v-32h35v60H0" fill="#325267"/><path d="M160 121v-21h20V53h7V29h9V11h2v18h9v24h7v47h20v21M188 67v32m17-32v32M0 121h480M58 75h8m22-31h5m132 20h9m127 20h5m-10 9h6M308 121V76m-5 0h10l-5-7z"/><circle cx="197" cy="44" r="5"/></g></svg>
-<div class="body"><div class="kicker">12月25日 · 抵达夜</div><h3>从解放碑走进黑漆漆的公园</h3><p>楼下那碗小面实在不怎么样。吃了毛豆腐、冰豆花，逛过解放碑，又走到了人民公园。刚才还灯火通明，这儿却又黑又静，走着走着，居然有点怕。</p>
+<div class="body"><div class="kicker">12月25日 · 抵达夜</div><h3>解放碑的灯，公园里的黑</h3><p>楼下那碗小面实在不怎么样。吃了毛豆腐、冰豆花，逛过解放碑，又走到了人民公园。刚才还灯火通明，这儿却又黑又静，走着走着，居然有点怕。</p>
 <button onclick="selectDay(6);go(2);$('days').scrollIntoView()">重走第一晚　↗</button></div></article><article class="entry"><svg class="art" viewBox="0 0 480 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="background:#e2aa6a"><g stroke="#472f2a" fill="none" stroke-width="1.7" stroke-linejoin="round"><circle cx="355" cy="44" r="29" fill="#ffe4ac"/><path fill="#bc6846" d="M0 82Q66 87 105 46Q140 89 246 82V142H0M215 110Q278 110 329 74Q381 109 480 112V142H215"/><path fill="#f4d19c" d="M56 142V99Q130 115 212 47Q289 115 389 99V142"/><path stroke-width="3" d="M43 83Q113 112 212 35Q319 113 402 83M100 92Q211 71 212 35Q226 77 348 92M213 35L211 21M188 36Q212 47 236 36M78 106V142M364 106V142M147 91V142M281 91V142M147 107H281M147 115H281M191 115V142M235 115V142"/></g></svg>
 <div class="body"><div class="kicker">12月26日 · 下半城</div><h3>在湖广会馆，一直仰着头</h3><p>几重屋顶叠在一起，光是看屋脊和檐角就很过瘾。吴抄手没吃到金钩抄手，倒是记住了鸡汁煎饺。九九的豆花饭很特别。晚饭去了老来福，除了酸汤兔，香酥鸭也好吃。饭后走十八梯和山城步道，拐进一条人少的岔路才好玩起来。</p>
 <button onclick="selectDay(0);go(1);$('days').scrollIntoView()">回到湖广会馆　↗</button></div></article><article class="entry"><svg class="art" viewBox="0 0 480 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="background:#1c595e"><g stroke="#ffe2a4" fill="none" stroke-width="1.7" stroke-linejoin="round"><path fill="#33777a" d="M0 87V40h26v19h15V15h36v51h32V34h17V8h23v50h20v28h175V50h36V31h25v23h31V23h20v19h24v45Z"/><path d="M0 87H480M0 74 480 63M336 65 295 8 303 65M295 8 443 63M295 8 182 70M295 8 241 68M295 8 387 64M295 8 339 64M295 8V87M272 87 295 8M0 109H97M37 122H138M337 99H470M301 113H430M180 125h73M36 91h51"/><path fill="#f4a354" d="M158 100h115l-17 13h-84Z"/><path d="M174 99V86h74v13M193 86v13m18-13v13m18-13v13M193 86V75h32v11"/></g></svg>
 <div class="body"><div class="kicker">12月27日 · 嘉陵江</div><h3>出了闹市，上了船</h3><p>辣子鸡把我们辣得够呛。磁器口挤得很，宝轮寺里却清静又漂亮。坐船回洪崖洞，整整一个小时，就这么看着两岸。晚饭前走进魁星楼的广场，一低头，脚下竟是医院。吃过山城老堂口的蹄花，顶着冷风过了千厮门大桥，夜里又误打误撞走进了白象居的连廊。</p>
-<button onclick="selectDay(1);go(6.55);$('days').scrollIntoView()">沿嘉陵江回城　↗</button></div></article></div><section id="excursions" class="section"><h2>周边一日游</h2><p>12月29日去涪陵看816工程，30日去武隆走天生三桥。想少跑一天远路，就把涪陵换成鹅岭公园和红岩村站。</p></section><div class="choice" id="choices"></div><div class="layout"><div class="regional" id="region"></div><article class="paper" id="comparison"></article></div><section id="food" class="section"><h2>两个人吃重庆</h2><p>点店名看位置和电话。营业时段按平台公示，晚到先问是否还接单。</p></section>
-<div class="foodbox" id="foodbox"><div class="stage" id="eatstage"><div class="scene" id="eatscene"><canvas id="eats" aria-label="市区餐馆立体示意图"></canvas>
+<button onclick="selectDay(1);go(6.55);$('days').scrollIntoView()">沿嘉陵江回城　↗</button></div></article></div><div class="pages later"><article class="entry"><svg class="art" viewBox="0 0 480 140" aria-hidden="true" style="background:#32556b"><g stroke="#ffcb8c" fill="none" stroke-width="1.7" stroke-linejoin="round"><circle cx="392" cy="54" r="29" fill="#ffc78d"/><path fill="#203847" d="M0 127L129 76 190 88 298 60 480 117V140H0Z"/><path d="M0 115Q155 103 480 7M0 123Q155 111 480 15M260 61v19m-19 0h38v25h-38zm13 0v14m12-14v14M0 138H98v-9h19v-9h19v-9h19v-9h19V93h19M310 140v-38h38v38m20 0v-25h43v25"/><path fill="#dd875a" d="M241 94h38v11h-38z"/></g></svg>
+<div class="body"><div class="kicker">12月28日 · 南岸</div><h3>舌尖发麻，双腿也走麻了</h3><p>悟饮门的咖啡喝着喝着，舌尖就麻了。青花椒和咖啡放在一起，得花点时间才能习惯。下浩里和龙门浩的老房子里，隔几步就有一家想坐坐的店，可一出门又是楼梯。泠夏的甜品漂亮，杨久久的米线还行，酸菜的气味却比米线更让人难忘。</p><p>打车到了黄桷垭，顺路从三毛故居门口看了一眼。接着一路往老君洞爬，沿途各路神仙的故事倒让我们越看越有意思。到南山一棵树，雾把对岸遮得严严实实。日落前那一抹蓝，是今天最后的惊喜。</p><button onclick="replay(2,10)">爬到老君洞　↗</button></div></article><article class="entry"><svg class="art" viewBox="0 0 480 140" aria-hidden="true" style="background:#20403f"><g stroke="#c7dcba" fill="none" stroke-width="1.7" stroke-linejoin="round"><path fill="#759c8a" d="M0 3l68 19 44 41 49-9 40 40 21 30L0 140M480 0l-84 16-28 41-42 6-42 51 196 26"/><path fill="#122f30" d="M0 17l68 22 19 31 64 7 17 35 56 28H0M480 27l-60 10-20 40-47 7-54 56h181"/><path d="M28 0l55 13 25 23 50 1 54 44 24 57M436 0l-59 8-28 39-39 9-49 84M37 63l24 19 69 16 9 42M451 73l-55 30-37 37"/><path d="M226 140Q191 115 251 108T242 77" stroke="#ffb77a" stroke-width="5"/></g></svg>
+<div class="body"><div class="kicker">12月29日 · 涪陵到武隆</div><h3>赶上了末班车，差点找不到路</h3><p>早起的回报是龚大娃的一碗豆花面。开着租来的捷途 X70 到了白涛，喝杯咖啡再进816工程。站在山体里的厂房中，很难想象当年是怎么建出来的。这么大的工程，最终却没投产。午饭就在景区吃，真有几分部队食堂的味道。</p><p>赶上武陵山大裂谷的末班车，几乎独享整条峡谷。谷里一路走得很顺，出山后却一波三折。才晚上七点，天已经黑透，雾里又遇上倒树和路面结冰。绕了两次，差点迷在乡间窄路上。联系当地民警后，总算在九点左右到了仙女山街道。「武隆几样菜」的那锅腊排骨汤，喝下去整个人才暖过来。</p><button onclick="replay(3,5)">回到峡谷　↗</button></div></article><article class="entry"><svg class="art" viewBox="0 0 480 140" aria-hidden="true" style="background:#b8d6de"><g stroke="#235262" fill="none" stroke-width="1.7" stroke-linejoin="round"><path fill="#87b2ba" d="M0 93L66 33l64 54L205 18l105 83 88-62 82 57v44H0Z"/><path fill="#f0f5ed" d="M0 107Q157 61 314 101T480 88V140H0Z"/><path fill="#ebf5ef" d="M35 40l-14 27h7l-15 26h44l-15-26h7Z"/><path fill="#ebf5ef" d="M73 59l-14 27h7l-15 26h44l-15-26h7Z"/><path fill="#ebf5ef" d="M182 53l-14 27h7l-15 26h44l-15-26h7Z"/><path fill="#ebf5ef" d="M420 47l-14 27h7l-15 26h44l-15-26h7Z"/><path fill="#ebf5ef" d="M457 32l-14 27h7l-15 26h44l-15-26h7Z"/><path stroke-width="3" d="M0 126Q190 104 480 132"/><path fill="#b9462e" d="M231 91h115v23H231zm116-8h22v12h14v20h-36z"/><path d="M268 91v24m39-24v24M230 84h116"/></g></svg>
+<div class="body"><div class="kicker">12月30日 · 仙女山</div><h3>昨晚只有雾，今天满山雪</h3><p>大集庄园的房间住得舒服，赶在元旦前订，价钱也好。昨天太累，今天一直休息到中午才上山。昨晚在车里使劲往外看，什么也看不见。今天车窗外，一棵棵树全挂着雪。</p><p>我们把半天都花在了大草原和小火车一带。人不少，遇到几只可爱的小动物，还玩了雪。回重庆先到江北机场提前值机，再回解放碑的联合国际大厦还车。最后打车到观音桥的全季，点了芳姐的烤鱼外卖。</p><button onclick="replay(4,2)">去草原看雪　↗</button></div></article><article class="entry"><svg class="art" viewBox="0 0 480 140" aria-hidden="true" style="background:#963e2f"><g stroke="#ffdd9f" fill="none" stroke-width="1.7" stroke-linejoin="round"><path d="M0 120h480M82 102h95l-14 18h-68zm219 0h93l-14 18h-65zM160 75h160l-22 42H182zM135 33l70 49m-54-56 59 54M350 17l-60 62m76-55-72 58M218 65q-14-14 0-26t0-23m25 48q-14-14 0-26t0-30m26 58q-14-14 0-26t0-22"/><ellipse cx="240" cy="80" rx="80" ry="10" fill="#c66033"/><path d="M179 75q61 14 122 0M240 71v18M125 100v-26h-16v26m252 0V69h15v32"/></g></svg>
+<div class="body"><div class="kicker">12月31日 · 观音桥</div><h3>来重庆第七天，终于吃上火锅</h3><p>睡醒了在观音桥转了一圈，到处都有人拍照，也到处都是吃的。走到叁步梯老火锅，才算想起来，我们居然在重庆待了快一周，还没吃火锅！</p><p>锅底挺辣，吃起来却很香。饭后慢慢走到北仓，坐下来歇了一会儿。再回酒店取行李，去机场。这趟旅行从一碗不太行的小面开始，以一顿心满意足的火锅收尾。</p><button onclick="replay(5,2)">回到最后一顿火锅　↗</button></div></article></div>
+<section class="section" id="excursions"><h2>两天，一辆捷途 X70</h2></section>
+<div class="layout roadtrip"><div class="regional">
+<svg viewBox="0 0 600 375" aria-label="重庆经白涛、武陵山大裂谷至仙女山，次日经江北机场回到观音桥的行程示意">
+<defs><pattern id="contours" width="80" height="96" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)"><path d="M16 0q-23 24 0 48t0 48M36 0q-23 24 0 48t0 48M56 0q-23 24 0 48t0 48M76 0q-23 24 0 48t0 48" fill="none" stroke="#6c9c83" opacity=".19"/></pattern></defs>
+<rect width="600" height="375" fill="url(#contours)"/>
+<g stroke-linecap="round" fill="none"><path d="M0 235Q78 112 186 130T389 95T600 60M389 95Q340 198 444 253T544 375" stroke="#8ecacb" stroke-width="13"/>
+<path d="M104 133Q256 101 403 161L507 196" stroke="#bd542e" stroke-width="5"/><path d="M507 196Q568 242 483 290" stroke="#bd542e" stroke-dasharray="5 9" stroke-width="5"/>
+<path d="M483 290L506 265C300 311 243 182 152 55L76 105" stroke="#0d7169" stroke-width="5"/></g>
+<g stroke="#fff" stroke-width="3" fill="#bd542e"><circle cx="104" cy="133" r="7"/><circle cx="403" cy="161" r="7"/><circle cx="507" cy="196" r="7"/><circle cx="483" cy="290" r="7"/><g fill="#0d7169"><circle cx="506" cy="265" r="7"/><circle cx="152" cy="55" r="7"/><circle cx="76" cy="105" r="7"/></g></g>
+<g font-size="19" font-weight="650" fill="#1e4946" stroke="#e4eee6" stroke-width="5" paint-order="stroke" text-anchor="middle"><text x="101" y="162">解放碑</text><text x="404" y="142">白涛 · 816工程</text><text x="491" y="180">武陵山大裂谷</text><text x="440" y="319">仙女山街道</text><text x="432" y="247">仙女山大草原</text><text x="151" y="35">江北机场</text><text x="63" y="89">观音桥</text><text x="308" y="97" fill="#447a82">长江</text><text x="388" y="219" fill="#447a82">乌江</text></g>
+<g font-size="17" font-weight="600"><text x="24" y="353" fill="#a74426">● 29日 出城</text><text x="155" y="353" fill="#0c635c">● 30日 回城</text><text x="574" y="353" text-anchor="end" fill="#49645f">路线示意</text></g></svg></div>
+<article class="paper"><div class="kicker">12 月 29 — 30 日　·　涪陵、武隆</div><h3>前一晚找路，第二天玩雪</h3><p>白涛的厂房藏在山里，武陵山的步道通往谷底。两处都在涪陵。出了峡谷，才继续往武隆开。</p>
+<p>虚线是夜里两次绕行的那一段。雾、倒树和结冰，把这段路变成了整趟旅行最紧张的几个小时。</p>
+<div class="choice"><button onclick="replay(3,3)">29 日 · 进山 ↗</button><button onclick="replay(4,1)">30 日 · 看雪 ↗</button></div></article></div>
+<details class="archive"><summary>出发前做的功课 · 周边自驾与铁路比较</summary><div class="choice" id="choices"></div><div class="layout"><div class="regional" id="region"></div><article class="paper" id="comparison"></article></div></details>
+<section id="food" class="section"><h2>两个人吃重庆</h2><p>第一晚的小面没吃满意。几天后，一碗豆花面让我们念念不忘。</p></section><div class="foodbox" id="foodbox"><div class="stage" id="eatstage"><div class="scene" id="eatscene"><canvas id="eats" aria-label="市区餐馆立体示意图"></canvas>
 <div class="maphead"><b id="foodzone">渝中半岛</b></div>
 <div class="toolbar"><button id="fout" aria-label="缩小">−</button><button id="fin" aria-label="放大">+</button><button id="fre" aria-label="重置">↺</button><button id="whole">全城</button></div></div>
 <div id="selection" aria-live="polite"></div></div>
 <div id="pick" class="paper"></div></div>
 <div id="filters" class="choice"></div>
-<div class="menubox"><table id="menu"><thead><tr><th>店名和地址</th><th>招牌菜</th><th>值得一尝的理由</th><th>人均</th><th>两人怎么点</th></tr></thead><tbody id="shops"></tbody></table></div>
-<details id="other"><summary>周边食单　涪陵、武隆、北碚、合川、大足</summary><div class="choice" id="towns"></div><div class="menubox"><table><thead><tr><th>店名和地址</th><th>招牌菜</th><th>当地特色</th><th>人均</th><th>两人怎么点</th></tr></thead><tbody id="extras"></tbody></table></div></details>
-<div class="printonly" id="print"></div></main>
+<div class="menubox"><table id="menu"><thead><tr><th>店名和地址</th><th>招牌菜</th><th>风味与印象</th><th>人均</th><th>随手记</th></tr></thead><tbody id="shops"></tbody></table></div><details id="other"><summary>沿途小馆与周边备选　涪陵、武隆、北碚、合川、大足</summary><div class="choice" id="towns"></div><div class="menubox"><table><thead><tr><th>店名和地址</th><th>招牌菜</th><th>当地特色</th><th>人均</th><th>两人怎么点</th></tr></thead><tbody id="extras"></tbody></table></div></details><div class="printonly" id="print"></div></main>
 <dialog id="resources"><div class="between"><h3>旅行资料</h3><button onclick="$('resources').close()" aria-label="关闭">×</button></div>
-<details><summary>天气预报</summary><p>天气来自 <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a>，依照 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank" rel="noreferrer">CC BY 4.0</a> 使用。气温取整，天气代码转为中文和图标。市内以渝中为准，周边按景区位置预报。</p></details>
-<details><summary>出行与购票</summary><div id="sources" class="sources"></div></details>
+<details><summary>三处住宿</summary><p>12 月 25 — 28 日　重庆嘉玺江景酒店（解放碑洪崖洞店）· 长滨路 136 号</p><p>12 月 29 日　仙女山·大集庄园设计师民宿 · 银杏大道</p><p>12 月 30 日　全季酒店 · 观音桥</p></details><details><summary>出行前的天气预报</summary><p>日期旁保留当时的预报，山上和城区的天气可能不同。天气来自 <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a>，依照 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank" rel="noreferrer">CC BY 4.0</a> 使用。气温取整，天气代码转为中文和图标。市内以渝中为准，周边按景区位置预报。</p></details>
+<details><summary>沿途地点与出行</summary><div id="sources" class="sources"></div></details>
 <details><summary>餐馆与食客评价</summary><div id="foodrefs"></div></details>
-</dialog>
-<script>
-// 编辑区一 · 市区行程。每站依次填写时段、地名、交通、说明和地图标识。
-// 修改文字时请保留最后一项地图标识。第四天默认去涪陵，第五天默认去武隆。
+<details open><summary>给手记试配照片</summary>
+<p>选一天，再选一到三张照片。第一张作题图，点图可放大。照片只在本页预览，刷新后清除。</p>
+<div class="photoOptions"><select id="photoDay" aria-label="选择手记日期"></select><label>挑选照片<input type="file" accept="image/*" id="trial" multiple></label><button id="clearPreview">恢复原图</button></div><p role="status" id="photoStatus"></p></details></dialog>
+<dialog id="light"><button aria-label="关闭大图" onclick="$('light').close()">×</button><img id="large" alt=""><p id="legend"></p></dialog><script>
 const plan=[
  [
   "下半城",
   "抬头看会馆，拐弯走小路",
-  "已走过",
+  "渝中半岛",
   "这一天最喜欢湖广会馆的屋顶。晚上走十八梯和山城步道，拐进人少的岔路，反倒更有意思。",
   "",
   [
@@ -144,7 +175,7 @@ const plan=[
  [
   "嘉陵江",
   "坐一个小时的船回城",
-  "已走过",
+  "嘉陵江两岸",
   "从磁器口坐船回洪崖洞。晚饭前，在魁星楼走到了医院楼顶。晚饭后，又偶然走进了白象居的连廊。",
   "",
   [
@@ -256,149 +287,297 @@ const plan=[
   ]
  ],
  [
-  "上新街",
-  "坐索道过江，在南山等天黑",
-  "计划",
-  "索道过江后先走马鞍山的石阶。下浩里只逛桥边一段，把傍晚留给南山一棵树。",
-  "山上看不清对岸，就留在南滨路看桥和江面，省去来回堵车。",
-  [
-   [
-    "出门",
-    "嘉玺酒店",
-    "先看叫号",
-    "先在“长江索道”公众号看北站余票和叫号进度。只买北站往南站的单程。",
-    "h"
-   ],
-   [
-    "上午",
-    "长江索道北站",
-    "新华路",
-    "候乘太久就从小什字坐6号线，一站到上新街，给老街留时间。",
-    "north"
-   ],
-   [
-    "上午",
-    "长江索道南站",
-    "索道过江",
-    "过江时先看渝中岸的楼群。快到南站时往下看，找找藏在树冠里的老屋顶。",
-    "south"
-   ],
-   [
-    "上午",
-    "马鞍山社区公园",
-    "慢走约45分钟",
-    "从上新街一侧沿公共石阶找老宅，看缆车从房顶上经过。挑一段喜欢的路走，遇到住宅院门就折返。",
-    "ma"
-   ],
-   [
-    "午饭",
-    "上新街",
-    "米线或小面",
-    "路过上新街二巷可试杨久久米线。先问清炖牛肉米线的汤底辣不辣，不放油辣子，花椒也少放。",
-    "sx"
-   ],
-   [
-    "下午",
-    "龙门浩老街·下浩里",
-    "走到桥边",
-    "顺着坡往江边走，留意老房子怎么依坡接到不同高度的路上。人多就绕开主街，在东水门大桥附近坐坐。",
-    "xia"
-   ],
-   [
-    "傍晚",
-    "南山一棵树观景园",
-    "打车上山",
-    "日落前约两小时开始叫车。先拍天还亮着的半岛，等江面变蓝、楼里亮灯，再从同一位置拍一张。",
-    "ns"
-   ],
-   [
-    "晚饭",
-    "渝信川菜·南滨店",
-    "下山后可选",
-    "先问末次点菜时间。想吃清淡些就问问高汤菜和时蔬，太晚就回解放碑吃。",
-    "nan"
-   ],
-   [
-    "晚上",
-    "嘉玺酒店",
-    "打车回酒店",
-    "回去休息，确认明天的交通。",
-    "h"
-   ]
-  ]
- ],
- [
-  "市内慢游",
-  "鹅岭公园和红岩村站",
-  "计划",
-  "想放慢脚步，就去山脊上的老园子看建筑，再坐一回长扶梯。",
-  "红岩村站有多段长扶梯。只想休息也可以午饭后直接回酒店。",
-  [
-   [
-    "上午",
-    "嘉玺酒店",
-    "打车",
-    "打车上鹅岭，沿途看看山城屋顶。",
-    "h"
-   ],
-   [
-    "上午",
-    "鹅岭公园",
-    "午饭",
-    "在园里找找旧使馆建筑，慢慢走到能看见江的地方。午饭后再决定去不去红岩村。",
-    "eling"
-   ],
-   [
-    "下午",
-    "红岩村站",
-    "打车前往",
-    "从经纬大道一侧的9号线红岩村站4号口进站，体验连续扶梯。返程可按站内指引找直梯。",
-    "hy"
-   ],
-   [
-    "下午",
-    "嘉玺酒店",
-    "打车回酒店",
-    "在附近吃晚饭，准备好明天的水和早餐。",
-    "h"
-   ]
-  ]
- ],
- null,
- [
-  "戴家巷",
-  "在崖顶再看一眼嘉陵江",
-  "返程日 · 计划",
-  "只走戴家巷崖顶这一段，看看前几天坐船经过的江面。找个地方坐一会儿，再回酒店取行李。",
-  "时间紧就留在长滨路附近吃碗小面。",
+  "南山",
+  "上上下下，走到天色发蓝",
+  "南岸",
+  "逛过江边的老房子，打车上山，再爬到道观，临近日落，整座城都藏在雾里。这是七天里走得最累的一天。",
+  "",
   [
    [
     "早上",
     "嘉玺酒店",
-    "寄存行李",
-    "先按离开酒店的时间往前倒推。能空出一个半小时再去。",
+    "出门",
+    "今天要从江边一路走上南山。",
     "h"
+   ],
+   [
+    "早餐",
+    "王胖娃面",
+    "吃面",
+    "先吃一碗王胖娃面，再往新华路走。",
+    "wang"
    ],
    [
     "上午",
-    "戴家巷",
-    "打车到崖顶",
-    "沿崖顶往江边走，看看吊脚楼和崖壁上的步道。留在上层，省得赶车前再爬一趟坡。",
-    "dj"
+    "长江索道北站",
+    "上车",
+    "从渝中这头坐索道去南岸。",
+    "north"
+   ],
+   [
+    "过江",
+    "长江索道南站",
+    "下车",
+    "车厢里挤满了人，这趟坐下来感觉一般。",
+    "south"
+   ],
+   [
+    "白天",
+    "悟饮门",
+    "青花椒咖啡",
+    "店里坐着很舒服。咖啡喝下去，舌头还带点麻。味道太特别，估计得多喝几次才能习惯。",
+    "wu"
+   ],
+   [
+    "白天",
+    "下浩里、龙门浩老街",
+    "逛老街",
+    "老房子里藏着咖啡馆、小店和餐厅，转过身就能看见对岸。每想多逛一家，就得再爬一段坡。",
+    "long"
+   ],
+   [
+    "白天",
+    "泠夏",
+    "吃甜品",
+    "这份甜品做得真漂亮。",
+    "ling"
+   ],
+   [
+    "午饭",
+    "杨久久米线",
+    "上新街",
+    "米线还不错。招牌酸菜的味道实在太冲，我们俩闻着都有点像臭袜子。",
+    "sx"
+   ],
+   [
+    "下午",
+    "黄桷垭老街",
+    "打车上山",
+    "打车翻过山坡，在老街又走了一段。",
+    "huang"
+   ],
+   [
+    "途中",
+    "三毛故居",
+    "看了外观",
+    "只在门外看了看，印象不深。",
+    "sanmao"
+   ],
+   [
+    "下午",
+    "老君洞道观",
+    "一路爬山",
+    "沿着石阶爬了好久。最有意思的是，一路上的殿堂里，各种神话、民间传说和信仰竟然能凑在一起。",
+    "laojun"
+   ],
+   [
+    "傍晚",
+    "南山一棵树观景园",
+    "看暮色",
+    "雾太大，没怎么看清对岸。日落前，天倒是蓝得很漂亮。坐下来歇了好一阵。",
+    "ns"
+   ],
+   [
+    "晚上",
+    "嘉玺酒店",
+    "打车回去",
+    "今天的楼梯真的走够了。",
+    "h"
+   ]
+  ]
+ ],
+ [
+  "涪陵",
+  "赶上末班车，独享一座峡谷",
+  "自驾上山",
+  "早上在解放碑吃面，白天钻进山腹，傍晚走进裂谷。最后去仙女山街道的那段路，我们绕了两次。",
+  "",
+  [
+   [
+    "清早",
+    "嘉玺酒店",
+    "早起出门",
+    "离开长滨路，先去民生路吃早饭。",
+    "city"
+   ],
+   [
+    "早餐",
+    "龚大娃豆花面",
+    "吃豆花面",
+    "豆花和面条竟然这么搭，拌在一起味道特别好。是这趟最想再吃的一碗。",
+    "city"
+   ],
+   [
+    "上午",
+    "解放碑取车",
+    "捷途 X70",
+    "最后租的是捷途 X70，开着还不错。第一站去涪陵白涛。",
+    "city"
+   ],
+   [
+    "白天",
+    "816工程",
+    "喝咖啡、进洞",
+    "先喝了杯咖啡。走进山腹，才对这项工程的规模有了实感。当年花了那么大力气凿出来，最终却没有投产。",
+    "factory"
+   ],
+   [
+    "午饭",
+    "816景区食堂",
+    "吃午饭",
+    "饭菜挺合口，坐下来真有在部队食堂吃饭的感觉。",
+    "factory"
+   ],
+   [
+    "午后",
+    "武陵山大裂谷",
+    "赶上末班车",
+    "赶上了最后一班景区车。一路几乎没碰到人，好像整座山都归我们了。",
+    "gorge"
+   ],
+   [
+    "傍晚",
+    "大裂谷谷底",
+    "沿步道走",
+    "沿着一条线往前走，游览顺序安排得很顺。抬头看两边的岩壁，景色很震撼。",
+    "gorge"
+   ],
+   [
+    "入夜",
+    "去仙女山的路上",
+    "两次绕行",
+    "才晚上七点，四周已经黑透了，雾又浓。先后碰上倒树和结冰，绕进乡间窄路，差点迷路。跟当地民警联系后才弄清方向。",
+    "mist"
+   ],
+   [
+    "夜里",
+    "武隆几样菜",
+    "腊排骨汤",
+    "晚上九点左右终于到了镇上。在「武隆几样菜」吃了一锅热腾腾的腊排骨汤，来得正好。",
+    "inn"
+   ],
+   [
+    "夜里",
+    "大集庄园设计师民宿",
+    "住一晚",
+    "住在仙女山街道。赶在元旦客流高峰前，价格很合适，房间也舒服。倒头就睡。",
+    "inn"
+   ]
+  ]
+ ],
+ [
+  "仙女山",
+  "睡到中午，才出门看雪",
+  "武隆回城",
+  "昨晚开进山里什么都看不见，今天一抬头，树上、山上全是雪。原本留给天生三桥的半天，最后都花在雪地里了。",
+  "",
+  [
+   [
+    "上午",
+    "大集庄园设计师民宿",
+    "睡个懒觉",
+    "昨天实在太累，索性休息到中午。",
+    "inn"
+   ],
+   [
+    "中午",
+    "仙女山国家森林公园",
+    "开车上山",
+    "越往上开，山和树越白。看到一整片挂着雪的树林，太惊喜了。",
+    "snow"
+   ],
+   [
+    "午后",
+    "大草原",
+    "玩雪",
+    "草原也盖上了雪。周围游客很多，大家都来玩雪。",
+    "snow"
+   ],
+   [
+    "午后",
+    "小火车沿线",
+    "看小动物",
+    "看了小火车，遇见几只可爱的小动物，又在雪地里玩了好一阵。",
+    "snow"
+   ],
+   [
+    "回城",
+    "重庆江北国际机场",
+    "提前值机",
+    "从仙女山开回重庆，先到机场办好第二天航班的提前值机。",
+    "airport"
+   ],
+   [
+    "随后",
+    "联合国际大厦",
+    "还车",
+    "开回解放碑，在新华路的联合国际大厦还车，再打车去观音桥。",
+    "return"
+   ],
+   [
+    "晚上",
+    "观音桥的全季酒店",
+    "烤鱼外卖",
+    "住进全季，点了芳姐万州香辣烤鱼的外卖。味道还行，吃完就在酒店休息。",
+    "guanyin"
+   ]
+  ]
+ ],
+ [
+  "观音桥",
+  "最后一天，终于吃上火锅",
+  "离开重庆",
+  "在重庆待到第七天，才吃上第一顿火锅。吃完走到北仓坐坐，再回酒店拿行李。",
+  "",
+  [
+   [
+    "上午",
+    "观音桥的全季酒店",
+    "慢慢起床",
+    "最后一天，睡醒了再出门。",
+    "ji"
+   ],
+   [
+    "上午",
+    "观音桥商圈",
+    "随便逛逛",
+    "走了一圈，最显眼的就是各种拍照的地方和吃的。",
+    "gq"
+   ],
+   [
+    "午饭",
+    "叁步梯老火锅",
+    "走去吃火锅",
+    "来重庆都第七天了，终于吃上火锅！有点辣，但越吃越香。",
+    "hot"
+   ],
+   [
+    "午后",
+    "北仓文创街区",
+    "步行、休息",
+    "吃饱了，慢慢走到北仓。找个地方歇了一会儿。",
+    "bei"
+   ],
+   [
+    "随后",
+    "全季酒店",
+    "取行李",
+    "回到酒店，收拾好行李。",
+    "ji"
    ],
    [
     "返程",
-    "嘉玺酒店",
-    "取行李",
-    "回长滨路拿行李，给接下来的车程留足时间。",
-    "h"
+    "重庆江北国际机场",
+    "离开重庆",
+    "从观音桥出发去机场。七天的重庆之行到这里结束。",
+    "out"
    ]
   ]
  ],
  [
   "抵达夜",
   "解放碑的灯，公园里的黑",
-  "抵达夜 · 已走过",
+  "抵达夜",
   "第一晚，解放碑还亮堂堂的。走到人民公园，四周一下子暗了。",
   "",
   [
@@ -427,37 +606,13 @@ const plan=[
     "夜里",
     "嘉玺酒店",
     "回去睡觉",
-    "第一晚就走到这儿。",
+    "回长滨路的嘉玺江景酒店，第一晚就走到这儿。",
     "h"
    ]
   ]
  ]
 ];
-
-// 编辑区二 · 餐馆。依次为地区、店名、地址、招牌菜、特点、人均、点单建议、口味、市区坐标、参考链接。
-const restaurants=[
-  ["解放碑", "山城老堂口·1636重庆老菜（解放碑洪崖洞店）", "八一路88号，五一天地首层", "豆汤老妈蹄花、清炒豌豆尖", "豆汤配软糯的蹄花。我们吃过的几顿江湖菜里，这道蹄花尤其好吃。", "75", "点一份蹄花、一份当季青菜，配两碗饭。蘸水另放，先别加菜。", "蘸料另放", [0.35, 0.38, 0.55], ["https://gs.ctrip.com/webapp/gourmet/food/fooddetail/158/24630766.html", "https://tw.trip.com/restaurant/china/chongqing/detail/shancheng-laotangkou-classic-chongqing-cuisine-since-1636-jiefangbei-hongyadong-branch-61345026/?rankingId=100900015989&source=uccrank", "https://m.dianping.com/shop/113858908?msource=applemaps"], ["解放碑正餐", "4.8 · 29条", "11:00–22:00", "023-63108669"]],
-  ["解放碑", "在渝里重庆火锅（解放碑八一好吃街老店）", "八一路218号，如家精选酒店二楼", "毛肚、花刀鱿鱼、鲜虾滑", "八一好吃街上就能吃到鸳鸯火锅，毛肚爽脆，鱿鱼容易吸汤。", "68", "先确认当天有清汤或番茄鸳鸯锅，问清锅底费。两人点毛肚、虾滑、青菜各一份。只有红锅就换老堂口。", "可选鸳鸯锅", [-0.09, -0.12, 0.55], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/16069428.html", "https://www.dianping.com/shop/k6NkE9kAYgcGKnNn/photos", "https://www.trip.com/restaurant/china/chongqing/detail/zai-yuli-chongqing-hot-pot-31634641/", "https://you.ctrip.com/food/chongqing158/16069428-dianping209675642.html", "https://ditu.amap.com/place/B0FFFYFIRP"], ["先问锅底", "4.6 · 36条", "10:00–24:00", "023-63809622"]],
-  ["磁器口", "大王油茶（磁器口店）", "磁器口正街76号，茂庄古镇鸡杂二楼", "重庆油茶、红糖凉糕", "热米糊配酥脆馓子，刚拌开时口感最好。", "23", "先逛小巷，九点半以后再来。油茶不要油辣子和花椒，馓子分开上。想吃饱些再加一碗抄手，先问清汤。", "蘸料另放", [-10.33, 3.01, 0.34], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/15308116.html", "https://tw.trip.com/restaurant/china/chongqing/detail/restaurant-30661132/", "https://whlyw.cq.gov.cn/zwxx_221/bmdt/tzgg/202505/P020250530603313691848.pdf#page=20"], ["磁器口早午餐", "4.8 · 33条", "09:30–19:30", "17783250926"]],
-  ["磁器口", "陈建平麻花（磁器口总店）", "磁器口正街60号", "冰糖糯米麻花、甜味小麻花", "古镇里的老店，麻花酥脆。长队时可以直接跳过。", "26", "两人先试吃，选一小袋甜味。椒盐口味也可能带辣。", "甜口", [-10.42, 3.11, 0.32], ["https://gs.ctrip.com/html5/you/foods/fooddetail/2015194/344268.html", "https://www.trip.com/restaurant/china/chongqing/detail/chen-jian-ping-378998/"], ["顺路小吃", "4.7 · 674条", "08:00–21:00", "023-65476688"]],
-  ["南岸", "渝信川菜（南滨店）", "南滨路67号，近海棠烟雨广场", "开水白菜、鸡汁拌面", "想吃清鲜的川菜，可以试试这家的高汤菜。", "83–87", "下山前先问末次点菜时间。开水白菜先问价，再选一份不辣的荤菜和主食。", "清淡菜", [0.11, -2.05, 0.24], ["https://gs.ctrip.com/html5/you/foods/fooddetail/2036615/5415519.html", "https://www.yuxin1997.com/", "https://gs.ctrip.com/html5/you/foods/fooddetail/2015203/5415519.html", "https://www.dianping.com/shop/561023/photos/album"], ["南山下山后", "4.7 · 128条", "10:30–14:00 / 16:30–21:00", "023-62822088"]],
-  ["解放碑", "花市豌杂面（民生路店）", "民生路85号", "豌杂面、清汤抄手", "软糯的豌豆拌着肉酱，刚好裹住面条。", "17", "不要油辣子，少放花椒。若杂酱本身带辣，换清汤抄手。", "先问底料", [-0.57, 0.09, 0.61], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/344272.html", "https://gs.ctrip.com/html5/you/foods/chongqing158/344272.html", "https://you.ctrip.com/food/chongqing158/344272-dianping15804224.html", "https://www.dianping.com/shop/2315611/photos?pg=19"], ["简餐备选", "4.3 · 677条", "07:00–20:00", ""]],
-  ["解放碑", "九九豆花馆（解放碑步行街店）", "道门口9号附5号，近小什字站7口", "豆花饭、烧白、海带排骨汤", "我们很喜欢这家小馆的吃法。豆花配饭，再挑几样小碗菜。", "26", "两碗饭配一份豆花、一份烧白，再分一碗汤。辣蘸水单放。", "蘸料另放", [0.73, 0.26, 0.42], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/345682.html", "https://hk.trip.com/restaurant/china/chongqing/detail/jiu-jiu-tofu-pudding-house-380412/?rankingId=100900005496&source=uccrank", "https://you.ctrip.com/food/158/345682.html", "https://www.dianping.com/shop/H7ZFrWut1ifZ9fuF/photos?pg=2"], ["早午餐备选", "4.3 · 17条", "06:30–15:00", "15923956174"]],
-  ["较场口", "熨斗糕老烧饼（和平路店）", "和平路133号旁的梯坎", "桂花熨斗糕、三角糕、甜烧饼", "小摊现烤，外脆内软，出炉时最好吃。", "5–10", "各买一个换着尝。去较场口坐地铁时顺路再买。", "甜口", [-1.2, -0.25, 0.61], ["https://www.trip.com/restaurant/china/chongqing/detail/restaurant-122667849/", "https://ditu.amap.com/place/B00179BX00", "https://tw.trip.com/restaurant/china/chongqing/detail/restaurant-122667849/"], ["路过再买", "5.0 · 1条", "07:00–18:00", ""]],
-  ["较场口", "食味轩羊肉馆", "储奇门文化街33号附2号", "羊肉笼笼、羊肉汤、淋汁豆腐", "下半城的蒸羊肉小馆，米粉裹肉蒸，微辣回甜。", "49", "晚市到八点，先问羊肉汤还有没有。粉蒸羊肉常提前拌辣，改点汤和豆腐。", "先问底料", [-0.64, -0.77, 0.18], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/16070332.html", "https://www.trip.com/restaurant/china/chongqing/detail/restaurant-31635544/", "https://gs.ctrip.com/html5/you/foods/Chongqing158/16070332.html", "https://www.cqnews.net/1/detail/1320803763245703168/web/content_1320803763245703168.html"], ["先打电话", "5.0 · 4条", "11:00–14:00 / 17:00–20:00", "15826160013"]],
-  ["南岸", "杨久久米线", "上新街二巷5号附1号，近龙门浩", "清炖牛肉米线、酸菜米线", "粗米线配牛肉和腌菜，汤底的发酵酸香很有辨识度。", "17", "上新街出站后顺路看看。先问清炖牛肉汤底带不带辣，酸菜和油辣子另放。", "可点清汤", [1.97, -1.09, 0.25], ["https://hk.trip.com/restaurant/china/chongqing/detail/restaurant-386703/", "https://www.dianping.com/shop/532188/photos/album", "https://www.sohu.com/a/198261078_384316"], ["顺路备选", "4.6 · 6条", "07:30–20:30", "023-62883080"]],
-  ["解放碑", "老来福·酸汤兔（凯旋路店）", "凯旋路98附16号，凯旋银行大厦旁", "酸汤兔、糯米香酥鸭", "酸汤兔的味道很特别，香酥鸭也是我们喜欢的一道。", "85", "两个人先点小锅，问清汤底辣度。想尝香酥鸭，先问能不能点半份。", "先问辣度", [-0.55, -0.23, 0.61], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/7152104.html"], ["招牌兔肉锅", "4.6 · 13条", "11:30–21:30", ""]],
-  ["涪陵", "老三篇食府", "白涛街道兴政路40号附5号", "家常炒菜（招牌未核实）", "兴政路上的家常馆。先看是否开门和当日菜单，别把午饭只押在这家。", "30–50", "问能否做榨菜肉丝和清炒时蔬，少盐免辣。没开就近吃面或家常菜，给下午参观留时间。", "先问做法", null, ["https://www.sohu.com/a/833811155_121123867"], ["到镇上确认", "仅见旧探店记录", "", ""]],
-  ["涪陵", "三亩地豆花饭", "涪陵城区宏声大道20号附2号", "热油豆花饭", "热油浇在佐料上激出香气，豆花细嫩。", "15–30", "走涪陵城区才顺路。浇热油前先说不加辣椒，豆花和蘸碟分开。", "蘸料另放", null, ["https://www.sohu.com/a/984154726_121106884", "https://www.sohu.com/a/508726982_121123867"], ["途经城区再去", "入选涪陵热油豆花饭人气榜", "", ""]],
-  ["涪陵", "胡记老字号油醪糟汤圆", "涪陵城区黎明南路18号附15号", "油醪糟汤圆", "坚果、芝麻和醪糟炒出甜香，口感比普通醪糟更厚。", "10–20", "途经城区可分一碗。醪糟含酒，开车的人换别的。", "甜口", null, ["https://hk.trip.com/restaurant/china/chongqing/detail/restaurant-127735448/", "https://dfz.cq.gov.cn/zqlswh/rwby_417819/202404/t20240410_13119557.html"], ["途经城区再去", "4.0 · 4条", "10:00–21:00", "13996739621"]],
-  ["武隆", "余家庄私房菜（银杏大道店）", "仙女山街道银杏大道30号3栋，大卫营酒店对面", "蕨粑腊肉、炒鲜竹笋、碗碗羊肉", "当地的蕨粑口感软糯。碗碗羊肉通常有点辣。", "68", "先问出餐时间，点蕨粑腊肉和清炒时蔬，少盐免辣。若腊肉预先调过辣，换番茄炒蛋。", "先问做法", null, ["https://gs.ctrip.com/html5/you/foods/fooddetail/120015/11604434.html", "https://tw.trip.com/restaurant/china/chongqing/detail/yujiazhuangshengtai-fish-22810989/?curr=&locale=zh-TW", "https://you.ctrip.com/food/158/11604434.html"], ["仙女山午餐", "4.5 · 64条", "10:00–21:00", "15803648855"]],
-  ["武隆", "铭记·山珍一品汤（仙女镇店）", "仙女山街道逸云路1号，距游客中心约1公里", "土鸡野菌汤、米豆腐", "清鲜的菌汤配米豆腐，走完峡谷后暖暖身。", "60–90", "先问最小锅和锅底费，蘸水单放。回程时间宽裕再去。", "可点清汤", null, ["https://us.trip.com/restaurant/china/chongqing/detail/restaurant-60506889/", "https://you.ctrip.com/food/158/24377195.html"], ["时间充裕再去", "4.9 · 7条", "11:00–21:30", "18883144833"]],
-  ["武隆", "客满楼民间菜餐厅（三叶土鸡）", "仙女山街道碧云路46号", "三叶土鸡汤、蕨粑腊味", "想喝热汤时，先问土鸡汤能否点半份。", "73", "若只卖整鸡，改点一份蕨粑炒腊肉和一份青菜，免辣。", "先问做法", null, ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/15158461.html"], ["备选", "4.4 · 5条", "10:00–21:00", ""]],
-  ["北碚", "兼善包", "北碚老城老舍旧居门口", "兼善小笼包", "传统兼善大包做成了小笼包，馅里有酱香。", "8–18", "看到出笼再买，两人合点一笼，趁热吃。", "咸鲜", null, ["https://www.sina.cn/news/detail/5319159273489846.html", "https://finance.sina.cn/2025-12-30/detail-inhenxxx7661650.d.html"], ["路过再看", "有地方报道，营业待核", "", ""]],
-  ["合川", "陈蹄花（三星店）", "瑞山西路三星锦城明珠苑1号", "合川肉片", "肉片裹上蛋液和豆粉煎香，咸鲜中带点甜酸。", "35–60", "先确认三星店营业。点合川肉片和一份素菜，问清能否少放辣椒。", "咸鲜", null, ["https://you.ctrip.com/food/chongqing158/17523728-dianping152679812.html", "https://cq.bendibao.com/tour/202564/153710.shtm", "https://shareapp.cqliving.com/8/web/article/1462745677446598656/web/content_1462745677446598656.htm"], ["先核分店", "三星店暂无评分", "", ""]],
-  ["合川", "合川桃片总厂一门市", "苏家街20号附3号", "合川桃片", "糯米粉配核桃，切成薄片，是当地的传统糕点。", "8–20", "先买小包香甜口味，怕麻就跳过椒盐味。", "甜口", null, ["https://www.amap.com/place/B00170HTOM", "https://www.hcdyc.cn/dyc/hcwl/lghc/ttcp/hctpdhfVA/index.html"], ["路过再买", "有地图标注，营业待核", "", ""]],
-  ["大足", "石魂冬菜蛋炒饭", "宝顶老街", "冬菜蛋炒饭、冬菜包子", "用大足本地腌制的冬菜提鲜，适合看完石刻简单吃。", "12–25", "炒饭少盐不加辣，包子分着尝。", "咸鲜", null, ["https://www.dazu.gov.cn/zwxx_175/qxdt/202604/t20260403_15590956_zbb.html"], ["路过再看", "2026年4月有开店报道", "", ""]]
-];
+const restaurants=[["解放碑", "龚大娃豆花面", "民生路", "豆花面", "豆花和面条拌到一起，味道好得出乎意料。", "", "早起取车前吃的。下次来还想再吃。", "早餐", [-0.58, 0.11, 0.61], ["https://cq.cri.cn/n/20251017/b181da7c-cf47-433e-2275-4331b4cd2414.html"], ["12月29日 · 吃过", "", "", ""]], ["观音桥", "叁步梯老火锅", "洋河二村48号", "重庆老火锅", "吃到最后一天才想起火锅，辣得很过瘾。", "", "饭后步行到北仓休息。", "有辣味", [-3.45, 4.43, 0.53], ["https://www.amap.com/place/B0GRJCO2WI"], ["12月31日 · 吃过", "", "", ""]], ["解放碑", "山城老堂口·1636重庆老菜（解放碑洪崖洞店）", "八一路88号，五一天地首层", "豆汤老妈蹄花、清炒豌豆尖", "豆汤配软糯的蹄花。我们吃过的几顿江湖菜里，这道蹄花尤其好吃。", "75", "点一份蹄花、一份当季青菜，配两碗饭。蘸水另放，先别加菜。", "蘸料另放", [0.35, 0.38, 0.55], ["https://gs.ctrip.com/webapp/gourmet/food/fooddetail/158/24630766.html", "https://tw.trip.com/restaurant/china/chongqing/detail/shancheng-laotangkou-classic-chongqing-cuisine-since-1636-jiefangbei-hongyadong-branch-61345026/?rankingId=100900015989&source=uccrank", "https://m.dianping.com/shop/113858908?msource=applemaps"], ["12月27日 · 吃过", "4.8 · 29条", "11:00–22:00", "023-63108669"]], ["解放碑", "九九豆花馆（解放碑步行街店）", "道门口9号附5号，近小什字站7口", "豆花饭、烧白、海带排骨汤", "我们很喜欢这家小馆的吃法。豆花配饭，再挑几样小碗菜。", "26", "两碗饭配一份豆花、一份烧白，再分一碗汤。辣蘸水单放。", "蘸料另放", [0.73, 0.26, 0.42], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/345682.html", "https://hk.trip.com/restaurant/china/chongqing/detail/jiu-jiu-tofu-pudding-house-380412/?rankingId=100900005496&source=uccrank", "https://you.ctrip.com/food/158/345682.html", "https://www.dianping.com/shop/H7ZFrWut1ifZ9fuF/photos?pg=2"], ["12月26日 · 吃过", "4.3 · 17条", "06:30–15:00", "15923956174"]], ["解放碑", "老来福·酸汤兔（凯旋路店）", "凯旋路98附16号，凯旋银行大厦旁", "酸汤兔、糯米香酥鸭", "酸汤兔的味道很特别，香酥鸭也是我们喜欢的一道。", "85", "两个人先点小锅，问清汤底辣度。想尝香酥鸭，先问能不能点半份。", "先问辣度", [-0.55, -0.23, 0.61], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/7152104.html"], ["12月26日 · 吃过", "4.6 · 13条", "11:30–21:30", ""]], ["沙坪坝", "马房湾66号·江湖菜", "杨公桥附近", "辣子鸡", "店的位置和布置都很特别。辣子鸡香得很，也辣得够呛。", "80", "午饭后打车到磁器口。", "特别辣", [-10.82, 1.65, 0.36], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/22616991.html"], ["12月27日 · 吃过", "", "", ""]], ["解放碑", "王胖娃面", "文化街83号", "重庆小面", "坐索道过江之前的早餐。", "14", "吃完去了索道北站。", "早餐", [0.35, -0.38, 0.29], ["https://you.ctrip.com/food/chongqing158/150477200.html"], ["12月28日 · 吃过", "", "", ""]], ["南岸", "悟饮门", "下浩里", "青花椒咖啡", "花椒的麻和咖啡碰在一起，很挑人。", "", "店小，坐着却很舒服。", "带麻味", [2.14, -0.38, 0.22], ["https://k.sina.cn/article_2212743874_83e3cac204001b9my.html"], ["12月28日 · 吃过", "", "", ""]], ["南岸", "泠夏", "下浩里", "甜品", "这一天最上镜的一份甜品。", "", "爬坡走累了，正好歇一会儿。", "甜口", [2.02, -0.57, 0.32], ["https://www.sina.cn/news/detail/5295041392148752.html"], ["12月28日 · 吃过", "", "", ""]], ["南岸", "杨久久米线", "上新街二巷5号附1号，近龙门浩", "清炖牛肉米线、酸菜米线", "米线味道不错。酸菜的发酵味特别冲，我们俩都有点招架不住。", "17", "上新街出站后顺路看看。先问清炖牛肉汤底带不带辣，酸菜和油辣子另放。", "可点清汤", [1.97, -1.09, 0.25], ["https://hk.trip.com/restaurant/china/chongqing/detail/restaurant-386703/", "https://www.dianping.com/shop/532188/photos/album", "https://www.sohu.com/a/198261078_384316"], ["12月28日 · 吃过", "4.6 · 6条", "07:30–20:30", "023-62883080"]], ["观音桥", "芳姐万州香辣烤鱼", "观音桥 · 嘉陵三村", "万州烤鱼", "从仙女山回来，在酒店点的外卖。", "", "味道还行，省得再出门了。", "外卖", [-4.19, 3.42, 0.46], ["https://us.trip.com/restaurant/china/chongqing/detail/restaurant-57300006/"], ["12月30日 · 吃过", "", "", ""]], ["解放碑", "在渝里重庆火锅（解放碑八一好吃街老店）", "八一路218号，如家精选酒店二楼", "毛肚、花刀鱿鱼、鲜虾滑", "八一好吃街上就能吃到鸳鸯火锅，毛肚爽脆，鱿鱼容易吸汤。", "68", "先确认当天有清汤或番茄鸳鸯锅，问清锅底费。两人点毛肚、虾滑、青菜各一份。只有红锅就换老堂口。", "可选鸳鸯锅", [-0.09, -0.12, 0.55], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/16069428.html", "https://www.dianping.com/shop/k6NkE9kAYgcGKnNn/photos", "https://www.trip.com/restaurant/china/chongqing/detail/zai-yuli-chongqing-hot-pot-31634641/", "https://you.ctrip.com/food/chongqing158/16069428-dianping209675642.html", "https://ditu.amap.com/place/B0FFFYFIRP"], ["先问锅底", "4.6 · 36条", "10:00–24:00", "023-63809622"]], ["磁器口", "大王油茶（磁器口店）", "磁器口正街76号，茂庄古镇鸡杂二楼", "重庆油茶、红糖凉糕", "热米糊配酥脆馓子，刚拌开时口感最好。", "23", "先逛小巷，九点半以后再来。油茶不要油辣子和花椒，馓子分开上。想吃饱些再加一碗抄手，先问清汤。", "蘸料另放", [-10.33, 3.01, 0.34], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/15308116.html", "https://tw.trip.com/restaurant/china/chongqing/detail/restaurant-30661132/", "https://whlyw.cq.gov.cn/zwxx_221/bmdt/tzgg/202505/P020250530603313691848.pdf#page=20"], ["磁器口早午餐", "4.8 · 33条", "09:30–19:30", "17783250926"]], ["磁器口", "陈建平麻花（磁器口总店）", "磁器口正街60号", "冰糖糯米麻花、甜味小麻花", "古镇里的老店，麻花酥脆。长队时可以直接跳过。", "26", "两人先试吃，选一小袋甜味。椒盐口味也可能带辣。", "甜口", [-10.42, 3.11, 0.32], ["https://gs.ctrip.com/html5/you/foods/fooddetail/2015194/344268.html", "https://www.trip.com/restaurant/china/chongqing/detail/chen-jian-ping-378998/"], ["顺路小吃", "4.7 · 674条", "08:00–21:00", "023-65476688"]], ["南岸", "渝信川菜（南滨店）", "南滨路67号，近海棠烟雨广场", "开水白菜、鸡汁拌面", "想吃清鲜的川菜，可以试试这家的高汤菜。", "83–87", "下山前先问末次点菜时间。开水白菜先问价，再选一份不辣的荤菜和主食。", "清淡菜", [0.11, -2.05, 0.24], ["https://gs.ctrip.com/html5/you/foods/fooddetail/2036615/5415519.html", "https://www.yuxin1997.com/", "https://gs.ctrip.com/html5/you/foods/fooddetail/2015203/5415519.html", "https://www.dianping.com/shop/561023/photos/album"], ["南山下山后", "4.7 · 128条", "10:30–14:00 / 16:30–21:00", "023-62822088"]], ["解放碑", "花市豌杂面（民生路店）", "民生路85号", "豌杂面、清汤抄手", "软糯的豌豆拌着肉酱，刚好裹住面条。", "17", "不要油辣子，少放花椒。若杂酱本身带辣，换清汤抄手。", "先问底料", [-0.57, 0.09, 0.61], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/344272.html", "https://gs.ctrip.com/html5/you/foods/chongqing158/344272.html", "https://you.ctrip.com/food/chongqing158/344272-dianping15804224.html", "https://www.dianping.com/shop/2315611/photos?pg=19"], ["简餐备选", "4.3 · 677条", "07:00–20:00", ""]], ["较场口", "熨斗糕老烧饼（和平路店）", "和平路133号旁的梯坎", "桂花熨斗糕、三角糕、甜烧饼", "小摊现烤，外脆内软，出炉时最好吃。", "5–10", "各买一个换着尝。去较场口坐地铁时顺路再买。", "甜口", [-1.2, -0.25, 0.61], ["https://www.trip.com/restaurant/china/chongqing/detail/restaurant-122667849/", "https://ditu.amap.com/place/B00179BX00", "https://tw.trip.com/restaurant/china/chongqing/detail/restaurant-122667849/"], ["路过再买", "5.0 · 1条", "07:00–18:00", ""]], ["较场口", "食味轩羊肉馆", "储奇门文化街33号附2号", "羊肉笼笼、羊肉汤、淋汁豆腐", "下半城的蒸羊肉小馆，米粉裹肉蒸，微辣回甜。", "49", "晚市到八点，先问羊肉汤还有没有。粉蒸羊肉常提前拌辣，改点汤和豆腐。", "先问底料", [-0.64, -0.77, 0.18], ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/16070332.html", "https://www.trip.com/restaurant/china/chongqing/detail/restaurant-31635544/", "https://gs.ctrip.com/html5/you/foods/Chongqing158/16070332.html", "https://www.cqnews.net/1/detail/1320803763245703168/web/content_1320803763245703168.html"], ["先打电话", "5.0 · 4条", "11:00–14:00 / 17:00–20:00", "15826160013"]], ["涪陵", "816景区食堂", "白涛 · 816工程", "食堂午饭", "有种在部队食堂吃饭的感觉。", "", "参观完在景区里吃了午饭。", "午饭", null, ["https://you.ctrip.com/sight/chongqing158/76501.html"], ["12月29日 · 吃过", "", "", ""]], ["武隆", "武隆几样菜", "仙女山街道", "腊排骨汤", "雾里绕了两次路，终于喝上了这锅热汤。", "", "晚上九点左右才到镇上。", "热汤", null, ["https://k.sina.cn/article_1904799102_7188ed7e01901x5ld.html"], ["12月29日 · 吃过", "", "", ""]], ["涪陵", "老三篇食府", "白涛街道兴政路40号附5号", "家常炒菜（招牌未核实）", "兴政路上的家常馆。先看是否开门和当日菜单，别把午饭只押在这家。", "30–50", "问能否做榨菜肉丝和清炒时蔬，少盐免辣。没开就近吃面或家常菜，给下午参观留时间。", "先问做法", null, ["https://www.sohu.com/a/833811155_121123867"], ["到镇上确认", "仅见旧探店记录", "", ""]], ["涪陵", "三亩地豆花饭", "涪陵城区宏声大道20号附2号", "热油豆花饭", "热油浇在佐料上激出香气，豆花细嫩。", "15–30", "走涪陵城区才顺路。浇热油前先说不加辣椒，豆花和蘸碟分开。", "蘸料另放", null, ["https://www.sohu.com/a/984154726_121106884", "https://www.sohu.com/a/508726982_121123867"], ["途经城区再去", "入选涪陵热油豆花饭人气榜", "", ""]], ["涪陵", "胡记老字号油醪糟汤圆", "涪陵城区黎明南路18号附15号", "油醪糟汤圆", "坚果、芝麻和醪糟炒出甜香，口感比普通醪糟更厚。", "10–20", "途经城区可分一碗。醪糟含酒，开车的人换别的。", "甜口", null, ["https://hk.trip.com/restaurant/china/chongqing/detail/restaurant-127735448/", "https://dfz.cq.gov.cn/zqlswh/rwby_417819/202404/t20240410_13119557.html"], ["途经城区再去", "4.0 · 4条", "10:00–21:00", "13996739621"]], ["武隆", "余家庄私房菜（银杏大道店）", "仙女山街道银杏大道30号3栋，大卫营酒店对面", "蕨粑腊肉、炒鲜竹笋、碗碗羊肉", "当地的蕨粑口感软糯。碗碗羊肉通常有点辣。", "68", "先问出餐时间，点蕨粑腊肉和清炒时蔬，少盐免辣。若腊肉预先调过辣，换番茄炒蛋。", "先问做法", null, ["https://gs.ctrip.com/html5/you/foods/fooddetail/120015/11604434.html", "https://tw.trip.com/restaurant/china/chongqing/detail/yujiazhuangshengtai-fish-22810989/?curr=&locale=zh-TW", "https://you.ctrip.com/food/158/11604434.html"], ["仙女山午餐", "4.5 · 64条", "10:00–21:00", "15803648855"]], ["武隆", "铭记·山珍一品汤（仙女镇店）", "仙女山街道逸云路1号，距游客中心约1公里", "土鸡野菌汤、米豆腐", "清鲜的菌汤配米豆腐，走完峡谷后暖暖身。", "60–90", "先问最小锅和锅底费，蘸水单放。回程时间宽裕再去。", "可点清汤", null, ["https://us.trip.com/restaurant/china/chongqing/detail/restaurant-60506889/", "https://you.ctrip.com/food/158/24377195.html"], ["时间充裕再去", "4.9 · 7条", "11:00–21:30", "18883144833"]], ["武隆", "客满楼民间菜餐厅（三叶土鸡）", "仙女山街道碧云路46号", "三叶土鸡汤、蕨粑腊味", "想喝热汤时，先问土鸡汤能否点半份。", "73", "若只卖整鸡，改点一份蕨粑炒腊肉和一份青菜，免辣。", "先问做法", null, ["https://gs.ctrip.com/html5/you/foods/fooddetail/158/15158461.html"], ["备选", "4.4 · 5条", "10:00–21:00", ""]], ["北碚", "兼善包", "北碚老城老舍旧居门口", "兼善小笼包", "传统兼善大包做成了小笼包，馅里有酱香。", "8–18", "看到出笼再买，两人合点一笼，趁热吃。", "咸鲜", null, ["https://www.sina.cn/news/detail/5319159273489846.html", "https://finance.sina.cn/2025-12-30/detail-inhenxxx7661650.d.html"], ["路过再看", "有地方报道，营业待核", "", ""]], ["合川", "陈蹄花（三星店）", "瑞山西路三星锦城明珠苑1号", "合川肉片", "肉片裹上蛋液和豆粉煎香，咸鲜中带点甜酸。", "35–60", "先确认三星店营业。点合川肉片和一份素菜，问清能否少放辣椒。", "咸鲜", null, ["https://you.ctrip.com/food/chongqing158/17523728-dianping152679812.html", "https://cq.bendibao.com/tour/202564/153710.shtm", "https://shareapp.cqliving.com/8/web/article/1462745677446598656/web/content_1462745677446598656.htm"], ["先核分店", "三星店暂无评分", "", ""]], ["合川", "合川桃片总厂一门市", "苏家街20号附3号", "合川桃片", "糯米粉配核桃，切成薄片，是当地的传统糕点。", "8–20", "先买小包香甜口味，怕麻就跳过椒盐味。", "甜口", null, ["https://www.amap.com/place/B00170HTOM", "https://www.hcdyc.cn/dyc/hcwl/lghc/ttcp/hctpdhfVA/index.html"], ["路过再买", "有地图标注，营业待核", "", ""]], ["大足", "石魂冬菜蛋炒饭", "宝顶老街", "冬菜蛋炒饭、冬菜包子", "用大足本地腌制的冬菜提鲜，适合看完石刻简单吃。", "12–25", "炒饭少盐不加辣，包子分着尝。", "咸鲜", null, ["https://www.dazu.gov.cn/zwxx_175/qxdt/202604/t20260403_15590956_zbb.html"], ["路过再看", "2026年4月有开店报道", "", ""]]];
 const removed=[["吴抄手（中华路店）", "3.8 · 14条", "评分一般，营业时段不明。想吃清汤抄手可去花市。", "https://cn.tripadvisor.com/Restaurant_Review-g294213-d3409806-Reviews-Wu_ChaoShou_ZhongHua_Road-Chongqing.html"], ["王鸭子（民城记解放碑好吃街店）", "4.1 · 8条", "评价少，口碑一般。", "https://you.ctrip.com/food/chongqing158/15488112.html"], ["余记山城小汤圆", "同名店易混", "中华巷2号与八一路175号两种地址并存，无法确认同一家。", "https://www.micselect.com/cn/restaurants/yujishanchengxiaotangyuan"], ["陈昌银麻花（磁器口7号店）", "未查到7号店评分", "正街77号有高德标注，缺少本店营业时段和评价，改选陈建平。", "https://www.amap.com/place/B0FFG419S7"], ["楠火锅（四小区总店）", "3.9 · 11条", "排队、辣度和分店评分都不占优势。", "https://gs.ctrip.com/html5/you/foods/fooddetail/2/22620527.html"], ["烤匠麻辣烤鱼（观音桥大融城店）", "4.8 · 103条", "观音桥不在六天路线上，招牌口味偏麻辣。", "https://gs.ctrip.com/html5/you/foods/fooddetail/158/17525614.html"], ["团山堡李抄手（北碚老城地铁站店）", "3.5 · 6条", "分店评价偏低。", "https://www.trip.com/restaurant/china/chongqing/detail/restaurant-78565887/"], ["刘乌棒乌鱼汤锅", "仅见早期推荐，离石刻远", "大足城区离宝顶山远，近期营业情况不明。", "https://www.dazu.gov.cn/qzfjz/lgjdbsc/ljgyy/hwj/202309/t20230926_12382849.html"]];
 const foods=restaurants.map(x=>x.slice(0,x[8]?9:8)),urls=restaurants.map(x=>x[9]);
 
@@ -537,80 +692,29 @@ function displayDate(ms){
 const orderDays=[6,0,1,2,3,4,5],dateNo=i=>i===6?25:26+i;
 function showWeather(){
  const item=D();
- $('arrivalSky').innerHTML=sky(-1);
- $('days').innerHTML=orderDays.map(i=>'<button aria-pressed="'+(day===i)+'" class="'+(day===i?'on':'')+'" onclick="selectDay('+i+')"><span class="cal"><span>12/'+dateNo(i)+'</span>'+sky(i)+'</span><span class="place">'+plan[i][0]+'<small>'+(i===6||i<2?'走过':'计划')+'</small></span></button>').join('');
- $('daydate').innerHTML='<span>12月'+dateNo(day)+'日 周'+weeks[day]+' · '+item[2]+'</span>'+sky(day,true);
+ $('days').innerHTML=orderDays.map(i=>'<button aria-pressed="'+(day===i)+'" class="'+(day===i?'on':'')+'" onclick="selectDay('+i+')"><span class="cal"><span>12/'+dateNo(i)+'</span>'+sky(i)+'</span><span class="place">'+plan[i][0]+'<small>周'+weeks[i]+'</small></span></button>').join('');
+ $('daydate').innerHTML='<span>12月'+dateNo(day)+'日 周'+weeks[day]+' · '+item[2]+'</span>';
  $('print').innerHTML=orderDays.map(i=>'<section><h3>12月'+dateNo(i)+'日 周'+weeks[i]+' · '+plan[i][1]+'　'+sky(i,true)+'</h3>'+plan[i][5].map(s=>'<div><b>'+s[0]+' '+s[1]+' · '+s[2]+'</b> '+s[3]+'</div>').join('')+'<p>'+plan[i][4]+'</p></section>').join('')
- const loc=assigned[day]?item[0]:'渝中',stamp=forecast[loc+dates[day===6?0:day+1]][3];
- $('daydate').insertAdjacentHTML('beforeend','<span class="wxSource"><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer" aria-label="天气数据来自 Open-Meteo">Open-Meteo</a> · '+displayDate(stamp)+'更新</span>');
-}
-let fetching=false, retryAt=0;
-async function checkWeather(){
- const now=Date.now(),today=inChina(now);
- if(fetching||now<retryAt||today>lastDay||today<'2026-12-24')return;
- loadWeather();
- const pending=areas.some(loc=>relevant(loc).some(d=>d>=today&&inChina(forecast[loc+d][3])<today));
- if(!pending)return;
- fetching=true;
- const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),9000);
- try{
-  const res=await fetch(forecastURL,{signal:ctrl.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
-  if(!res.ok)throw Error('天气暂时不可用');
-  const data=unpackWeather(await res.json(),now);
-  if(Object.keys(data).length){
-   mergeWeather(forecast,data,now);
-   try{localStorage.setItem(reportKey,JSON.stringify(forecast))}catch{}
-   showWeather();
-  }
- }catch{}finally{clearTimeout(timer);fetching=false;retryAt=Date.now()+30*60000}
-}
-function watchWeather(){
- if(inChina(Date.now())>lastDay)return;
- const update=()=>{if(!document.hidden)checkWeather()};
- update();
- window.addEventListener('online',()=>{retryAt=0;update()});
- window.addEventListener('pageshow',update);
- window.addEventListener('storage',e=>{if(e.key===reportKey){loadWeather();showWeather()}});
- document.addEventListener('visibilitychange',update);
- const poll=setInterval(()=>{if(inChina(Date.now())>lastDay)clearInterval(poll);else update()},15*60000);
 }
 const weeks='六日一二三四五';
 function sky(i,full=false){if(i===6)i=-1;
- const loc=assigned[i]?plan[i][0]:'渝中';
+
+ const loc=i===3?'涪陵':i===4?'武隆':'渝中';
  const [low,high,code,updated]=forecast[loc+dates[i+1]],type=forecastIcon(code),desc=conditions[code];
  const sun='<g class="sun" stroke="currentColor"><circle cx="12" cy="12" r="4.8" fill="currentColor"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>';
  const cloud='<path fill="currentColor" d="M6 17a4.5 4.5 0 0 1-.3-9 6.5 6.5 0 0 1 12.6 1 4 4 0 1 1 .1 8Z"/>';
  const shape={sun,fog:cloud+'<path stroke="currentColor" d="M3 19h18M6 22h12"/>',snow:cloud+'<path class="snow" stroke="currentColor" d="M7 19v3m-1.5-1.5h3M16 19v3m-1.5-1.5h3"/>',storm:cloud+'<path fill="#eca200" d="M12 12h5l-4 5h3l-8 7 2-6H8Z"/>',mix:'<g transform="translate(1 -1) scale(.8)">'+sun+'</g><g transform="translate(4 6) scale(.8)">'+cloud+'</g>',cloud:'<g transform="translate(0 2)">'+cloud+'</g>',rain:cloud+'<path class="rain" stroke="currentColor" d="M8 19l-1 2m6-2-1 3m6-3-1 2"/>',haze:'<g transform="translate(2 0) scale(.8)">'+sun+'</g><path stroke="currentColor" d="M3 17h18M6 21h12"/>'}[type];
- const label=loc+' · '+desc+' · '+low+'至'+high+'摄氏度';
+ const label=loc+' 出行前预报 · '+desc+' · '+low+'至'+high+'摄氏度';
  return '<span class="sky" role="img" aria-label="'+label+'" title="'+label+'（'+displayDate(updated)+'更新）"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" fill="none">'+shape+'</svg>'+(full?desc+'　':'')+low+'–'+high+'°C</span>';
 }
 // 以下为地图及页面逻辑。
 const $=id=>document.getElementById(id),hotel="嘉玺酒店",home="回酒店时，定位到渝中区长滨路136号，靠近白象街。";
-const city4=plan[3], assigned=[null,null,null,[2,1],[0,0],null];
-$('arrivalSky').innerHTML=sky(-1);
+
+const assigned=[false,false,false,true,true,false,false];
+function replay(d,i){selectDay(d);go(i);$('days').scrollIntoView({block:'start'})}
 let trip=0,mode=0,day=0,pos=0,run=false,stamp,raf,active=-1;
-function outing(d,i,m){
- let [cn,en,spot,desc,tip,,r,c]=trips[i],wk=d===3?'12月29日':'12月30日',a=i===0,b=i===4;
- const times=m?['早上','上午','下午',i===4?'下午':a?'晚上':'傍晚']:
- [a?'清晨':'早上',b?'上午':'早上','上午','上午','下午','下午',b?'下午':'傍晚',a?'晚上':'傍晚'];
- let rows=m?[[hotel,'自驾出发',c[4],'origin'],[spot,'抵达',desc,'dest'],[c[3],'返程',tip,'dest'],[hotel,'回到酒店',home,'origin']]:
- [[hotel,'出发','到'+r[1]+'预留'+r[3]+'分钟。'+(a?'带好早餐，提前约车。':'先查好返程时间。'),'origin'],
- [r[1],b?'进站':'到站候车',a?'按车票上的发车时间，预留约40分钟进站候车。':'进站候车约'+r[4]+'分钟。'+r[10],'st'],
- [r[2],b?'地铁':'乘车抵达',r[7]+'，预留'+r[6]+'分钟。先看好回程班次。','end'],
- [spot,b?'步行':'换乘抵达',desc,'dest'],
- [a?'仙女山游客中心':spot,'返程',tip,'dest'],
- [r[2],b?'步行':'到站候车',a?'从游客中心下山，给返程进站留足时间。':'核对返程时间和乘车方向。','end'],
- [r[1],b?'地铁':'乘车抵达','回酒店约需'+r[3]+'分钟。','st'],
- [hotel,'回到酒店',home,'origin']];
- return [cn,cn+' · '+spot,'计划 · '+(m?'自驾':b?'地铁':'铁路换乘'),desc,a&&!m?'在铁路12306查好往返车次，尽量选早班车去、傍晚回。'+tip:tip,rows.map((x,j)=>[times[j],...x])];
-}
-plan[3]=outing(3,2,1);plan[4]=outing(4,0,0);
 const R=(n)=>Math.round(n),mix=(a,b,t)=>a+(b-a)*t,lerp=(a,b,t)=>a.map((v,i)=>mix(v,b[i],t)),clamp=(x,l,h)=>Math.max(l,Math.min(h,x)),D=()=>plan[day],S=()=>D()[5],key=s=>s[4];
 function choose(i,m){trip=i;mode=m;region()}
-function setTrip(d,i,m){
- if(i!==null&&assigned[d===3?4:3]?.[0]===i){if(d===3){assigned[4]=[i===0?2:0,i===0?1:0];plan[4]=outing(4,...assigned[4])}else{assigned[3]=null;plan[3]=city4}}
- assigned[d]=i===null?null:[i,m];plan[d]=i===null?city4:outing(d,i,m);selectDay(d);$('days').scrollIntoView({block:'start'})
-}
 const origin=[377,215];
 function rail(i){let t=trips[i],r=t[6];return [origin,r[8],r[9],t[5]]}
 function region(){
@@ -628,7 +732,7 @@ function region(){
  $('region').innerHTML=s;
  const mins=v=>v+'分钟',du=v=>{let [a,b]=v.split('–').map(Number),f=n=>n<60?n+'分钟':Math.floor(n/60)+'小时'+(n%60?(n%60)+'分':'');return f(a)+'至'+f(b)};
  let legs=mode?[['嘉玺酒店 → '+c[2],c[1]],[c[2]+' → '+c[3],'当地道路']]:[['酒店 → '+r[1],mins(r[3])],['进站候车',mins(r[4])],[r[1]+' → '+r[2],mins(r[5])],[r[7],mins(r[6])]];
- $('comparison').innerHTML='<div class="kicker">'+t[0]+' · '+t[2]+'　公路约'+['150–175','100–125','115–140','65–85','35–50'][trip]+'公里</div><h3>从酒店出发，单程约'+du((mode?c:r)[0])+'</h3><div class="mode"><button class="'+(!mode?'on':'')+'" onclick="choose(trip,0)">'+(b?'地铁':'动车换乘')+' · '+mins(r[0])+'</button><button class="'+(mode?'on':'')+'" onclick="choose(trip,1)">自驾 · '+mins(c[0])+'</button></div><p>'+(mode?c[4]:r[10])+'</p><div class="route">'+legs.map(l=>'<div class="leg"><span>'+l[0]+'</span><b>'+l[1]+'</b></div>').join('')+'</div><p>'+t[4]+'</p><div class="apply">'+[3,4].map(d=>'<button onclick="setTrip('+d+',trip,mode)">'+(assigned[d]?.[0]===trip&&assigned[d][1]===mode?'查看':'安排在')+'12月'+dateNo(d)+'日</button>').join('')+(assigned[3]?'<button onclick="setTrip(3,null,0)">29日改为市内慢游</button>':'')+'</div><p class="itin">29日 · '+plan[3][0]+'　30日 · '+plan[4][0]+'</p>';
+ $('comparison').innerHTML='<div class="kicker">'+t[0]+' · '+t[2]+'　公路约'+['150–175','100–125','115–140','65–85','35–50'][trip]+'公里</div><h3>从酒店出发，单程约'+du((mode?c:r)[0])+'</h3><div class="mode"><button class="'+(!mode?'on':'')+'" onclick="choose(trip,0)">'+(b?'地铁':'动车换乘')+' · '+mins(r[0])+'</button><button class="'+(mode?'on':'')+'" onclick="choose(trip,1)">自驾 · '+mins(c[0])+'</button></div><p>'+(mode?c[4]:r[10])+'</p><div class="route">'+legs.map(l=>'<div class="leg"><span>'+l[0]+'</span><b>'+l[1]+'</b></div>').join('')+'</div><p>'+t[4]+'</p>';
 }
 const C=$('map'),PI=Math.PI;let g=C.getContext('2d');
 const P={bridge:[.44,1.54,.52],dock:[.56,1.08,.04],dp:[-6,-.64,.58],zeng:[-2.69,1.03,.31],xs:[.72,.44,.44],sx:[1.94,-1.01,.24],ns:[2.94,-1.69,1.78],hy:[-6.93,-.08,.46],bx:[.23,-.55,.19],ku:[-.57,-.52,.58],kl:[-.57,-.59,.12],h:[.04,-.8,.08],raf:[1.58,1.08,.28],bay:[-.02,-.04,.57],jf:[-.18,.27,.62],kx:[-.75,.62,.64],dj:[-.39,.83,.59],top:[.27,.89,.52],low:[.28,1.01,.09],pier:[.56,1.08,.04],museum:[-2.87,.63,.72],eling:[-4.8,-.49,1.01],li:[-5.06,.14,.25],crown:[-3.21,-.54,.68],base:[-3.1,-.95,.24],north:[.77,.18,.52],south:[1.57,-1.15,.52],long:[1.77,-.91,.32],nb:[1.63,-.69,.1],nan:[.11,-2.05,.24],ci:[-10.3,3.04,.27],lunch:[-10.48,3.26,.28],zh:[-11.62,3.62,.95],shi:[-1.07,-.29,.6],shil:[-.99,-.96,.13],air:[1.89,2.23,.08]};
@@ -694,16 +798,19 @@ function renderCity(){
 }
 Object.assign(P,{rabbit:[-.55,-.23,.61],park:[.29,.13,.55],hg:[.98,.04,.17],dou:[.73,.26,.42],trail:[-1.54,-.63,.34],mafan:[-10.82,1.65,.36],temple:[-10.57,3.3,.44],port:[-10.31,3.85,.025],lao:[.35,.38,.55],jb:[.32,1.96,.51],homebx:[.38,-.45,.24],ma:[1.82,-1.37,.49],xia:[2.13,-.4,.24]});
 Object.assign(labels,{rabbit:'老来福',park:'人民公园',hg:'湖广会馆',dou:'九九豆花馆',trail:'山城步道',mafan:'马房湾66号',temple:'宝轮寺',port:'磁器口码头',lao:'山城老堂口',jb:'千厮门大桥',homebx:'白象居',ma:'马鞍山',xia:'下浩里',ku:'凯旋路电梯',low:'洪崖洞码头',top:'洪崖洞上层'});
+
+Object.assign(P,{wang:[.35,-.38,.29],wu:[2.14,-.38,.22],ling:[2.02,-.57,.32],huang:[2.63,-1.75,1.38],sanmao:[2.92,-1.92,1.42],laojun:[3.32,-1.48,1.78],ji:[-4.11,3.65,.5],gq:[-3.85,3.83,.53],hot:[-3.45,4.43,.53],bei:[-3.29,4.06,.5],out:[-2.6,5.06,.4]});
+Object.assign(labels,{wang:'王胖娃面',wu:'悟饮门',ling:'泠夏',huang:'黄桷垭',sanmao:'三毛故居',laojun:'老君洞',ji:'全季酒店',gq:'观音桥',hot:'叁步梯',bei:'北仓',out:'往江北机场 ↗',city:'解放碑',factory:'白涛 · 816工程',gorge:'武陵山大裂谷',mist:'雾中绕行',inn:'仙女山街道',snow:'仙女山大草原',airport:'江北机场',return:'联合国际大厦',guanyin:'观音桥'});
+const roadStops={city:[114,122],factory:[400,165],gorge:[508,199],mist:[539,243],inn:[482,302],snow:[508,252],airport:[158,60],return:[114,133],guanyin:[72,95]};
+const turns={city_factory:[[225,114],[304,134]],gorge_mist:[[535,224]],mist_inn:[[517,279]],snow_airport:[[439,271],[311,258],[245,184]]};
 function resetMap(){
- side=false;$('side').textContent='高差';$('sceneType').textContent=assigned[day]?'周边路线':'立体示意图';$('hint').textContent=assigned[day]?'拖动查看往返路线':'拖动旋转，轻点站点';angle=day===1?-.12:day===3?.14:day===0?.14:-.15;tilt=day===0?.91:.78;zoom=1;panx=pany=0;
- [cx,cy]=[[.02,.03],[-4.95,1.35],[.74,-.72],[-3.4,.05],[0,0],[-.31,.04],[.12,-.19]][day];$('flat').textContent='俯视';canvasCache=null;draw()
+ side=false;$('side').textContent='高差';$('sceneType').textContent=assigned[day]?'周边路线':'立体示意图';$('hint').textContent=assigned[day]?'拖动下方滑块，轻点站点':'拖动旋转，轻点站点';angle=day===1?-.12:day===3?.14:day===0?.14:-.15;tilt=day===0?.91:.78;zoom=1;panx=pany=0;
+ [cx,cy]=[[.02,.03],[-4.95,1.35],[1.64,-.75],[-3.4,.05],[0,0],[-3.48,4.32],[.12,-.19]][day];$('flat').textContent='俯视';canvasCache=null;draw()
 }
 function makePaths(){
- let a=assigned[day];if(a){
- let [i,m]=a,t=trips[i],l=rail(i),out=m?[[origin,t[5]]]:[[origin,l[1]],[l[1],l[2]],[l[2],t[5]]];
- if(m){let el=document.createElementNS('http://www.w3.org/2000/svg','path');el.setAttribute('d',t[7][5]);out[0]=Array.from({length:35},(_,k)=>{let p=el.getPointAtLength(el.getTotalLength()*k/34);return [p.x,p.y]})}
- return [...out,[t[5],t[5]],...out.slice().reverse().map(l=>l.slice().reverse())]}
- const via={h_north:paths.north,north_south:paths.south,xia_ns:paths.ns,ns_nan:paths.nan,nan_h:backPaths.nan,h_hg:[[.57,-.47,.14]],dou_raf:[[1.14,.48,.39]],raf_ku:[[.85,.49,.48],[.04,.17,.56],P.kl],top_kx:[[.01,.84,.57],[-.47,.78,.64]],kx_lao:[[-.36,.4,.59]],h_dj:[[-.24,-.18,.47],[-.28,.37,.62]],dj_h:[[-.12,.46,.6],[.07,-.23,.41]],trail_h:[[-1,-.89,.14]],h_museum:[[-1,-.13,.64],[-2,.22,.66]],museum_li:[[-3.62,.55,.37],[-4.36,.31,.28]],li_mafan:[[-6.25,.25,.51],[-7.81,.46,.58],[-9.72,1.22,.51]],port_low:banks.filter(([x])=>x>-10.31&&x<=0).map(([x,,y])=>[x,y+.31,.025]),lao_jb:[[.56,.86,.52],P.bridge],jb_xs:[P.bridge,[.56,.86,.44]],h_eling:paths.eling,eling_hy:paths.hy,hy_h:backPaths.hy,h_kx:paths.kx,kx_dj:paths.dj};
+
+ if(assigned[day])return S().slice(1).map((row,i)=>{let start=key(S()[i]),end=key(row);return [roadStops[start],...(turns[start+'_'+end]||[]),roadStops[end]]});
+ const via={sx_huang:[[2.3,-1.33,.74],[2.44,-1.48,1.11]],ns_h:[[2.08,-1.71,.68],[1.07,-1.51,.31],[.64,-.75,.23]],ji_out:[[-3.38,4.74,.49]],h_north:paths.north,north_south:paths.south,xia_ns:paths.ns,ns_nan:paths.nan,nan_h:backPaths.nan,h_hg:[[.57,-.47,.14]],dou_raf:[[1.14,.48,.39]],raf_ku:[[.85,.49,.48],[.04,.17,.56],P.kl],top_kx:[[.01,.84,.57],[-.47,.78,.64]],kx_lao:[[-.36,.4,.59]],h_dj:[[-.24,-.18,.47],[-.28,.37,.62]],dj_h:[[-.12,.46,.6],[.07,-.23,.41]],trail_h:[[-1,-.89,.14]],h_museum:[[-1,-.13,.64],[-2,.22,.66]],museum_li:[[-3.62,.55,.37],[-4.36,.31,.28]],li_mafan:[[-6.25,.25,.51],[-7.81,.46,.58],[-9.72,1.22,.51]],port_low:banks.filter(([x])=>x>-10.31&&x<=0).map(([x,,y])=>[x,y+.31,.025]),lao_jb:[[.56,.86,.52],P.bridge],jb_xs:[P.bridge,[.56,.86,.44]],h_eling:paths.eling,eling_hy:paths.hy,hy_h:backPaths.hy,h_kx:paths.kx,kx_dj:paths.dj};
  return S().slice(1).map((s,i)=>{const prev=key(S()[i]),next=key(s);return [P[prev],...(via[prev+'_'+next]||[]),P[next]]})
 }
 function seg(line,t){let ds=[0];for(let i=1;i<line.length;i++)ds.push(ds[i-1]+Math.hypot(...line[i].map((x,j)=>x-line[i-1][j])));
@@ -739,10 +846,10 @@ function sectionView(){
   path([a,b],null,'#a3dbc9',2,[4,3]);if(z>0)path([a,p],null,'#ffaf64',3)
  }
  path([[0,y(0)],[W,y(0)]],null,'#75c6cfaa',1.6);
- word('江面',[W/2,y(0)+17],'#97d9d7',10);
+ word(day===5?'相对高度':'江面',[W/2,y(0)+17],'#97d9d7',10);
  let now=R(pos),at=Math.min(n-1,Math.floor(pos)),cursor=lerp(verts[at],verts[at+1],pos-at);
  verts.forEach((p,i)=>{hits.push([...p,26,32,i]);dot(p,6,'#0d2a34');dot(p,4,i<=pos?'#ffb265':'#d3ece6');word(String(i+1),[p[0],p[1]-15],'#effaf0',11,600)});
- let keys=[['hg','ku','trail'],['ci','low','kx','homebx'],['north','south','ns'],['eling','hy'],[],['dj'],['jf','park']][day];
+ let keys=[['hg','ku','trail'],['ci','low','kx','homebx'],['north','south','laojun','ns'],[],[],['gq','hot','out'],['jf','park']][day];
  let occupied=[];for(let i of [now,...rows.map((s,j)=>j)]){
  if(i!==now&&!keys.includes(key(rows[i])))continue;
  let p=verts[i],val=labels[key(rows[i])],w=val.length*12+12;
@@ -757,14 +864,20 @@ function draw(){
  const a=assigned[day],DPR=Math.min(2,devicePixelRatio||1);W=C.clientWidth;H=C.clientHeight;if(W===0||H===0)return;
  if(C.width!==R(W*DPR)||C.height!==R(H*DPR)){C.width=R(W*DPR);C.height=R(H*DPR);canvasCache=null}
  g.setTransform(DPR,0,0,DPR,0,0);g.lineJoin='round';g.lineCap='round';
- if(side)return sectionView();let span=[[4.5,4],[14.9,7.8],[6.72,5.25],[9.1,4.5],[1,1],[3.5,3.7],[3.4,3.6]][day];
+ if(side)return sectionView();let span=[[4.5,4],[14.9,7.8],[5.36,5.3],[9.1,4.5],[1,1],[3.15,3.22],[3.4,3.6]][day];
  scale=zoom*Math.min(W/span[0],H/(span[1]*(tilt>1.3?1.4:1)));
- let space=p=>a?[W*.08+(p[0]-55)*W/740,H*.15+p[1]*H*.00186]:proj(p);
+
+ let space=p=>a?[W*(.065+p[0]/700),H*(.14+p[1]/465)]:proj(p);
  if(!canvasCache){
  if(!a)renderCity();else{
  g.fillStyle='#123440';g.fillRect(0,0,W,H);
  for(let n=0;n<24;n++){let l=[];for(let x=-1;x<W+5;x+=5)l.push([x,H*.56+Math.sin(x/W*5+n*.12)*H*.19+H*(n-12)*.059]);path(l,null,'#75b1a82c',.9)}
- trips.forEach((t,i)=>{let p=space(t[5]);if(i!==a[0]){dot(p,3,'#a9cbc5');word(t[0],[p[0],p[1]-16],'#9abbba',12)}})}
+
+ const water=(points,w)=>path(points.map(space),null,'#36859780',w);
+ water([[0,213],[110,135],[223,154],[342,133],[405,95],[510,91],[625,41]],8);
+ water([[405,95],[352,150],[390,218],[455,272],[537,365]],6);
+ for(let [tag,xy] of [['长 江',[260,106]],['乌 江',[361,251]],['涪 陵',[425,76]],['武 隆',[527,352]]])word(tag,space(xy),'#99c9c6',12,600);
+ }
  canvasCache=document.createElement('canvas');canvasCache.width=C.width;canvasCache.height=C.height;canvasCache.getContext('2d').drawImage(C,0,0)
  }else g.drawImage(canvasCache,0,0,W,H);
  let rows=S(),n=rows.length-1,idx=Math.min(Math.floor(pos),n-1),now=R(pos),cursor=space(seg(linepaths[idx],pos-idx).pop());
@@ -773,7 +886,8 @@ function draw(){
  linepaths.slice(0,idx+1).forEach((l,i)=>{let p=(i===idx?seg(l,pos-idx):l).map(space);path(p,null,'#fa8539',4);path(p,null,'#ffce89',1.5)});
  let pts=[linepaths[0][0],...linepaths.map(l=>l[l.length-1])].map(space);
  pts.forEach((p,i)=>{zones.push([...p,12,12]);hits.push([...p,17,17,i]);dot(p,6.7,'#142f38');dot(p,4.5,i<=pos?'#ffb56c':'#f1ece1');dot(p,2,'#23434a')});
- let seen=[];for(let i of [now,0,...rows.map((_,j)=>j)]){let k=key(rows[i]);let tag=k==='dock'?'pier':k;if(seen.includes(tag))continue;seen.push(tag);flag(pts[i],a?(k==='origin'?hotel:k==='dest'?trips[a[0]][2]:rows[i][1]):labels[k],i,i===now)}
+
+ let seen=[];for(let i of [now,0,...rows.map((_,j)=>j)]){let k=key(rows[i]);if(seen.includes(k))continue;seen.push(k);flag(pts[i],labels[k],i,i===now)}
  dot(cursor,14,'#ff963452');dot(cursor,8,'#fff5d7');dot(cursor,5.2,'#fa6528');
 }
 function show(v){
@@ -783,7 +897,7 @@ function show(v){
  $('shortNote').textContent=s[3];
  [...$('stops').children].forEach((b,j)=>b.classList.toggle('active',i===j));
  $('focus').textContent=s[0]+' · '+s[1];$('detail').textContent=s[3];$('where').textContent=s[1];$('clock').textContent=s[0];$('counter').textContent='第'+(i+1)+'站，共'+(n+1)+'站';
- $('seek').setAttribute('aria-valuetext',s[1]+' '+s[0]);$('level').textContent=assigned[day]?'往返行程':({top:'上层 · 沧白路',low:'下层 · 嘉滨路',kx:'医院楼顶 · 悬空连桥',crown:'皇冠大扶梯上口',base:'下降约53米',ns:'海拔500余米',sx:'上新街',ku:'连接上下半城',port:'沿嘉陵江顺流而下',xs:'6号线过江',south:'长江索道',homebx:'楼与楼之间的连廊',air:'往江北机场 ↗'}[key(s)]||'沿途高低变化')}
+ $('seek').setAttribute('aria-valuetext',s[1]+' '+s[0]);$('level').textContent=assigned[day]?(day===3?'自驾 · 去程':'自驾 · 回程'):({top:'上层 · 沧白路',low:'下层 · 嘉滨路',kx:'医院楼顶 · 悬空连桥',crown:'皇冠大扶梯上口',base:'下降约53米',ns:'海拔500余米',sx:'上新街',ku:'连接上下半城',port:'沿嘉陵江顺流而下',xs:'6号线过江',south:'长江索道',homebx:'楼与楼之间的连廊',air:'往江北机场 ↗'}[key(s)]||'沿途高低变化')}
  draw()
 }
 function selectDay(d){
@@ -793,14 +907,15 @@ function selectDay(d){
  showWeather();
  $('stops').innerHTML=S().map((s,i)=>'<button class="stop" onclick="go('+i+')"><time>'+s[0]+'</time><i></i><span><b>'+s[1]+'</b><em>'+s[2]+'</em></span></button>').join('');
  $('seek').max=S().length-1;
- $('district').textContent=a?('重庆 ↔ '+trips[a[0]][0]):['渝中半岛','嘉陵江','南岸','鹅岭','','戴家巷','解放碑'][day];
- $('sceneType').textContent=a?'周边路线':'立体示意图';document.querySelector('.toolbar').style.display=a?'none':'flex';
- $('hint').textContent=a?'拖动查看往返路线':'拖动旋转，轻点站点';
+
+ $('district').textContent=['渝中半岛','嘉陵江','南岸','涪陵 → 武隆','武隆 → 重庆','观音桥','解放碑'][day];
+ $('sceneType').textContent=a?'周边路线':'立体示意图';document.querySelector('.toolbar').style.display=a?'none':'flex';$('side').style.display=d===5?'none':'';
+ $('hint').textContent=a?'拖动下方滑块，轻点站点':'拖动旋转，轻点站点';
  $('scale').textContent=a?'路线示意':'高差示意';
  let pts=S().map((s,i)=>[500*i/(S().length-1),a?19:32-P[key(s)][2]*(day===2?16:28)]);
  $('profile').innerHTML='<polygon fill="#7dd5b627" points="0,36 '+pts.join(' ')+' 500,36"/><polyline fill="none" stroke="#90c8b9" stroke-width="1.6" points="'+pts.join(' ')+'"/>'+pts.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="#ffc384"/>').join('');
- if(a){[trip,mode]=a;townList(trips[trip][0])}
- linepaths=makePaths();region();resetMap();show(0);
+
+ linepaths=makePaths();resetMap();show(0);
  
 }
 function pause(){run=false;cancelAnimationFrame(raf);$('play').textContent='▶';$('play').setAttribute('aria-label','播放行程')}
@@ -819,45 +934,50 @@ C.onpointerup=e=>{if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<6){le
 C.onpointercancel=()=>drag=null;
 C.addEventListener('wheel',e=>{if(assigned[day]||!e.ctrlKey)return;e.preventDefault();changeZoom(e.deltaY>0?.9:1.1)},{passive:false});
 new ResizeObserver(()=>{canvasCache=null;draw()}).observe(C);
-const links=[['魁星楼与重医附二院门诊楼','https://h5.cqliving.com/info/detail/66266092.html?cid=66266092&cqxhlwdc=3f'],["上新街的马鞍山老宅","https://epaper.cqcb.com/html/202304/19/content_411314.html"],["马鞍山、下浩里与南山交通","https://www.cqna.gov.cn/zjna/myna/xzdky/202606/t20260603_15723745.html"],["酒店地址", "https://wap.ctrip.com/html5/hotel/hoteldetail/81065369.html"], ["铁路12306", "https://www.12306.cn/"], ["洪崖洞出入口", "https://cbgc.scol.com.cn/news/7487628"], ["魁星楼步行路线", "https://k.sina.cn/article_7879922979_1d5ae152301901r63q.html"], ["洪崖洞扶梯工程", "https://cqrb.cn/jingji/chanyedongxiang/2026-03-24/2613304_pc.html"], ["皇冠大扶梯", "https://cq.bendibao.com/tour/2023829/134668.shtm"], ["洪崖洞夜游船票", "https://www.liangjiangyou.com/order/47.html"], ["两江小渡", "https://www.thepaper.cn/newsDetail_forward_34600706"], ["三峡博物馆开放时间", "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202607/t20260722_15842998.html"], ["博物馆入馆方式", "https://www.cq.gov.cn/ywdt/jrcq/202510/t20251002_15061201.html"], ["红岩博物馆公告", "https://www.hongyanmuseum.cn/web/column/col5002267.html"], ["长江索道运营信息", "https://www.cqsuodao.com/yunyingtongzhi/20251.html"], ["渝信川菜", "https://www.yuxin1997.com/"], ["陈建平麻花", "https://gs.ctrip.com/html5/you/foods/fooddetail/2015194/344268.html"], ["武隆高铁接驳", "https://www.cq.gov.cn/ywdt/jrcq/202510/t20251005_15061339_wap.html"], ["重庆东站线路", "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jt/jtzx/202506/t20250626_14750169.html"], ["天生三桥出口", "https://www.wlkst.com/wlxw/20261008/27995.html"], ["大足南站", "https://www.dazu.gov.cn/qzfbm/qwhlyw/lvfw/xing/202411/t20241112_13789190.html"], ["涪陵旅游直通车", "https://www.cqnews.net/web/content_1509640648620654592.html"], ["钓鱼城交通", "https://www.hcdyc.cn/dyc/jqfwn/jtzn/jqjtzn/index.html"], ["北碚地铁", "https://zfcxjw.cq.gov.cn/zjzj/tszj/gdjt/202211/t20221128_11340139.html"], ["南山一棵树", "https://www.cqna.gov.cn/zjna/ns/hlns/nsjd/202601/t20260129_15363050.html"], ["南岸日落时间", "https://www.ks121.com/chongqing/nanan/7day.html"], ["红岩村站", "https://wap.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jt/jtzx/202511/t20251111_15154531.html"], ["红岩村站扶梯", "https://www.gzstv.com/a/f2eb16e802de4c129f28122442460cf3"], ["千厮门大桥人行道", "https://cqrb.cn/contry/dy44/2024-07-22/1975089_pc.html"], ["凯旋路电梯", "https://www.cqsuodao.com/kaixuanludianti.html"], ["武隆自驾路线", "https://cqwl.gov.cn/bmjz_sites/bm/wlw/zwxx_98939/jqjd/jdjd_1/202007/t20200702_7634529.html"], ["白涛自驾路线", "https://politics.people.com.cn/n/2015/0626/c1001-27209866.html"], ["北碚自驾路线", "https://www.gtylx.com/news/n/64865"], ["李子坝单轨", "https://www.china-emu.cn/UrbanRails/Line/500020/"]];
+const links=[["联合国际大厦还车点","https://www.modiauto.com.cn/yhzc/66841.html"],["龙门浩老街与下浩里","https://www.cqna.gov.cn/zwxx_254/bmjz/202408/t20240809_13487765.html"],["黄桷垭老街","https://www.cqna.gov.cn/zjna/ns/hlns/nsjd/202601/t20260129_15362701.html"],["老君洞道观","https://www.cqna.gov.cn/zjna/ns/whns/202601/t20260129_15363748.html"],["武陵山大裂谷","https://www.cq.gov.cn/zjcq/cycq/zmjd/zqaaaaajjq/202606/t20260604_15729049.html"],["仙女山·大集庄园设计师民宿","https://hotels.ctrip.com/hotels/132003231.html"],["仙女山国家森林公园","https://www.cq.gov.cn/zjcq/lszq/stpz/gjslgy/202606/t20260604_15727062.html"],["北仓文创街区","https://www.cqrd.gov.cn/web/article/1405866751957602304/web/content_1405866751957602304.html"],['魁星楼与重医附二院门诊楼','https://h5.cqliving.com/info/detail/66266092.html?cid=66266092&cqxhlwdc=3f'],["上新街的马鞍山老宅","https://epaper.cqcb.com/html/202304/19/content_411314.html"],["马鞍山、下浩里与南山交通","https://www.cqna.gov.cn/zjna/myna/xzdky/202606/t20260603_15723745.html"],["长滨路 · 嘉玺江景酒店", "https://wap.ctrip.com/html5/hotel/hoteldetail/81065369.html"], ["铁路12306", "https://www.12306.cn/"], ["洪崖洞出入口", "https://cbgc.scol.com.cn/news/7487628"], ["魁星楼步行路线", "https://k.sina.cn/article_7879922979_1d5ae152301901r63q.html"], ["洪崖洞扶梯工程", "https://cqrb.cn/jingji/chanyedongxiang/2026-03-24/2613304_pc.html"], ["皇冠大扶梯", "https://cq.bendibao.com/tour/2023829/134668.shtm"], ["洪崖洞夜游船票", "https://www.liangjiangyou.com/order/47.html"], ["两江小渡", "https://www.thepaper.cn/newsDetail_forward_34600706"], ["三峡博物馆开放时间", "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202607/t20260722_15842998.html"], ["博物馆入馆方式", "https://www.cq.gov.cn/ywdt/jrcq/202510/t20251002_15061201.html"], ["红岩博物馆公告", "https://www.hongyanmuseum.cn/web/column/col5002267.html"], ["长江索道运营信息", "https://www.cqsuodao.com/yunyingtongzhi/20251.html"], ["渝信川菜", "https://www.yuxin1997.com/"], ["陈建平麻花", "https://gs.ctrip.com/html5/you/foods/fooddetail/2015194/344268.html"], ["武隆高铁接驳", "https://www.cq.gov.cn/ywdt/jrcq/202510/t20251005_15061339_wap.html"], ["重庆东站线路", "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jt/jtzx/202506/t20250626_14750169.html"], ["天生三桥出口", "https://www.wlkst.com/wlxw/20261008/27995.html"], ["大足南站", "https://www.dazu.gov.cn/qzfbm/qwhlyw/lvfw/xing/202411/t20241112_13789190.html"], ["涪陵旅游直通车", "https://www.cqnews.net/web/content_1509640648620654592.html"], ["钓鱼城交通", "https://www.hcdyc.cn/dyc/jqfwn/jtzn/jqjtzn/index.html"], ["北碚地铁", "https://zfcxjw.cq.gov.cn/zjzj/tszj/gdjt/202211/t20221128_11340139.html"], ["南山一棵树", "https://www.cqna.gov.cn/zjna/ns/hlns/nsjd/202601/t20260129_15363050.html"], ["南岸日落时间", "https://www.ks121.com/chongqing/nanan/7day.html"], ["红岩村站", "https://wap.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jt/jtzx/202511/t20251111_15154531.html"], ["红岩村站扶梯", "https://www.gzstv.com/a/f2eb16e802de4c129f28122442460cf3"], ["千厮门大桥人行道", "https://cqrb.cn/contry/dy44/2024-07-22/1975089_pc.html"], ["凯旋路电梯", "https://www.cqsuodao.com/kaixuanludianti.html"], ["武隆自驾路线", "https://cqwl.gov.cn/bmjz_sites/bm/wlw/zwxx_98939/jqjd/jdjd_1/202007/t20200702_7634529.html"], ["白涛自驾路线", "https://politics.people.com.cn/n/2015/0626/c1001-27209866.html"], ["北碚自驾路线", "https://www.gtylx.com/news/n/64865"], ["李子坝单轨", "https://www.china-emu.cn/UrbanRails/Line/500020/"]];
 $('info').onclick=()=>{$('resources').showModal()};
 function link(n,u){return '<a target="_blank" rel="noopener noreferrer" href="'+u.replace(/"/g,'%22')+'">'+n+' ↗</a>'}
 $('sources').innerHTML=links.map(([n,u])=>link(n,u)).join('');
 function domain(u){return Object.entries({'yuxin1997':'渝信官网','tripadvisor':'猫途鹰','whlyw.cq':'重庆市文旅委','kaojiang.net':'烤匠门店查询','dianping':'大众点评','ctrip':'携程','trip.com':'携程国际版','sohu':'搜狐','sina':'新浪','amap':'高德地图','cqnews':'华龙网','mofcom':'商务部','cityhui':'城市惠','cri.cn':'国际在线','dfz.cq':'重庆市地方志办公室','jda.cq':'重庆市档案馆','dazu':'大足区政府','hcdyc':'钓鱼城景区','cqliving':'重庆广电','bendibao':'重庆本地宝'}).find(([d])=>u.includes(d))?.[1]||'查看来源'}
 $('foodrefs').innerHTML=foods.map((p,i)=>'<div><b>'+p[1]+'</b><br>'+urls[i].map((u,j)=>link(domain(u)+(j&&domain(u)===domain(urls[i][0])?'（补充）':''),u)).join('')+'</div>').join('');
-$('foodrefs').innerHTML='<p>12月27日至28日复核 · 评分为携程或其国际版的五分制分店评分，吴抄手采用猫途鹰。营业时段未经电话确认。</p>'+$('foodrefs').innerHTML+'<h3>其他门店资料</h3>'+removed.map(([name,score,note,url])=>'<div><b>'+name+'</b>　'+score+'<br>'+note+' '+link('查看依据',url)+'</div>').join('');
+$('foodrefs').innerHTML='<p>人均与评分来自平台，未记录的金额以横线表示。评分为携程或其国际版的五分制分店评分，吴抄手采用猫途鹰。营业时段未经电话确认。</p>'+$('foodrefs').innerHTML+'<h3>其他门店资料</h3>'+removed.map(([name,score,note,url])=>'<div><b>'+name+'</b>　'+score+'<br>'+note+' '+link('查看依据',url)+'</div>').join('');
 const cityN=foods.filter(p=>p.length===9).length;
 let selected=0,fzone='市区全部',town='涪陵',fpoints=[],fc=$('eats'),fg=fc.getContext('2d'),camera={},fa=null;
-function money(i){let v=foods[i][5];return (v.includes('–')&&i!==4?'预估 ':'')+v+'元'}
+function money(i){let v=foods[i][5];if(!v)return "—";return (v.includes('–')&&!foods[i][1].startsWith('渝信')?'预估 ':'')+v+'元'}
 function facts(i){
  let [kind,score,hours,phone]=restaurants[i][10];
+
+ if(kind.includes('吃过')&&!score)return '<p class="review"><strong>'+kind+'</strong></p>';
  return '<p class="review"><strong>'+kind+'</strong>　'+score+'</p><p>'+(hours||'营业时间待确认')+(phone?'　<a onclick="event.stopPropagation()" href="tel:'+phone.replaceAll('-','')+'">'+phone+'</a>':'')+'</p>'
 }
 function foodRow(p,i,city){
  return '<tr '+(city?'id="row'+i+'" class="'+(i===selected?'chosen':'')+'" onclick="pickFood('+i+',true)"':'')+'><td>'+(city?'<button aria-label="在图上查看'+p[1]+'"><i>'+(i+1)+'</i>'+p[1]+'</button>':'<b>'+p[1]+'</b>')+'<p>'+p[2]+'</p>'+facts(i)+'</td><td>'+p[3]+'</td><td>'+p[4]+'</td><td>'+money(i)+'</td><td>'+p[6]+'</td></tr>'
 }
 function cityList(){
- $('filters').innerHTML=['市区全部','解放碑','较场口','磁器口','南岸'].map(z=>'<button class="'+(z===fzone?'on':'')+'" onclick="filterFood(this.textContent)">'+z+'</button>').join('');
- $('shops').innerHTML=foods.map((p,i)=>i<cityN&&(fzone==='市区全部'||p[0]===fzone)?foodRow(p,i,true):'').join('');
+
+ $('filters').innerHTML=['吃过的','市区全部','解放碑','较场口','磁器口','沙坪坝','南岸','观音桥'].map(z=>'<button class="'+(z===fzone?'on':'')+'" onclick="filterFood(this.textContent)">'+z+'</button>').join('');
+ $('shops').innerHTML=foods.map((p,i)=>i<cityN&&(matchFood(i))?foodRow(p,i,true):'').join('');
 }
 function townList(z){
  town=z;$('towns').innerHTML=['涪陵','武隆','北碚','合川','大足'].map(x=>'<button class="'+(x===z?'on':'')+'" onclick="townList(this.textContent)">'+x+'</button>').join('');
  $('extras').innerHTML=foods.map((p,i)=>p[0]===z?foodRow(p,i,false):'').join('')
 }
-function filterFood(z){fzone=z;pickFood(z==='市区全部'?0:foods.findIndex(p=>p[0]===z),true)}
+
+function matchFood(i){return fzone==='市区全部'||(fzone==='吃过的'?i<11:foods[i][0]===fzone)}
+function filterFood(z){fzone=z;pickFood(z==='市区全部'||z==='吃过的'?0:foods.findIndex(p=>p[0]===z),true)}
 function pickFood(i,scroll){
  selected=i;let p=foods[i];
- if(fzone!=='市区全部'&&fzone!==p[0])fzone='市区全部';
+ if(!matchFood(i))fzone='市区全部';
  cityList();
  $('selection').innerHTML='<b>'+(i+1)+'　'+p[1].split('（')[0]+'</b><button onclick="$(\'row'+i+'\').scrollIntoView({block:\'center\'})">回到表格</button>';
- $('pick').innerHTML='<div class="between"><span class="kicker">'+p[0]+' · 人均'+money(i)+'</span><span class="tag">'+p[7]+'</span></div><h2>'+p[1]+'</h2><p>'+p[2]+'</p>'+facts(i)+'<div><b>'+p[3]+'</b><p>'+p[4]+'</p></div><div class="note">'+p[6]+'</div>';
+ $('pick').innerHTML='<div class="between"><span class="kicker">'+p[0]+(p[5]?' · 人均'+money(i):'')+'</span><span class="tag">'+p[7]+'</span></div><h2>'+p[1]+'</h2><p>'+p[2]+'</p>'+facts(i)+'<div><b>'+p[3]+'</b><p>'+p[4]+'</p></div><div class="note">'+p[6]+'</div>';
  frameFood(false);
  if(scroll)$('foodbox').scrollIntoView({block:'start'})
 }
 function frameFood(all){
- let region=foods[selected][0],m=all?[-4.17,.25,15,8.6]:region==='观音桥'?[-3.75,2.78,5.9,4.8]:region==='磁器口'?[-10.32,3.05,2.7,2.9]:region==='南岸'?[.22,-1.57,5.55,4.1]:[-.2,-.04,3.5,2.95];
+ let region=foods[selected][0],m=all?[-4.17,1.35,15.4,9.6]:region==='观音桥'?[-3.75,4.1,4.2,3.8]:region==='沙坪坝'?[-10.82,1.65,3,3]:region==='磁器口'?[-10.32,3.05,2.7,2.9]:region==='南岸'?[.22,-1.57,5.55,4.1]:[-.2,-.04,3.5,2.95];
  camera={x:m[0],y:m[1],sw:m[2],sh:m[3],r:all?.17:.09,t:.84,z:1,dx:0,dy:0};
- $('foodzone').textContent=all?'市区全景':region==='磁器口'?'磁器口正街':region==='观音桥'?'江北 · 观音桥':region==='南岸'?'南岸':'渝中半岛';
+ $('foodzone').textContent=all?'市区全景':region==='沙坪坝'?'马房湾':region==='磁器口'?'磁器口正街':region==='观音桥'?'江北 · 观音桥':region==='南岸'?'南岸':'渝中半岛';
  paintFood()
 }
 function paintFood(){
@@ -875,7 +995,7 @@ function paintFood(){
  }
  const order=[selected,...Array.from({length:cityN},(_,i)=>i).filter(i=>i!==selected)];
  for(let i of order){
- let row=foods[i];if(fzone!=='市区全部'&&row[0]!==fzone)continue;
+ let row=foods[i];if(!matchFood(i))continue;
  let [x,y]=proj(row[8]);if(x<0||x>W||y<30||y>H-3)continue;
  let pt=null;
  for(let r=0;r<=136&&!pt;r+=8)for(let j=0;j<24;j++){
@@ -897,7 +1017,38 @@ $('fre').onclick=()=>frameFood(false);$('whole').onclick=()=>{fzone='市区全�
 fc.onpointerdown=e=>{fa=[e.clientX,e.clientY,camera.r,camera.t,camera.dx,camera.dy];fc.setPointerCapture(e.pointerId)};
 fc.onpointermove=e=>{if(!fa)return;let x=e.clientX-fa[0],y=e.clientY-fa[1];if(camera.z>1||e.shiftKey){camera.dx=fa[4]+x;camera.dy=fa[5]+y}else{camera.r=fa[2]+x*.008;camera.t=clamp(fa[3]+y*.006,.24,1.48)}paintFood()};
 fc.onpointerup=e=>{if(fa&&Math.hypot(e.clientX-fa[0],e.clientY-fa[1])<7){let q=fc.getBoundingClientRect(),p=fpoints.find(([x,y,i])=>i>=0&&Math.hypot(e.clientX-q.left-x,e.clientY-q.top-y)<18);if(p)pickFood(p[2],false)}fa=null};fc.onpointercancel=()=>fa=null;
+
+fzone='吃过的';region();
 pickFood(0,false);townList('涪陵');new ResizeObserver(paintFood).observe(fc);
-selectDay(orderDays[dates.indexOf(inChina(Date.now()))]??6);
-watchWeather();
+
+// 正式配图按日期分组。每项填入 [图片数据地址, 中文图注]，首张用作题图。
+const photos={25:[],26:[],27:[],28:[],29:[],30:[],31:[]};
+const chapters=[...document.querySelectorAll('.entry')], trials={};
+function renderPhotos(d){
+ const article=chapters[d-25], art=article.querySelector('.art'), list=trials[d]||photos[d];
+ article.querySelector('.album')?.remove();
+ art.style.display=list.length?'none':'';
+ if(!list.length)return;
+ const album=document.createElement('div');album.className='album count'+list.length;
+ list.forEach(([src,caption],i)=>{
+ const b=document.createElement('button'),im=new Image();im.alt=caption||'12月'+d+'日，第'+(i+1)+'张';im.src=src;
+ im.onerror=()=>{b.remove();if(!album.children.length){album.remove();art.style.display=''}$('photoStatus').textContent='图片打开失败，请改用 JPG 或 PNG。'};
+ b.append(im);b.onclick=()=>{$('large').src=src;$('large').alt=im.alt;$('legend').textContent=caption||'12 月 '+d+' 日';$('light').showModal()};album.append(b)
+ });
+ article.prepend(album)
+}
+for(let i=0;i<chapters.length;i++){
+ let d=i+25;chapters[i].id='day-'+d;
+ $('photoDay').add(new Option('12月'+d+'日 · '+plan[orderDays[i]][0],d));renderPhotos(d)
+}
+$('info').onclick=()=>{$('photoDay').value=dateNo(day);$('resources').showModal()};
+function resetPreview(d){(trials[d]||[]).forEach(([url])=>URL.revokeObjectURL(url));delete trials[d];$('photoStatus').textContent=''}
+$('trial').onchange=e=>{
+ let d=+$('photoDay').value,files=[...e.target.files].filter(f=>f.type.startsWith('image/')).slice(0,3);
+ if(!files.length)return;resetPreview(d);
+ trials[d]=files.map(f=>[URL.createObjectURL(f),'']);e.target.value='';renderPhotos(d);$('resources').close();chapters[d-25].scrollIntoView({block:'start'})
+};
+$('clearPreview').onclick=()=>{let d=+$('photoDay').value;resetPreview(d);renderPhotos(d);$('resources').close();chapters[d-25].scrollIntoView({block:'start'})};
+$('light').onclick=e=>{if(e.target===$('light'))$('light').close()};
+selectDay(6);
 </script></body></html>
