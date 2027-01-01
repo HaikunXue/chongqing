@@ -139,6 +139,14 @@ body:has(#light[open]){overflow:hidden}
 #opening h1 span{color:#ad442a;letter-spacing:.04em}
 #opening #readAlbum{color:#125f55;border:1px solid #c0cebf;border-radius:26px;padding:8px 17px;margin:0;display:flex;align-items:center;gap:9px;font-size:14px}
 #opening #readAlbum:before{content:"";height:13px;width:18px;border:1.5px solid currentColor;border-radius:3px;box-shadow:-3px 3px 0 -1px #f7f5ef,-3px 3px 0 0 currentColor}
+#opening .switches{display:flex;align-items:center;gap:12px}
+#opening #editionLink{display:block;color:#fffaf1;background:#11574e;padding:9px 18px;margin:0;border-radius:26px;text-decoration:none;border:0;font-size:14px;white-space:nowrap}
+#opening #editionLink:hover{background:#98391f}
+#tour #dayStory{color:#a53d21}
+@media(max-width:680px){
+#opening .switches{width:100%;justify-content:space-between;margin:4px 0 2px;gap:6px}
+#opening #editionLink{padding:7px 14px;font-size:13px}
+}
 #opening #readAlbum:hover{background:#e5ede5}
 header{padding:15px 0}
 #days{scroll-margin-top:8px}
@@ -228,7 +236,7 @@ header{padding:8px 0}
 </style></head>
 <body><main>
 <header><div class="brand"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#b44326"/><path d="M5 23L15 10L22 20L27 14L35 23M6 27Q13 24 20 27T34 27M6 31Q13 28 20 31T34 31" stroke="#fff6e1" stroke-width="2"/></svg>山城漫游</div><div class="row"><a href="#days">地图</a><a href="#journal">手记</a><a href="#excursions">自驾</a><a href="#food">吃什么</a><button id="info">资料</button></div></header>
-<section id="opening"><div><h1>重庆<span>漫游地图</span></h1><div class="when">2026 年 12 月 25 — 31 日　·　七天六夜</div></div><button id="readAlbum">相册 · 60 张</button></section>
+<section id="opening"><div><h1>重庆<span>漫游地图</span></h1><div class="when">2026 年 12 月 25 — 31 日　·　七天六夜</div></div><div class="switches"><a href="magazine.html" id="editionLink">杂志版游记 ↗</a><button id="readAlbum">相册 · 60 张</button></div></section>
 <nav id="days" aria-label="选择行程"></nav>
 <noscript>请用支持脚本的浏览器打开文件，查看每日行程和地图。</noscript><div class="layout" id="tour"><div class="stage">
 <div class="scene"><canvas id="map" aria-label="每日路线立体示意图"></canvas><div class="maphead"><small id="sceneType"></small><b id="district"></b></div>
@@ -240,7 +248,7 @@ header{padding:8px 0}
 <div id="moment"><button id="shotOpen" aria-label="放大照片"><img id="shotImage" alt=""></button><span id="shotTag"></span><span id="shotCaption"></span>
 <div id="shotArrows"><button id="earlier" aria-label="上一张沿途照片">‹</button><button id="later" aria-label="下一张沿途照片">›</button></div></div>
 <div class="note"><strong id="focus"></strong><p id="detail"></p><p id="tip"></p></div>
-<div class="routehead"><div id="daydate" class="kicker"></div><a id="dayStory" href="#journal">读当天手记 ↘</a></div>
+<div class="routehead"><div id="daydate" class="kicker"></div><a id="dayStory" href="magazine.html#day-25">读这一章 ↗</a></div>
 <h2 id="title"></h2><p id="summary"></p><div class="stops" id="stops"></div></article></div>
 <section class="section" id="journal"><h2>沿途手记</h2><div class="jump"><a href="#day-25">抵达夜</a><a href="#day-26">下半城</a><a href="#day-27">嘉陵江</a><a href="#day-28">南岸</a><a href="#day-29">涪陵</a><a href="#day-30">仙女山</a><a href="#day-31">观音桥</a></div></section><div class="pages"><article class="entry">
 <div class="body"><div class="kicker">12月25日 · 抵达夜</div><h3>解放碑的灯，公园里的黑</h3><p>楼下那碗小面实在不怎么样。吃了毛豆腐、冰豆花，逛过解放碑，又走到了人民公园。刚才还灯火通明，这儿却又黑又静，走着走着，居然有点怕。</p>
@@ -2417,7 +2425,7 @@ let displayFrame;
 function dayPhotos(){return rolls[dateNo(day)]}
 function mapRoll(){
  const group=dayPhotos();
- $('dayStory').href='#day-'+dateNo(day);
+ $('dayStory').href='magazine.html#day-'+dateNo(day);
  $('film').replaceChildren(...group.map((f,j)=>{
   const b=shotButton(f,'miniShot');b.dataset.loc=f.s;
   b.setAttribute('aria-label','第'+(j+1)+'张，'+S()[f.s][1]+'。'+f.c);

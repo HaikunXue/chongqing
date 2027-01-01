@@ -30,3 +30,5 @@ for(let i=1;i<=60;i++){
  if(bytes.toString('ascii',8,12)!=='WEBP') throw Error(name);
  fs.writeFileSync('public/photos/'+name,bytes);
 }
+
+fs.copyFileSync('magazine.html', 'public/magazine.html');

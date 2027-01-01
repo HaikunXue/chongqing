@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#faf7ef">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>山城漫游手记｜重庆，七天六夜</title>
+<style>
+:root{--ink:#142f30;--warm:#faf7ef;--accent:#a83920;--line:#d4d4c6;--serif:"Songti SC","STSong","Noto Serif CJK SC","Noto Serif SC","Source Han Serif SC","SimSun",serif;--sans:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;--cap:1080px;--inset:clamp(20px,4.6vw,57px);--stick:57px}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--stick);background:#edece4;color:var(--ink);-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.7 var(--sans);background:var(--warm);max-width:var(--cap);margin-inline:auto}
+h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover,button:hover{color:var(--accent)}
+button{cursor:pointer;background:none;border:0;color:inherit;font:inherit;padding:0}
+a:focus-visible,button:focus-visible{outline:3px solid #df863a;outline-offset:3px}
+.mast{display:flex;justify-content:space-between;align-items:center;padding:28px var(--inset) 23px;gap:15px}
+h1,.lead,h2,h3,.sectionTitle{font-family:var(--serif);font-weight:700}
+h1{line-height:1.2;font-size:clamp(29px,4.6vw,48px);letter-spacing:.06em}
+.edition{color:var(--accent);font:italic 22px Georgia,serif;letter-spacing:.01em;white-space:nowrap}
+.mastInfo{text-align:right;font-size:15px;letter-spacing:.1em;line-height:1.9}
+.mastInfo strong{display:block;font-size:16px}
+.bar{position:sticky;top:0;height:var(--stick);display:flex;background:#faf7effa;align-items:center;justify-content:space-between;gap:12px;border-block:1px solid var(--line);padding:0 var(--inset);z-index:10}
+.bar:after{content:"";background:var(--accent);height:2px;width:var(--progress,0%);position:absolute;bottom:-1px;left:0}
+.bar nav{display:flex;gap:clamp(13px,2.85vw,32px);min-width:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap;align-self:stretch}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a,.map{display:flex;align-items:center;font-size:15px;font-weight:600;flex-shrink:0}
+.bar nav a[aria-current]{color:var(--accent)}
+.map{gap:8px;white-space:nowrap}
+.map svg{width:21px;height:21px}
+.issue{margin:0 auto;max-width:100%}
+.folio,.end{display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:600;letter-spacing:.06em}
+.folio{padding:23px var(--inset) 18px}
+.folio span,.end span{display:inline-flex;align-items:center;gap:16px}
+.folio i{font:italic 28px Georgia,serif;color:var(--accent)}
+.folio time{font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.hero{position:relative;isolation:isolate;display:flex;align-items:end;background:#173338;aspect-ratio:2.22}
+.hero .photo{position:absolute;inset:0;width:100%;height:100%}
+.photo{display:block;overflow:hidden;position:relative;background:#d7d9cb;cursor:zoom-in}
+.photo img{width:100%;height:100%;inset:0;position:absolute;display:block;object-fit:cover;object-position:var(--center,50% 50%);transition:transform .55s ease}
+@media(hover:hover){.photo:hover img{transform:scale(1.025)}}
+.hero h2{isolation:isolate;color:#fffaf1;font-size:clamp(33px,5.3vw,57px);line-height:1.3;letter-spacing:.02em;padding:20px var(--inset) 22px;width:100%;background:rgba(3,28,38,.65);pointer-events:none;text-wrap:balance}
+.flow{padding:0 var(--inset)}
+.sectionTitle{display:flex;gap:18px;align-items:center;font:700 clamp(18px,2.05vw,23px)/1.3 var(--sans);color:var(--accent);letter-spacing:.055em;margin:38px 0 18px}
+.sectionTitle:after{content:"";height:1px;flex:1;background:#bbc2b5}
+.lead{font-size:clamp(21px,2.65vw,30px);letter-spacing:.025em;line-height:1.68;margin:0 0 30px;text-wrap:pretty}
+.pair{display:grid;gap:10px;grid-template-columns:var(--ratio,1.72fr 1fr);aspect-ratio:2.28}
+.pair .photo{width:100%;height:100%}
+figcaption{margin-top:11px;line-height:1.7;color:#4f6661;font-size:15px;letter-spacing:.015em}
+.report{display:grid;gap:clamp(26px,4vw,55px);grid-template-columns:minmax(0,1fr) minmax(0,2.05fr);align-items:start;margin-top:35px}
+.report.reverse{grid-template-columns:minmax(0,2.05fr) minmax(0,1fr)}
+.report.reverse .details{order:1}
+.details{display:grid;gap:10px}
+.details .photo{aspect-ratio:1.5;width:100%}
+.details .photo:only-child{aspect-ratio:.92}
+.report h3{font-size:clamp(23px,2.8vw,31px);line-height:1.45;letter-spacing:.025em;margin:0 0 14px}
+.report p,.afterword{font-size:clamp(17px,1.82vw,20px);line-height:1.9;letter-spacing:.016em;text-align:justify;text-wrap:pretty}
+.report p+p{margin-top:17px}
+.afterword{margin-top:26px}
+.end{padding:20px 0 42px;border-top:1px solid var(--line);margin-top:34px;font-size:15px;letter-spacing:.015em}
+.end button{color:var(--accent);font-weight:650}
+.end a{font-weight:650}
+.issue+.issue{border-top:1px solid #aab7ae}
+.last{padding:30px var(--inset);display:flex;flex-wrap:wrap;justify-content:space-between;background:var(--ink);color:var(--warm);gap:14px}
+.last a:hover,dialog a:hover,dialog button:hover{color:#ffd29d}
+.last b{font:700 20px var(--serif)}
+dialog{width:min(1100px,98vw);max-width:100%;max-height:96vh;max-height:96dvh;padding:0;border:0;background:#0e2329;color:#fffbf2;overscroll-behavior:contain}
+dialog::backdrop{background:#05161aef}
+body:has(dialog[open]){overflow:hidden}
+.viewerBar,.viewerFoot{display:flex;align-items:center;justify-content:space-between;padding:9px 17px;gap:12px}
+.viewerBar a{margin-left:auto;color:#ffcea2;font-weight:600}
+.viewerBar span{font-variant-numeric:tabular-nums}
+#full{width:100%;height:70vh;height:70dvh;display:block;object-fit:contain;background:#07161b;touch-action:pan-y pinch-zoom}
+dialog button{flex:none;color:white;background:#ffffff14;border-radius:50%;width:42px;height:42px;line-height:1;font-size:25px}
+.viewerFoot p{margin:0 auto;text-align:center;line-height:1.6}
+.viewerFoot{padding-block:16px}
+@media(max-width:760px){
+:root{--stick:51px}
+.bar{padding-inline:16px;gap:10px}
+.bar nav{gap:18px}
+.bar a,.bar nav a{font-size:14px}
+.map{border-left:1px solid var(--line);padding-left:12px;gap:4px}
+.mastInfo{font-size:13px;letter-spacing:0}
+.mastInfo strong{font-size:14px}
+.edition{display:block;margin-top:5px;font-size:16px}
+.mast{padding:20px var(--inset) 16px}
+.folio{padding-block:16px 12px;font-size:14px}
+.folio i{font-size:25px}
+.folio span{gap:10px}
+.hero{aspect-ratio:1.64}
+.hero h2{font-size:clamp(26px,5.5vw,39px);padding-block:14px}
+.sectionTitle{margin:25px 0 12px}
+.lead{margin-bottom:22px;font-size:20px;line-height:1.68}
+.report,.report.reverse{gap:19px;grid-template-columns:1fr;margin-top:24px}
+.details,.report.reverse .details{grid-template-columns:1fr 1fr;order:0;gap:6px}
+.report .details .photo{aspect-ratio:1.1}
+.details .photo:only-child{grid-column:1/-1;aspect-ratio:1.85}
+.report h3{margin-bottom:9px}
+.report p,.afterword{font-size:17px;line-height:1.83}
+.pair{aspect-ratio:1.6;gap:6px;grid-template-columns:var(--phone,1.38fr 1fr)}
+figcaption{font-size:14px;margin-top:8px}
+.end{font-size:14px;padding:15px 0 25px;margin-top:24px}
+#full{height:59vh;height:59dvh}
+.viewerBar,.viewerFoot{padding:10px;gap:7px;font-size:14px}
+.viewerBar a{font-size:14px}
+}
+@media(max-width:440px){
+.hero{aspect-ratio:1.35}
+.hero h2{font-size:clamp(24px,6.2vw,27px);letter-spacing:0;padding-inline:18px}
+#day-27 h2{font-size:6.05vw}
+.mast h1{font-size:26px}
+.map svg{display:none}
+.folio{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{
+@page{size:A4;margin:12mm}
+.bar,.mast,.end,.last,dialog{display:none!important}
+body,html{background:#fff;max-width:none}
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.issue+.issue{break-before:page;border:0}
+.folio{padding:0 0 8px;font-size:11pt}
+.hero{aspect-ratio:3.5}.hero h2{font-size:23pt;padding:6px 14px}
+.flow{padding:0}.sectionTitle{font-size:13pt;margin:12px 0 6px}
+.lead{font-size:14pt;margin-bottom:10px;line-height:1.5}
+.pair{aspect-ratio:3.7}figcaption{font-size:10pt;margin-top:4px}
+.report,.report.reverse{grid-template-columns:1fr 2.6fr;gap:18px;margin-top:14px}
+.report.reverse .details{order:0}
+.report h3{font-size:15pt;margin-bottom:4px}
+.report p,.afterword{font-size:11pt;line-height:1.56}
+.details .photo,.details .photo:only-child{aspect-ratio:2.2}
+.report p+p,.afterword{margin-top:5px}
+}
+</style>
+</head>
+<body id="top">
+<header class="mast"><h1>山城漫游手记 <span class="edition">2026.12</span></h1>
+<div class="mastInfo"><strong>重庆 · 七天六夜</strong>12 月 25 日 — 31 日</div></header>
+<div class="bar">
+<nav aria-label="按地点翻阅"><a href="#day-25">抵达夜</a><a href="#day-26">下半城</a><a href="#day-27">嘉陵江</a><a href="#day-28">南岸</a><a href="#day-29">涪陵</a><a href="#day-30">仙女山</a><a href="#day-31">观音桥</a></nav>
+<a href="./" class="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3zM8 2v17m8-14v17"/></svg>互动地图 ↗</a></div>
+<main>
+<article class="issue" id="day-25" aria-labelledby="heading-25">
+<div class="folio"><span><i>01</i>抵达夜</span><time datetime="2026-12-25">12 月 25 日　周五</time></div>
+<div class="hero" style="--center:50% 50%"><button class="photo" data-num="2" type="button" aria-label="放大照片，巷口小店的灯，把门前一小块路也照亮了。"><img fetchpriority="high" decoding="async" src="photos/02.webp" alt="巷口小店的灯，把门前一小块路也照亮了。"></button><h2 id="heading-25">从霓虹里拐进黑巷</h2></div>
+<div class="flow">
+<div class="sectionTitle">解放碑与人民公园</div>
+<p class="lead">第一晚，重庆给我们留了两种截然不同的印象。解放碑的灯亮得晃眼，人民公园却静得让人有点发毛。</p>
+<figure><div class="pair" style="--ratio:1fr 1fr;--phone:1fr 1fr"><button class="photo" data-num="3" type="button" aria-label="放大照片，解放碑商圈，抬头全是霓虹。"><img loading="lazy" decoding="async" src="photos/03.webp" alt="解放碑商圈，抬头全是霓虹。"></button><button class="photo" data-num="5" type="button" aria-label="放大照片，树叶的缝隙里，还能望见对岸的灯。"><img loading="lazy" decoding="async" src="photos/05.webp" alt="树叶的缝隙里，还能望见对岸的灯。"></button></div>
+<figcaption>夜里的渝中半岛　/　沿街的招牌一直亮到楼顶，转个弯，对岸的灯从树叶间透出来。</figcaption></figure>
+<div class="report">
+<div class="details"><button class="photo" data-num="1" type="button" aria-label="放大照片，楼下的第一碗面，没吃出期待里的重庆味。"><img loading="lazy" decoding="async" src="photos/01.webp" alt="楼下的第一碗面，没吃出期待里的重庆味。"></button><button class="photo" data-num="4" type="button" aria-label="放大照片，从人民公园往回走，巷子一下子静下来。"><img loading="lazy" decoding="async" src="photos/04.webp" alt="从人民公园往回走，巷子一下子静下来。"></button></div>
+<div><h3>楼下那一碗面</h3>
+<p>到长滨路放下行李，第一件事就是吃面。对重庆小面的期待攒了一路，偏偏楼下这一碗，实在不怎么样。好在街上还有毛豆腐和冰豆花。</p>
+<p>在解放碑逛完，顺路走到人民公园。才从那么热闹的街上过来，一下子连个人声都难听到。后来翻相册，公园里那张照片黑得几乎辨不出是什么。倒是走出来以后，巷子尽头那一点亮光，刚好把这一晚的心情拍了下来。</p></div>
+</div>
+<div class="end"><button data-num="1" type="button">当天相册 · 5 张</button><a href="./#route-25-2">在地图上看这一天 ↗</a></div>
+</div>
+</article>
+
+<article class="issue" id="day-26" aria-labelledby="heading-26">
+<div class="folio"><span><i>02</i>下半城</span><time datetime="2026-12-26">12 月 26 日　周六</time></div>
+<div class="hero" style="--center:50% 50%"><button class="photo" data-num="9" type="button" aria-label="放大照片，站在屋檐下，对面又是一重飞檐。"><img loading="lazy" decoding="async" src="photos/09.webp" alt="站在屋檐下，对面又是一重飞檐。"></button><h2 id="heading-26">一重屋檐，又一重</h2></div>
+<div class="flow">
+<div class="sectionTitle">湖广会馆</div>
+<p class="lead">在湖广会馆，我们走得特别慢。站在一重屋檐下，刚好能把对面整座戏台框进来。换个角度，瓦顶后面又多了一座红桥。</p>
+<figure><div class="pair" style="--ratio:1.6fr 1fr;--phone:1.38fr 1fr"><button class="photo" data-num="7" type="button" aria-label="放大照片，湖广会馆，顺着台阶往上看。"><img loading="lazy" decoding="async" src="photos/07.webp" alt="湖广会馆，顺着台阶往上看。"></button><button class="photo" data-num="8" type="button" aria-label="放大照片，东水门大桥从黄墙和瓦顶后面升起来。"><img loading="lazy" decoding="async" src="photos/08.webp" alt="东水门大桥从黄墙和瓦顶后面升起来。"></button></div>
+<figcaption>东水门　/　会馆门前的台阶、墙头的灰瓦，还有从屋脊背后伸出来的东水门大桥。</figcaption></figure>
+<div class="report reverse">
+<div class="details"><button class="photo" data-num="12" type="button" aria-label="放大照片，九九豆花馆，木桌上摆满了小碗。"><img loading="lazy" decoding="async" src="photos/12.webp" alt="九九豆花馆，木桌上摆满了小碗。"></button><button class="photo" data-num="14" type="button" aria-label="放大照片，老来福的酸汤兔上桌，旁边还摆着香酥鸭。"><img loading="lazy" decoding="async" src="photos/14.webp" alt="老来福的酸汤兔上桌，旁边还摆着香酥鸭。"></button></div>
+<div><h3>坐过电梯，再去走梯坎</h3>
+<p>从会馆出来，吴抄手这家分店没有金钩抄手，倒是鸡汁煎饺吃得很香。到了九九豆花馆，一碗一碗摆开，木桌上还露着一道道用旧的痕迹。我们俩都觉得，这家店和这顿饭一样有意思。</p>
+<p>逛过朝天门和来福士，喝了李若桃酸奶，搭凯旋路电梯上去，晚饭吃老来福的酸汤兔。原本冲着兔子去的，旁边那盘香酥鸭也没落下。</p>
+<p>十八梯和山城步道一路都是店。走着走着拐进一条人少的岔路，这段没怎么计划过的夜路，反倒成了我们最喜欢的一截。</p></div>
+</div>
+<div class="end"><button data-num="6" type="button">当天相册 · 10 张</button><a href="./#route-26-4">在地图上看这一天 ↗</a></div>
+</div>
+</article>
+
+<article class="issue" id="day-27" aria-labelledby="heading-27">
+<div class="folio"><span><i>03</i>嘉陵江</span><time datetime="2026-12-27">12 月 27 日　周日</time></div>
+<div class="hero" style="--center:50% 50%"><button class="photo" data-num="26" type="button" aria-label="放大照片，在千厮门大桥上回头，洪崖洞亮成一片。"><img loading="lazy" decoding="async" src="photos/26.webp" alt="在千厮门大桥上回头，洪崖洞亮成一片。"></button><h2 id="heading-27">从一树银杏，到一江灯火</h2></div>
+<div class="flow">
+<div class="sectionTitle">嘉陵江纪行</div>
+<p class="lead">这天最安静的两个地方，一个藏在磁器口的人潮深处，一个在缓缓驶回洪崖洞的船上。</p>
+<figure><div class="pair" style="--ratio:1.76fr 1fr;--phone:1.38fr 1fr"><button class="photo" data-num="22" type="button" aria-label="放大照片，宝轮寺的飞檐，藏在一树金黄里。"><img loading="lazy" decoding="async" src="photos/22.webp" alt="宝轮寺的飞檐，藏在一树金黄里。"></button><button class="photo" data-num="23" type="button" aria-label="放大照片，寺里最悠闲的一位。"><img loading="lazy" decoding="async" src="photos/23.webp" alt="寺里最悠闲的一位。"></button></div>
+<figcaption>宝轮寺　/　檐角伸进银杏树里，院子里有条狗睡得正香。</figcaption></figure>
+<div class="report">
+<div class="details"><button class="photo" data-num="20" type="button" aria-label="放大照片，这盘辣子鸡，越吃越辣，还是忍不住再夹一块。"><img loading="lazy" decoding="async" src="photos/20.webp" alt="这盘辣子鸡，越吃越辣，还是忍不住再夹一块。"></button><button class="photo" data-num="24" type="button" aria-label="放大照片，船快靠岸了，嘉陵江上的光也柔了下来。"><img loading="lazy" decoding="async" src="photos/24.webp" alt="船快靠岸了，嘉陵江上的光也柔了下来。"></button></div>
+<div><h3>沿江回城的一小时</h3>
+<p>早上终于在王胖娃吃到了满意的小面。三峡博物馆里人太多，李子坝的轻轨从车窗里看看，也就够了。到马房湾，一盘辣子鸡和红格子桌布几乎连成了一片。辣得够呛，筷子还是忍不住往盘子里伸。</p>
+<p>磁器口的街上，走几步就得停一下。拐进宝轮寺，脚步倒是自己慢了下来。再往回走，我们选了渡船。一个小时里，岸边的楼一排排往后退。</p>
+<p>晚饭前在魁星楼，脚下明明是广场，走到边上才发现自己站在医院楼顶。吃过山城老堂口的蹄花，顶着江风走上千厮门大桥。再看洪崖洞，白天靠岸的地方已经亮了。</p></div>
+</div><p class="afterword">坐地铁过江回来，又误打误撞走进白象居。白天隔着船窗看楼群，晚上就走在楼与楼之间的连廊上。</p>
+<div class="end"><button data-num="16" type="button">当天相册 · 12 张</button><a href="./#route-27-11">在地图上看这一天 ↗</a></div>
+</div>
+</article>
+
+<article class="issue" id="day-28" aria-labelledby="heading-28">
+<div class="folio"><span><i>04</i>南岸</span><time datetime="2026-12-28">12 月 28 日　周一</time></div>
+<div class="hero" style="--center:50% 52%"><button class="photo" data-num="32" type="button" aria-label="放大照片，泠夏窗边，东水门大桥正好落在窗框里。"><img loading="lazy" decoding="async" src="photos/32.webp" alt="泠夏窗边，东水门大桥正好落在窗框里。"></button><h2 id="heading-28">窗边的桥，山上的蓝</h2></div>
+<div class="flow">
+<div class="sectionTitle">下浩里与龙门浩</div>
+<p class="lead">从渝中坐索道过江，车厢里挤得很。后来在泠夏坐下，透过一扇窗，倒把江上的桥看了个够。</p>
+<figure><div class="pair" style="--ratio:1.76fr 1fr;--phone:1.38fr 1fr"><button class="photo" data-num="34" type="button" aria-label="放大照片，走到桥下，才看清红色钢梁有多高。"><img loading="lazy" decoding="async" src="photos/34.webp" alt="走到桥下，才看清红色钢梁有多高。"></button><button class="photo" data-num="33" type="button" aria-label="放大照片，泠夏的甜品，像一团细细的绿线。"><img loading="lazy" decoding="async" src="photos/33.webp" alt="泠夏的甜品，像一团细细的绿线。"></button></div>
+<figcaption>龙门浩　/　走到桥下才看清钢梁有多高。回看桌上的甜品，最上面也绕着一团细细的绿线。</figcaption></figure>
+<div class="report">
+<div class="details"><button class="photo" data-num="31" type="button" aria-label="放大照片，悟饮门，喝完青花椒咖啡，舌尖还麻着。"><img loading="lazy" decoding="async" src="photos/31.webp" alt="悟饮门，喝完青花椒咖啡，舌尖还麻着。"></button><button class="photo" data-num="39" type="button" aria-label="放大照片，南山一棵树，雾没散，天却蓝了一会儿。"><img loading="lazy" decoding="async" src="photos/39.webp" alt="南山一棵树，雾没散，天却蓝了一会儿。"></button></div>
+<div><h3>喝完咖啡，舌尖还在发麻</h3>
+<p>早餐又去了一趟王胖娃。过了江，在悟饮门点了青花椒咖啡。店里很舒服，杯子也漂亮。喝下去，麻味一点点冒出来。要喜欢上这杯咖啡，恐怕还得多试几回。</p>
+<p>下浩里和龙门浩老街，隔几步就有一家想坐坐的店，出了门又是楼梯。杨久久的米线吃着还行，招牌酸菜那股味道实在太冲，我们俩都说像臭袜子。</p>
+<p>打车翻过山，到黄桷垭老街，从三毛故居门前经过，再爬到老君洞。一路看各路神仙的故事怎么在这座道观里凑到了一起，回过神来，已经爬了好长一段。</p></div>
+</div><p class="afterword">到了南山一棵树，雾大得看不清对岸。我们坐下来歇了好久，日落前，天色一点点蓝起来。那一刻，终于不用再爬楼梯了。</p>
+<div class="end"><button data-num="28" type="button">当天相册 · 13 张</button><a href="./#route-28-5">在地图上看这一天 ↗</a></div>
+</div>
+</article>
+
+<article class="issue" id="day-29" aria-labelledby="heading-29">
+<div class="folio"><span><i>05</i>涪陵</span><time datetime="2026-12-29">12 月 29 日　周二</time></div>
+<div class="hero" style="--center:50% 50%"><button class="photo" data-num="47" type="button" aria-label="放大照片，赶上末班车，山谷里几乎没人了。"><img loading="lazy" decoding="async" src="photos/47.webp" alt="赶上末班车，山谷里几乎没人了。"></button><h2 id="heading-29">过了峡谷，才是最难走的路</h2></div>
+<div class="flow">
+<div class="sectionTitle">从涪陵到武隆</div>
+<p class="lead">赶上武陵山大裂谷的末班车，整座山像是只剩我们两个。谷底的步道一直很清楚，出了山，导航却把车带进越来越窄的乡间小路。</p>
+<figure><div class="pair" style="--ratio:1.76fr 1fr;--phone:1.38fr 1fr"><button class="photo" data-num="43" type="button" aria-label="放大照片，手扶栏杆往下看，才知道山里挖得这么深。"><img loading="lazy" decoding="async" src="photos/43.webp" alt="手扶栏杆往下看，才知道山里挖得这么深。"></button><button class="photo" data-num="48" type="button" aria-label="放大照片，武陵山大裂谷，一座桥从这边的山伸到那边。"><img loading="lazy" decoding="async" src="photos/48.webp" alt="武陵山大裂谷，一座桥从这边的山伸到那边。"></button></div>
+<figcaption>涪陵　/　在山腹里俯瞰厂房，下午沿着一座吊桥，走向山谷的另一头。</figcaption></figure>
+<div class="report reverse">
+<div class="details"><button class="photo" data-num="50" type="button" aria-label="放大照片，晚上八点，车灯照红了山路上的雾。"><img loading="lazy" decoding="async" src="photos/50.webp" alt="晚上八点，车灯照红了山路上的雾。"></button><button class="photo" data-num="51" type="button" aria-label="放大照片，到了武隆几样菜，先喝一碗热腾腾的腊排骨汤。"><img loading="lazy" decoding="async" src="photos/51.webp" alt="到了武隆几样菜，先喝一碗热腾腾的腊排骨汤。"></button></div>
+<div><h3>晚上九点的腊排骨汤</h3>
+<p>取车前，在龚大娃吃了这趟最想再吃的豆花面。开着租来的捷途 X70 到白涛，先喝杯咖啡，再进 816 工程。手扶着栏杆往下看，才知道山里挖得有多深。这样一座厂房，最终没有投产。午饭就在景区食堂吃，红星、长桌，很有几分部队食堂的样子。</p>
+<p>下午从大裂谷一路走到谷底，两壁越收越窄，只剩头顶一线天光。晚上七点，往仙女山开，天已经黑透了。雾里先后遇上倒树和结冰，绕了两次路。</p>
+<p>遇到一对老两口，想问问方向，偏偏听不懂方言。只好接着跟导航走，路却越开越窄。最后打电话向当地民警问路，九点左右才到仙女山街道。</p></div>
+</div><p class="afterword">在「武隆几样菜」坐下，腊排骨汤一上桌，先盛一碗热的。回到大集庄园，几乎沾枕头就睡着了。</p>
+<div class="end"><button data-num="41" type="button">当天相册 · 11 张</button><a href="./#route-29-7">在地图上看这一天 ↗</a></div>
+</div>
+</article>
+
+<article class="issue" id="day-30" aria-labelledby="heading-30">
+<div class="folio"><span><i>06</i>仙女山</span><time datetime="2026-12-30">12 月 30 日　周三</time></div>
+<div class="hero" style="--center:50% 55%"><button class="photo" data-num="52" type="button" aria-label="放大照片，今天上山，路两边全是雪。"><img loading="lazy" decoding="async" src="photos/52.webp" alt="今天上山，路两边全是雪。"></button><h2 id="heading-30">昨晚只有雾，今天满山雪</h2></div>
+<div class="flow">
+<div class="sectionTitle">仙女山国家森林公园</div>
+<p class="lead">前一晚，我们在车里使劲往外看，什么也看不清。第二天快到中午才出门，沿着山路往上开，窗外一棵棵树全挂着雪。</p>
+<figure><div class="pair" style="--ratio:1.55fr 1fr;--phone:1.38fr 1fr"><button class="photo" data-num="53" type="button" aria-label="放大照片，仙女山，在雪地里合个影。"><img loading="lazy" decoding="async" src="photos/53.webp" alt="仙女山，在雪地里合个影。"></button><button class="photo" data-num="54" type="button" aria-label="放大照片，雪压低了树枝，林子里留下一串脚印。"><img loading="lazy" decoding="async" src="photos/54.webp" alt="雪压低了树枝，林子里留下一串脚印。"></button></div>
+<figcaption>仙女山　/　合影背后，雪把树枝压弯了。再往里走，脚印一直伸进树林。</figcaption></figure>
+<div class="report">
+<div class="details"><button class="photo" data-num="55" type="button" aria-label="放大照片，落在雪里的那一点红。"><img loading="lazy" decoding="async" src="photos/55.webp" alt="落在雪里的那一点红。"></button></div>
+<div><h3>在雪地里多待一会儿</h3>
+<p>昨晚的山路把人累坏了。好在赶在元旦前，订到了一间价格合适、住着也舒服的房间。早上索性不赶时间。</p>
+<p>大草原上游人不少。我们坐了景区的“小火车”，坐起来更像一辆观光巴士。一路见到羊、马、牛，还有鸟。下车以后就在雪里玩，低头看，白茫茫一片里还藏着一点红。</p>
+<p>回城先去江北机场提前值机，再开到解放碑的联合国际大厦还车。打车到观音桥的全季，点了一份芳姐烤鱼。今晚，哪儿也不想再去了。</p></div>
+</div>
+<div class="end"><button data-num="52" type="button">当天相册 · 4 张</button><a href="./#route-30-1">在地图上看这一天 ↗</a></div>
+</div>
+</article>
+
+<article class="issue" id="day-31" aria-labelledby="heading-31">
+<div class="folio"><span><i>07</i>观音桥</span><time datetime="2026-12-31">12 月 31 日　周四</time></div>
+<div class="hero" style="--center:50% 49%"><button class="photo" data-num="57" type="button" aria-label="放大照片，叁步梯老火锅，来重庆第七天终于开锅。"><img loading="lazy" decoding="async" src="photos/57.webp" alt="叁步梯老火锅，来重庆第七天终于开锅。"></button><h2 id="heading-31">第七天，终于吃上火锅</h2></div>
+<div class="flow">
+<div class="sectionTitle">观音桥与北仓</div>
+<p class="lead">在重庆吃了好几碗面、一次酸汤兔、一大盘辣子鸡，还有一碗一直惦记的蹄花。到了要走这天，才想起来，两个人居然还没吃过火锅。</p>
+<figure><div class="pair" style="--ratio:1fr 1fr;--phone:1fr 1fr"><button class="photo" data-num="58" type="button" aria-label="放大照片，北仓，沿着粉色外墙慢慢往里走。"><img loading="lazy" decoding="async" src="photos/58.webp" alt="北仓，沿着粉色外墙慢慢往里走。"></button><button class="photo" data-num="59" type="button" aria-label="放大照片，想找个地方坐坐，这把椅子已经有主了。"><img loading="lazy" decoding="async" src="photos/59.webp" alt="想找个地方坐坐，这把椅子已经有主了。"></button></div>
+<figcaption>北仓　/　沿着粉色外墙慢慢走。想坐下来歇歇，有一把椅子已经被占了。</figcaption></figure>
+<div class="report">
+<div class="details"><button class="photo" data-num="60" type="button" aria-label="放大照片，去机场的路上，最后再看一眼江。"><img loading="lazy" decoding="async" src="photos/60.webp" alt="去机场的路上，最后再看一眼江。"></button></div>
+<div><h3>最后一次过江</h3>
+<p>睡醒后在观音桥转了一圈，举着手机拍照的人和卖吃的店一样多。我们一路走到叁步梯老火锅。鸳鸯锅一边红，一边白。红汤有些辣，涮出来却实在香。</p>
+<p>饭后慢慢走到北仓，坐了一会儿，回酒店拿行李。去机场的路上，桥上的栏杆从车窗前一根根掠过，江面时隐时现。</p>
+<p>第一晚那碗面没吃好。好在后来又吃到了王胖娃、龚大娃，还有临走前这一锅。</p></div>
+</div>
+<div class="end"><button data-num="56" type="button">当天相册 · 5 张</button><a href="./#route-31-2">在地图上看这一天 ↗</a></div>
+</div>
+</article>
+</main>
+<footer class="last"><b>重庆 · 七天六夜</b><a href="#top">回到开篇 ↑</a><a href="./#food">翻看食单 ↗</a></footer>
+<dialog aria-label="沿途照片"><div class="viewerBar"><span id="number"></span><a id="onmap" href="./">在地图上看 ↗</a><button id="exit" aria-label="关闭照片">×</button></div>
+<img id="full" alt=""><div class="viewerFoot"><button id="back" aria-label="上一张">‹</button><p id="description" aria-live="polite"></p><button id="forth" aria-label="下一张">›</button></div></dialog>
+<script>
+const photos=[
+ [
+  "photos/01.webp",
+  "楼下的第一碗面，没吃出期待里的重庆味。",
+  25,
+  1
+ ],
+ [
+  "photos/02.webp",
+  "巷口小店的灯，把门前一小块路也照亮了。",
+  25,
+  2
+ ],
+ [
+  "photos/03.webp",
+  "解放碑商圈，抬头全是霓虹。",
+  25,
+  3
+ ],
+ [
+  "photos/04.webp",
+  "从人民公园往回走，巷子一下子静下来。",
+  25,
+  4
+ ],
+ [
+  "photos/05.webp",
+  "树叶的缝隙里，还能望见对岸的灯。",
+  25,
+  5
+ ],
+ [
+  "photos/06.webp",
+  "十二月底，长滨路的银杏还黄着。",
+  26,
+  1
+ ],
+ [
+  "photos/07.webp",
+  "湖广会馆，顺着台阶往上看。",
+  26,
+  2
+ ],
+ [
+  "photos/08.webp",
+  "东水门大桥从黄墙和瓦顶后面升起来。",
+  26,
+  3
+ ],
+ [
+  "photos/09.webp",
+  "站在屋檐下，对面又是一重飞檐。",
+  26,
+  4
+ ],
+ [
+  "photos/10.webp",
+  "再靠近一点，木雕里还藏着一出戏。",
+  26,
+  5
+ ],
+ [
+  "photos/11.webp",
+  "吴抄手，没吃上金钩抄手，倒是挺喜欢鸡汁煎饺。",
+  26,
+  6
+ ],
+ [
+  "photos/12.webp",
+  "九九豆花馆，木桌上摆满了小碗。",
+  26,
+  7
+ ],
+ [
+  "photos/13.webp",
+  "顺着街往前走，楼缝里就是来福士。",
+  26,
+  8
+ ],
+ [
+  "photos/14.webp",
+  "老来福的酸汤兔上桌，旁边还摆着香酥鸭。",
+  26,
+  9
+ ],
+ [
+  "photos/15.webp",
+  "十八梯，老屋的灯和高楼的窗叠在一起。",
+  26,
+  10
+ ],
+ [
+  "photos/16.webp",
+  "王胖娃面，第二天还想再来的理由。",
+  27,
+  1
+ ],
+ [
+  "photos/17.webp",
+  "从三峡博物馆这边望向人民大礼堂。",
+  27,
+  2
+ ],
+ [
+  "photos/18.webp",
+  "李子坝一带，轨道沿着江岸转了个弯。",
+  27,
+  3
+ ],
+ [
+  "photos/19.webp",
+  "马房湾66号，红格子桌布和蓝色小楼。",
+  27,
+  4
+ ],
+ [
+  "photos/20.webp",
+  "这盘辣子鸡，越吃越辣，还是忍不住再夹一块。",
+  27,
+  5
+ ],
+ [
+  "photos/21.webp",
+  "磁器口的街上，走几步就得停一下。",
+  27,
+  6
+ ],
+ [
+  "photos/22.webp",
+  "宝轮寺的飞檐，藏在一树金黄里。",
+  27,
+  7
+ ],
+ [
+  "photos/23.webp",
+  "寺里最悠闲的一位。",
+  27,
+  8
+ ],
+ [
+  "photos/24.webp",
+  "船快靠岸了，嘉陵江上的光也柔了下来。",
+  27,
+  9
+ ],
+ [
+  "photos/25.webp",
+  "山城老堂口的蹄花，汤浓得看不清碗底。",
+  27,
+  10
+ ],
+ [
+  "photos/26.webp",
+  "在千厮门大桥上回头，洪崖洞亮成一片。",
+  27,
+  11
+ ],
+ [
+  "photos/27.webp",
+  "沿着桥往前走，江风吹得有点冷。",
+  27,
+  12
+ ],
+ [
+  "photos/28.webp",
+  "早餐路上，抬头又见一条悬在楼间的路。",
+  28,
+  1
+ ],
+ [
+  "photos/29.webp",
+  "又回到王胖娃，再点两碗面。",
+  28,
+  2
+ ],
+ [
+  "photos/30.webp",
+  "长江索道，隔着车窗看江和桥。",
+  28,
+  3
+ ],
+ [
+  "photos/31.webp",
+  "悟饮门，喝完青花椒咖啡，舌尖还麻着。",
+  28,
+  4
+ ],
+ [
+  "photos/32.webp",
+  "泠夏窗边，东水门大桥正好落在窗框里。",
+  28,
+  5
+ ],
+ [
+  "photos/33.webp",
+  "泠夏的甜品，像一团细细的绿线。",
+  28,
+  6
+ ],
+ [
+  "photos/34.webp",
+  "走到桥下，才看清红色钢梁有多高。",
+  28,
+  7
+ ],
+ [
+  "photos/35.webp",
+  "龙门浩老街，石拱门外还有一段下坡。",
+  28,
+  8
+ ],
+ [
+  "photos/36.webp",
+  "杨久久的米线，酸菜的味道比米线更难忘。",
+  28,
+  9
+ ],
+ [
+  "photos/37.webp",
+  "黄桷垭老街，跟着三毛的画像拐进巷子。",
+  28,
+  10
+ ],
+ [
+  "photos/38.webp",
+  "爬到老君洞，檐角后面是雾里的渝中半岛。",
+  28,
+  11
+ ],
+ [
+  "photos/39.webp",
+  "南山一棵树，雾没散，天却蓝了一会儿。",
+  28,
+  12
+ ],
+ [
+  "photos/40.webp",
+  "从南山下来，又吃了一碗面。豆花铺了满满一层。",
+  28,
+  13
+ ],
+ [
+  "photos/41.webp",
+  "取车前的早餐。这趟最想再吃的，是龚大娃的豆花面。",
+  29,
+  1
+ ],
+ [
+  "photos/42.webp",
+  "816工程，沿着亮着黄灯的通道往里走。",
+  29,
+  2
+ ],
+ [
+  "photos/43.webp",
+  "手扶栏杆往下看，才知道山里挖得这么深。",
+  29,
+  3
+ ],
+ [
+  "photos/44.webp",
+  "一道又一道门框，尽头只剩一个小亮点。",
+  29,
+  4
+ ],
+ [
+  "photos/45.webp",
+  "红星、长桌和一排排凳子，真有点像部队食堂。",
+  29,
+  5
+ ],
+ [
+  "photos/46.webp",
+  "景区食堂，两碗饭，几样家常菜。",
+  29,
+  6
+ ],
+ [
+  "photos/47.webp",
+  "赶上末班车，山谷里几乎没人了。",
+  29,
+  7
+ ],
+ [
+  "photos/48.webp",
+  "武陵山大裂谷，一座桥从这边的山伸到那边。",
+  29,
+  8
+ ],
+ [
+  "photos/49.webp",
+  "一直走到谷底，头顶只剩一道天光。",
+  29,
+  9
+ ],
+ [
+  "photos/50.webp",
+  "晚上八点，车灯照红了山路上的雾。",
+  29,
+  10
+ ],
+ [
+  "photos/51.webp",
+  "到了武隆几样菜，先喝一碗热腾腾的腊排骨汤。",
+  29,
+  11
+ ],
+ [
+  "photos/52.webp",
+  "今天上山，路两边全是雪。",
+  30,
+  1
+ ],
+ [
+  "photos/53.webp",
+  "仙女山，在雪地里合个影。",
+  30,
+  2
+ ],
+ [
+  "photos/54.webp",
+  "雪压低了树枝，林子里留下一串脚印。",
+  30,
+  3
+ ],
+ [
+  "photos/55.webp",
+  "落在雪里的那一点红。",
+  30,
+  4
+ ],
+ [
+  "photos/56.webp",
+  "睡到自然醒，出门逛观音桥。",
+  31,
+  1
+ ],
+ [
+  "photos/57.webp",
+  "叁步梯老火锅，来重庆第七天终于开锅。",
+  31,
+  2
+ ],
+ [
+  "photos/58.webp",
+  "北仓，沿着粉色外墙慢慢往里走。",
+  31,
+  3
+ ],
+ [
+  "photos/59.webp",
+  "想找个地方坐坐，这把椅子已经有主了。",
+  31,
+  4
+ ],
+ [
+  "photos/60.webp",
+  "去机场的路上，最后再看一眼江。",
+  31,
+  5
+ ]
+];
+const viewer=document.querySelector('dialog'), full=document.querySelector('#full');
+const tabs=[...document.querySelectorAll('nav a')],days=[...document.querySelectorAll('.issue')];
+let shown=0,last=-1;
+function show(index){
+ shown=(index+photos.length)%photos.length;
+ const [path,caption,d,j]=photos[shown];
+ full.src=path;full.alt=caption;
+ document.getElementById('description').textContent=caption;
+ document.getElementById('number').textContent='12 月 '+d+' 日　'+(shown+1)+' / '+photos.length;
+ document.getElementById('onmap').href='./#route-'+d+'-'+j;
+}
+document.querySelectorAll('[data-num]').forEach(el=>el.addEventListener('click',()=>{
+ show(Number(el.dataset.num)-1);
+ if(viewer.showModal)viewer.showModal();else location.href=full.src
+}));
+document.querySelector('#exit').onclick=()=>viewer.close();
+document.querySelector('#back').onclick=()=>show(shown-1);
+document.querySelector('#forth').onclick=()=>show(shown+1);
+viewer.addEventListener('keydown',e=>{
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(shown+(e.key==='ArrowLeft'?-1:1))}
+});
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
+viewer.addEventListener('close',()=>full.removeAttribute('src'));
+let touch;
+full.addEventListener('touchstart',e=>{touch=e.touches.length===1?e.touches[0]:null},{passive:true});
+full.addEventListener('touchend',e=>{
+ if(!touch)return;
+ const x=e.changedTouches[0].clientX-touch.clientX,y=e.changedTouches[0].clientY-touch.clientY;
+ if(Math.abs(x)>45&&Math.abs(x)>1.5*Math.abs(y))show(shown+(x>0?-1:1));touch=null
+},{passive:true});
+const bar=document.querySelector('.bar'),nav=bar.querySelector('nav');
+let pending=false;
+function update(){
+ pending=false;
+ const h=bar.offsetHeight;
+ let n=0;days.forEach((day,i)=>{if(day.getBoundingClientRect().top<h+60)n=i});
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-2)n=6;
+ if(last!==n){
+   last=n;
+   tabs.forEach((a,i)=>{if(n===i)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+   const r=tabs[n].getBoundingClientRect(),b=nav.getBoundingClientRect();
+   if(r.right>b.right||r.left<b.left)nav.scrollLeft+=r.left-b.left-(b.width-r.width)/2;
+ }
+ bar.style.setProperty('--progress',Math.min(100,100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%')
+}
+function watch(){if(!pending){pending=true;requestAnimationFrame(update)}}
+addEventListener('scroll',watch,{passive:true});addEventListener('resize',watch);addEventListener('pageshow',watch);update();
+</script>
+</body>
+</html>
