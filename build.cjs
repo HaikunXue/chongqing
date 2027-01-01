@@ -20,3 +20,13 @@ const json=JSON.stringify(records);
 fs.writeFileSync('forecast-cache.json',json);
 fs.mkdirSync('public',{recursive:true});
 fs.writeFileSync('public/index.html',source.replace(pattern,'const embeddedWeather='+json+';'));
+
+// 只发布手记里入选的 60 张 WebP，网站按需加载。
+const pictures=JSON.parse(fs.readFileSync('photos.json','utf8'));
+fs.mkdirSync('public/photos',{recursive:true});
+for(let i=1;i<=60;i++){
+ const name=String(i).padStart(2,'0')+'.webp';
+ const bytes=Buffer.from(pictures[name],'base64');
+ if(bytes.toString('ascii',8,12)!=='WEBP') throw Error(name);
+ fs.writeFileSync('public/photos/'+name,bytes);
+}
